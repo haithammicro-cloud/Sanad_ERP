@@ -1,0 +1,42 @@
+<?php
+
+return [
+    'title' => 'Insurance Benefits & End of Service',
+    'calculator' => 'Benefits Calculator',
+    'claims' => 'Benefit Claims',
+    'claim_details' => 'Claim Details',
+    'claim_number' => 'Claim Number',
+    'member_name' => 'Member Name',
+    'national_id' => 'National ID',
+    'membership_number' => 'Membership No.',
+    'basic_salary' => 'Basic / Reference Salary',
+    'service_years' => 'Calculated Service Years',
+    'service_months' => 'Service Months',
+    'service_days' => 'Service Days',
+    'termination_reason' => 'Termination Reason',
+    'reasons' => [
+        'retirement' => 'Statutory Retirement Age',
+        'death' => 'Death in Service',
+        'disability' => 'Total or Partial Disability',
+        'resignation' => 'Resignation / Early Exit',
+        'restructuring' => 'Restructuring / Administrative Termination',
+    ],
+    'calculated_amount' => 'Gross Entitlement Amount',
+    'deductions' => 'Deductions & Loan Settlement',
+    'net_amount' => 'Net Disbursed Amount',
+    'status' => [
+        'pending' => 'Pending Review',
+        'approved' => 'Approved',
+        'paid' => 'Fully Paid',
+        'rejected' => 'Rejected',
+    ],
+    'settlement_freeze_notice' => 'Claim is forensically frozen and cannot be modified after settlement disbursement.',
+    'actions' => [
+        'calculate' => 'Calculate Benefit',
+        'approve' => 'Approve Claim',
+        'reject' => 'Reject Claim',
+        'pay' => 'Disburse Check & Issue Voucher',
+        'print_settlement' => 'Print Settlement Form',
+        'create_adjustment' => 'Create Difference Adjustment Claim',
+    ],
+];

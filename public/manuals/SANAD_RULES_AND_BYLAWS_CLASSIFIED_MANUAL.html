@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الدليل الشامل لكافة القواعد واللوائح والجداول الاكتوارية | صندوق التأمين الخاص</title>
+    <!-- Bootstrap 5 RTL -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Fonts: Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-navy: #1B365D;
+            --accent-gold: #C5A059;
+            --dark-slate: #0F172A;
+            --light-bg: #F8FAFC;
+            --card-border: #E2E8F0;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #F1F5F9;
+            color: #1E293B;
+            padding-bottom: 80px;
+        }
+
+        .header-banner {
+            background: linear-gradient(135deg, #1B365D 0%, #0F2341 100%);
+            color: white;
+            padding: 2.5rem 1rem;
+            border-bottom: 4px solid var(--accent-gold);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+        }
+
+        .floating-toolbar {
+            position: sticky;
+            top: 0;
+            z-index: 1020;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid var(--card-border);
+            padding: 0.75rem 1rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .section-card {
+            background: white;
+            border-radius: 12px;
+            border: 1px solid var(--card-border);
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+            overflow: hidden;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .section-card:hover {
+            box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+        }
+
+        .section-header {
+            background-color: #F8FAFC;
+            border-bottom: 2px solid var(--card-border);
+            padding: 1rem 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .section-title {
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: var(--primary-navy);
+            margin: 0;
+        }
+
+        .badge-rule {
+            font-family: monospace;
+            background: #E0E7FF;
+            color: #3730A3;
+            padding: 0.25rem 0.6rem;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .badge-value {
+            font-size: 0.9rem;
+            padding: 0.35rem 0.75rem;
+            border-radius: 6px;
+            font-weight: 700;
+        }
+
+        .callout-box {
+            border-right: 5px solid;
+            border-radius: 6px;
+            padding: 1rem 1.25rem;
+            margin: 1.25rem 0;
+        }
+
+        .callout-info {
+            background-color: #EFF6FF;
+            border-color: #2563EB;
+            color: #1E40AF;
+        }
+
+        .callout-warning {
+            background-color: #FFFBEB;
+            border-color: #D97706;
+            color: #92400E;
+        }
+
+        .nav-pills .nav-link {
+            font-weight: 700;
+            color: #475569;
+            border-radius: 8px;
+            padding: 0.5rem 1rem;
+            margin-left: 0.5rem;
+            border: 1px solid transparent;
+        }
+
+        .nav-pills .nav-link.active {
+            background-color: var(--primary-navy);
+            color: white;
+            box-shadow: 0 2px 10px rgba(27, 54, 93, 0.3);
+        }
+
+        .highlight-table-header {
+            background: linear-gradient(135deg, #0F766E 0%, #1B365D 100%) !important;
+        }
+
+        @media print {
+            .floating-toolbar, .no-print {
+                display: none !important;
+            }
+            body {
+                background: white !important;
+                font-size: 10pt;
+            }
+            .section-card {
+                box-shadow: none !important;
+                border: 1px solid #CBD5E1 !important;
+                page-break-inside: avoid;
+                margin-bottom: 1.5rem;
+            }
+            .header-banner {
+                background: #1B365D !important;
+                color: white !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- الترويسة الرئيسية -->
+    <header class="header-banner text-center">
+        <div class="container">
+            <h6 class="text-uppercase tracking-wider opacity-75 mb-1">جمهورية مصر العربية — وزارة النقل — الهيئة العامة للطرق والكباري والنقل البري</h6>
+            <h1 class="display-6 fw-bold mb-2">الدليل المؤسسي الشامل والمصنف للقواعد واللوائح والجداول الاكتوارية المعتمدة</h1>
+            <p class="lead fs-6 mb-1">صندوق التأمين الخاص للعاملين بالهيئة العامة للطرق والكباري (قرار وزير الاقتصاد رقم 548 لسنة 1994 ولائحة 2026 والدراسة 14)</p>
+            <div class="d-flex justify-content-center gap-2 mt-3 flex-wrap">
+                <span class="badge bg-light text-dark px-3 py-2 fw-semibold"><i class="fas fa-balance-scale me-1 text-primary"></i> القرار 548 لسنة 1994</span>
+                <span class="badge bg-light text-dark px-3 py-2 fw-semibold"><i class="fas fa-book-open me-1 text-primary"></i> لائحة 2026 المعتمدة</span>
+                <span class="badge bg-light text-dark px-3 py-2 fw-semibold"><i class="fas fa-chart-line me-1 text-success"></i> الدراسة الاكتوارية السارية 14</span>
+                <span class="badge bg-light text-dark px-3 py-2 fw-semibold"><i class="fas fa-calendar-alt me-1 text-info"></i> مصفوفة الـ 32 عاماً (1994 - 2026)</span>
+                <span class="badge bg-light text-dark px-3 py-2 fw-semibold"><i class="fas fa-check-double me-1 text-danger"></i> معايير التدقيق الجنائي المالي (FRA)</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- شريط الأدوات العلوي العائم -->
+    <div class="floating-toolbar">
+        <div class="container d-flex justify-content-between align-items-center flex-wrap gap-2">
+            <div class="d-flex align-items-center gap-2">
+                <a href="/settings" class="btn btn-sm btn-outline-primary fw-bold"><i class="fas fa-arrow-right me-1"></i> العودة لشاشة الإعدادات</a>
+                <a href="/manuals/SANAD_RULES_AND_BYLAWS_COMPLETE_MANUAL.docx" class="btn btn-sm btn-success fw-bold" download><i class="fas fa-file-word me-1"></i> تحميل ملف Word المنسق</a>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+                <input type="text" id="searchInput" class="form-control form-control-sm" placeholder="بحث سريع في القواعد والجداول..." style="width: 250px;">
+                <button onclick="window.print()" class="btn btn-sm btn-dark fw-bold"><i class="fas fa-print me-1"></i> طباعة الدليل</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- المحتوى الرئيسي -->
+    <div class="container my-4">
+
+        <!-- إشعار التدقيق الجنائي -->
+        <div class="callout-box callout-info mb-4">
+            <div class="d-flex align-items-start gap-3">
+                <i class="fas fa-shield-alt fa-2x mt-1 text-primary"></i>
+                <div>
+                    <h5 class="fw-bold mb-1">إشعار التدقيق الجنائي والامتثال الاكتواري الصارم:</h5>
+                    <p class="mb-0">
+                        تُعد هذه الوثيقة المرجع القطعي لكافة محركات الاحتساب بنظام 'سند'. تم فصل وتدقيق كافة الجداول الاكتوارية وفق نصوص لائحة النظام الأساسي المعتمدة (قرار 548 لسنة 1994 ولائحة 2026 والدراسة الاكتوارية رقم 14).
+                        <strong>لا تتضمن اشتراكات العاملين أي مساهمة شهرية لجهة العمل</strong>، بينما تنفرد الإعارات والإجازات الخاصة بدون مرتب والنقل السيادي بجدول السداد السنوي المقدم الكامل (10.5% إلى 18%).
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 1. القسم الأول: قواعد العضوية ورسوم الانضمام للأعضاء الجدد (المادة 4) -->
+        <div class="section-card rule-section" id="sec-1">
+            <div class="section-header">
+                <h2 class="section-title"><i class="fas fa-users-cog text-primary me-2"></i> القسم الأول: قواعد العضوية، الهيكل التنظيمي، ورسوم الانضمام للأعضاء الجدد (المادة 4)</h2>
+                <span class="badge bg-primary px-3 py-1">المواد (1، 3، 4، 5)</span>
+            </div>
+            <div class="p-3">
+                <div class="table-responsive mb-4">
+                    <table class="table table-bordered table-striped align-middle mb-0">
+                        <thead class="table-light">
+                            <tr>
+                                <th style="width: 50px;">#</th>
+                                <th style="width: 220px;">المفتاح البرمجي (Key)</th>
+                                <th>البيان والقاعدة اللائحية</th>
+                                <th style="width: 140px;">القيمة المعتمدة</th>
+                                <th style="width: 110px;">السند اللائحي</th>
+                                <th>الأثر التشغيلي والمحاسبي</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="text-center fw-bold">1</td>
+                                <td><span class="badge-rule">fund_start_date</span></td>
+                                <td class="fw-bold">تاريخ تأسيس وبدء سريان الصندوق</td>
+                                <td class="text-center"><span class="badge bg-dark badge-value">1994-06-01</span></td>
+                                <td class="text-center text-muted">المادة 1</td>
+                                <td>تاريخ بدء النشاط الفعلي للصندوق وتحصيل الاشتراكات واحتساب المزايا.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">2</td>
+                                <td><span class="badge-rule">founder_cutoff_date</span></td>
+                                <td class="fw-bold">الميعاد القانوني لسقوط صفة المؤسس</td>
+                                <td class="text-center"><span class="badge bg-warning text-dark badge-value">1994-09-01</span></td>
+                                <td class="text-center text-muted">المادة 3 و 4</td>
+                                <td>مهلة 3 أشهر التالية لصدور قرار تسجيل الصندوق لاعتبار العضو مؤسساً.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">3</td>
+                                <td><span class="badge-rule">has_founder_privilege</span></td>
+                                <td class="fw-bold">ميزة العضو المؤسس (إعفاء وسابقة)</td>
+                                <td class="text-center"><span class="badge bg-success badge-value">مفعلة (True)</span></td>
+                                <td class="text-center text-muted">المادتان 4 و 8</td>
+                                <td>إعفاء المؤسسين من رسوم الانضمام واحتساب الخدمة السابقة بحد أقصى 20 سنة.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">4</td>
+                                <td><span class="badge-rule">past_service_cutoff_date</span></td>
+                                <td class="fw-bold">أقصى تاريخ رجعي لاحتساب الخدمة السابقة</td>
+                                <td class="text-center"><span class="badge bg-secondary badge-value">1974-06-01</span></td>
+                                <td class="text-center text-muted">المادة 3 و 8</td>
+                                <td>أقصى مدى زمني لاحتساب مدة خدمة سابقة على التأسيس (20 سنة فعلية).</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">5</td>
+                                <td><span class="badge-rule">past_service_max_years</span></td>
+                                <td class="fw-bold">الحد الأقصى لسنوات الخدمة السابقة</td>
+                                <td class="text-center"><span class="badge bg-primary badge-value">20 سنة</span></td>
+                                <td class="text-center text-muted">المادة 3 و 8</td>
+                                <td>لا يجوز احتساب أكثر من 20 سنة خدمة سابقة للعضو المؤسس.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">6</td>
+                                <td><span class="badge-rule">new_member_fixed_fee_months</span></td>
+                                <td class="fw-bold">رسم الانضمام الثابت للأعضاء الجدد</td>
+                                <td class="text-center"><span class="badge bg-warning text-dark badge-value">0.50 شهر</span></td>
+                                <td class="text-center text-muted">المادة 5 بند 3</td>
+                                <td>سداد ما يعادل أجر نصف شهر عند الانضمام بالإضافة لمضاعف السن الموضح بالجدول التالي.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- جدول رسوم العضوية للأعضاء الجدد من سن 21 إلى 60 سنة -->
+                <div class="p-3 bg-light rounded border border-2 border-primary shadow-sm">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <h5 class="fw-bold text-primary mb-0"><i class="fas fa-user-plus me-2"></i> ⭐ جدول رسوم العضوية للأعضاء الجدد حسب السن والمدة المتبقية على التقاعد (المادة 4 بند د):</h5>
+                        <span class="badge bg-primary px-3 py-1">40 سنة معتمدة بجدول membership_fees</span>
+                    </div>
+                    <p class="text-muted small mb-3">
+                        وفقاً للمادة 4 بند (د) والمادة 5 بند 3 من لائحة 2026، يسدد العضو الجديد رسم عضوية يحدد كمضاعف لأجر الاشتراك في تاريخ الانضمام (بالشهور) طبقاً للمدة المتبقية على سن الستين، بالإضافة لرسم ثابت نصف شهر:
+                    </p>
+                    <div class="table-responsive">
+                        <table class="table table-sm table-bordered table-hover text-center align-middle mb-0 bg-white">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th>سن الاشتراك</th>
+                                    <th>المدة المتبقية</th>
+                                    <th>مضاعف الرسم</th>
+                                    <th style="border-right: 3px solid #1B365D;">سن الاشتراك</th>
+                                    <th>المدة المتبقية</th>
+                                    <th>مضاعف الرسم</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>سن 21</td><td>39 سنة</td><td class="fw-bold text-success">لا شيء (0.00)</td><td style="border-right: 3px solid #1B365D;">سن 41</td><td>19 سنة</td><td class="fw-bold text-primary">3.61 شهر</td></tr>
+                                <tr><td>سن 22</td><td>38 سنة</td><td class="fw-bold">0.02 شهر</td><td style="border-right: 3px solid #1B365D;">سن 42</td><td>18 سنة</td><td class="fw-bold text-primary">3.69 شهر</td></tr>
+                                <tr><td>سن 23</td><td>37 سنة</td><td class="fw-bold">0.25 شهر</td><td style="border-right: 3px solid #1B365D;">سن 43</td><td>17 سنة</td><td class="fw-bold text-danger">3.77 شهر (الأعلى)</td></tr>
+                                <tr><td>سن 24</td><td>36 سنة</td><td class="fw-bold">0.48 شهر</td><td style="border-right: 3px solid #1B365D;">سن 44</td><td>16 سنة</td><td class="fw-bold text-primary">3.70 شهر</td></tr>
+                                <tr><td>سن 25</td><td>35 سنة</td><td class="fw-bold">0.71 شهر</td><td style="border-right: 3px solid #1B365D;">سن 45</td><td>15 سنة</td><td class="fw-bold text-primary">3.75 شهر</td></tr>
+                                <tr><td>سن 26</td><td>34 سنة</td><td class="fw-bold">0.94 شهر</td><td style="border-right: 3px solid #1B365D;">سن 46</td><td>14 سنة</td><td class="fw-bold text-primary">3.65 شهر</td></tr>
+                                <tr><td>سن 27</td><td>33 سنة</td><td class="fw-bold">1.16 شهر</td><td style="border-right: 3px solid #1B365D;">سن 47</td><td>13 سنة</td><td class="fw-bold text-primary">3.65 شهر</td></tr>
+                                <tr><td>سن 28</td><td>32 سنة</td><td class="fw-bold">1.38 شهر</td><td style="border-right: 3px solid #1B365D;">سن 48</td><td>12 سنة</td><td class="fw-bold text-primary">3.51 شهر</td></tr>
+                                <tr><td>سن 29</td><td>31 سنة</td><td class="fw-bold">1.59 شهر</td><td style="border-right: 3px solid #1B365D;">سن 49</td><td>11 سنة</td><td class="fw-bold text-primary">3.46 شهر</td></tr>
+                                <tr><td>سن 30</td><td>30 سنة</td><td class="fw-bold">1.79 شهر</td><td style="border-right: 3px solid #1B365D;">سن 50</td><td>10 سنوات</td><td class="fw-bold text-primary">3.27 شهر</td></tr>
+                                <tr><td>سن 31</td><td>29 سنة</td><td class="fw-bold">1.98 شهر</td><td style="border-right: 3px solid #1B365D;">سن 51</td><td>9 سنوات</td><td class="fw-bold text-primary">3.18 شهر</td></tr>
+                                <tr><td>سن 32</td><td>28 سنة</td><td class="fw-bold">2.16 شهر</td><td style="border-right: 3px solid #1B365D;">سن 52</td><td>8 سنوات</td><td class="fw-bold text-primary">3.04 شهر</td></tr>
+                                <tr><td>سن 33</td><td>27 سنة</td><td class="fw-bold">2.32 شهر</td><td style="border-right: 3px solid #1B365D;">سن 53</td><td>7 سنوات</td><td class="fw-bold text-primary">2.86 شهر</td></tr>
+                                <tr><td>سن 34</td><td>26 سنة</td><td class="fw-bold">2.46 شهر</td><td style="border-right: 3px solid #1B365D;">سن 54</td><td>6 سنوات</td><td class="fw-bold text-primary">2.64 شهر</td></tr>
+                                <tr><td>سن 35</td><td>25 سنة</td><td class="fw-bold">2.58 شهر</td><td style="border-right: 3px solid #1B365D;">سن 55</td><td>5 سنوات</td><td class="fw-bold text-primary">2.36 شهر</td></tr>
+                                <tr><td>سن 36</td><td>24 سنة</td><td class="fw-bold">2.81 شهر</td><td style="border-right: 3px solid #1B365D;">سن 56</td><td>4 سنوات</td><td class="fw-bold text-primary">2.02 شهر</td></tr>
+                                <tr><td>سن 37</td><td>23 سنة</td><td class="fw-bold">3.01 شهر</td><td style="border-right: 3px solid #1B365D;">سن 57</td><td>3 سنوات</td><td class="fw-bold text-primary">1.62 شهر</td></tr>
+                                <tr><td>سن 38</td><td>22 سنة</td><td class="fw-bold">3.19 شهر</td><td style="border-right: 3px solid #1B365D;">سن 58</td><td>سنتان</td><td class="fw-bold text-primary">1.15 شهر</td></tr>
+                                <tr><td>سن 39</td><td>21 سنة</td><td class="fw-bold">3.35 شهر</td><td style="border-right: 3px solid #1B365D;">سن 59</td><td>سنة واحدة</td><td class="fw-bold text-primary">0.62 شهر</td></tr>
+                                <tr><td>سن 40</td><td>20 سنة</td><td class="fw-bold">3.48 شهر</td><td style="border-right: 3px solid #1B365D;">سن 60</td><td>0 سنة</td><td class="fw-bold text-success">لا شيء (0.00)</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. القسم الثاني: جدول نسب الاشتراكات الشهري للعاملين بالهيئة (المادة 5) -->
+        <div class="section-card rule-section" id="sec-2">
+            <div class="section-header">
+                <h2 class="section-title"><i class="fas fa-coins text-warning me-2"></i> القسم الثاني: جدول نسب الاشتراكات الشهرية الجديد للأعضاء العاملين بالهيئة (المادة 5)</h2>
+                <span class="badge bg-warning text-dark px-3 py-1">المادة 5 من لائحة 2026</span>
+            </div>
+            <div class="p-3">
+                <div class="table-responsive mb-4">
+                    <table class="table table-bordered table-striped align-middle mb-0">
+                        <thead class="table-light">
+                            <tr>
+                                <th style="width: 50px;">#</th>
+                                <th style="width: 220px;">المفتاح البرمجي (Key)</th>
+                                <th>القاعدة والضابط اللائحي</th>
+                                <th style="width: 140px;">القيمة المعتمدة</th>
+                                <th style="width: 110px;">السند اللائحي</th>
+                                <th>الأثر التشغيلي والمحاسبي</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="text-center fw-bold">7</td>
+                                <td><span class="badge-rule">active_salary_basis</span></td>
+                                <td class="fw-bold">أجر الاشتراك المعتمد باللائحة</td>
+                                <td class="text-center"><span class="badge bg-primary badge-value">الوظيفي 2024/7/1 + 3.5%</span></td>
+                                <td class="text-center text-muted">المادة 3 و 5</td>
+                                <td>أجر الاشتراك الوظيفي المعتمد بالدراسة الاكتوارية السارية مع زيادة 3.5% سنوياً من 2025/12/31.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">8</td>
+                                <td><span class="badge-rule">min_annual_resources</span></td>
+                                <td class="fw-bold">الحد الأدنى لموارد الصندوق السنوية</td>
+                                <td class="text-center"><span class="badge bg-danger badge-value">5.5 مليون ج.م سنوياً</span></td>
+                                <td class="text-center text-muted">المادة 5 بند 2</td>
+                                <td>دعم سنوي إجمالي تلتزم به الهيئة لدعم الملاءة وصرف كامل المزايا التأمينية.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">9</td>
+                                <td><span class="badge-rule">membership_fee_addition</span></td>
+                                <td class="fw-bold">رسم العضوية المسدد عند الانضمام</td>
+                                <td class="text-center"><span class="badge bg-warning text-dark badge-value">نصف شهر + مضاعف السن</span></td>
+                                <td class="text-center text-muted">المادة 5 بند 3</td>
+                                <td>يسدد مرة واحدة عند الانضمام للصندوق للعضو غير المؤسس.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">10</td>
+                                <td><span class="badge-rule">fraction_piastre_pool</span></td>
+                                <td class="fw-bold">حصيلة كسور الجنيه من المرتبات</td>
+                                <td class="text-center"><span class="badge bg-secondary badge-value">&lt; 1 جنيه مصري</span></td>
+                                <td class="text-center text-muted">المادة 5 بند 4</td>
+                                <td>فروق المبالغ التي تقل عن جنيه من صافي مستحقات العاملين تؤول لموارد الصندوق.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- جدول نسب الاشتراكات الشهري للعاملين بالهيئة -->
+                <div class="p-3 bg-light rounded border border-2 border-primary shadow-sm mb-3">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <h5 class="fw-bold text-primary mb-0"><i class="fas fa-layer-group me-2"></i> ⭐ جدول نسب الاشتراكات الشهرية الجديد للأعضاء العاملين بالهيئة (المادة 5 من لائحة 2026):</h5>
+                        <span class="badge bg-success px-3 py-1">مطبق برمجياً بجدول age_category_deductions</span>
+                    </div>
+                    <p class="text-muted small mb-3">
+                        تنص المادة (5) من لائحة 2026 صراحة: <em>"اشتراكات الأعضاء الشهرية تحدد وفقاً لسن العضو في تاريخ سداد الاشتراك طبقاً للأجر الوظيفي وبالنسب الموضحة كما يلي"</em>. وتستقطع شهرياً ومباشرة من رواتب العاملين بالهيئة:
+                    </p>
+                    <div class="table-responsive">
+                        <table class="table table-bordered table-hover text-center align-middle mb-0 bg-white">
+                            <thead class="highlight-table-header text-white">
+                                <tr>
+                                    <th style="width: 50px;">م</th>
+                                    <th>الفئة العمرية للعضو</th>
+                                    <th>النطاق الزمني للسن</th>
+                                    <th style="width: 200px;">نسبة الاستقطاع الشهري</th>
+                                    <th>التطبيق التشغيلي والمحاسبي</th>
+                                    <th style="width: 140px;">الحالة بالنظام</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="fw-bold">1</td>
+                                    <td class="fw-bold text-primary">أقل من 20 سنة</td>
+                                    <td>من سن 0 إلى أقل من 20 سنة</td>
+                                    <td><span class="badge bg-primary fs-6 px-3 py-2">4.00%</span></td>
+                                    <td class="text-start">استقطاع شهري مباشر من أجر الاشتراك للعضو بالمرتب.</td>
+                                    <td><span class="badge bg-success">مطبق ونشط</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">2</td>
+                                    <td class="fw-bold text-primary">من 20 سنة إلى أقل من 40 سنة</td>
+                                    <td>من سن 20 إلى أقل من 40 سنة</td>
+                                    <td><span class="badge bg-primary fs-6 px-3 py-2">5.00%</span></td>
+                                    <td class="text-start">استقطاع شهري مباشر من أجر الاشتراك للعضو بالمرتب.</td>
+                                    <td><span class="badge bg-success">مطبق ونشط</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">3</td>
+                                    <td class="fw-bold text-primary">من 40 سنة إلى أقل من 50 سنة</td>
+                                    <td>من سن 40 إلى أقل من 50 سنة</td>
+                                    <td><span class="badge bg-primary fs-6 px-3 py-2">6.00%</span></td>
+                                    <td class="text-start">استقطاع شهري مباشر من أجر الاشتراك للعضو بالمرتب.</td>
+                                    <td><span class="badge bg-success">مطبق ونشط</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold">4</td>
+                                    <td class="fw-bold text-primary">50 سنة فأكثر</td>
+                                    <td>من سن 50 سنة حتى بلوغ سن التقاعد</td>
+                                    <td><span class="badge bg-primary fs-6 px-3 py-2">7.00%</span></td>
+                                    <td class="text-start">استقطاع شهري مباشر من أجر الاشتراك للعضو بالمرتب.</td>
+                                    <td><span class="badge bg-success">مطبق ونشط</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="callout-box callout-warning mb-0">
+                    <div class="d-flex align-items-start gap-3">
+                        <i class="fas fa-exclamation-triangle fa-2x mt-1 text-warning"></i>
+                        <div>
+                            <h6 class="fw-bold mb-1">تنبيه اكتواري ومحاسبي قاطع — غياب حصة شهرية لجهة العمل (NO Employer Monthly Share):</h6>
+                            <p class="mb-0 small">
+                                تؤكد اللائحة والدراسة الاكتوارية وقواعد التدقيق المالي على أنه <strong>لا توجد في اشتراكات العاملين بالهيئة أي حصة مساهمة شهرية مقابلة تدفعها الهيئة (مثل 6.5% أو 8% أو 9.5% أو 11%)</strong>.
+                                اشتراكات العاملين هي حصراً استقطاع شهري مباشر من رواتبهم (4%، 5%، 6%، 7%). ومساهمة الهيئة الوحيدة في المادة 5 هي الدعم السنوي الإجمالي المشروط (بحد أدنى 5.5 مليون جنيه سنوياً) وليس استقطاعاً شهرياً من الأجور.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. القسم الثالث: جدول اشتراكات الإعارات والإجازات الخاصة بدون مرتب (المواد 10 و 12) -->
+        <div class="section-card rule-section" id="sec-3">
+            <div class="section-header">
+                <h2 class="section-title"><i class="fas fa-plane-departure text-info me-2"></i> القسم الثالث: جدول اشتراكات الإعارات والإجازات الخاصة بدون مرتب والنقل السيادي (المواد 10 و 12)</h2>
+                <span class="badge bg-info text-dark px-3 py-1">المواد (10، 12، 12 مكرر 1)</span>
+            </div>
+            <div class="p-3">
+                <p class="text-muted small mb-3">
+                    تنص المادة (12) والمادة (10) والمادة (12 مكرر 1) على أنه في حالات الإعارات الخارجية، والإجازات الخاصة بدون مرتب، والندب الخارجي، والنقل بقرار سيادي، يلتزم العضو بسداد كامل الاشتراكات مقدماً سنوياً وفقاً لسن العضو بالنسب التالية:
+                </p>
+                <div class="table-responsive mb-4">
+                    <table class="table table-bordered table-hover text-center align-middle mb-0 bg-white">
+                        <thead class="table-dark">
+                            <tr>
+                                <th style="width: 50px;">م</th>
+                                <th>الفئة العمرية للعضو</th>
+                                <th>النطاق الزمني للسن</th>
+                                <th style="width: 220px;">نسبة الاشتراك السنوي الكامل</th>
+                                <th>ضوابط السداد والتأخير</th>
+                                <th style="width: 140px;">الحالة بالنظام</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="fw-bold">1</td>
+                                <td class="fw-bold text-dark">أقل من 20 سنة</td>
+                                <td>من سن 0 إلى أقل من 20 سنة</td>
+                                <td><span class="badge bg-danger fs-6 px-3 py-2">10.50%</span></td>
+                                <td class="text-start">سداد سنوي مقدم (أو شهري في النقل السيادي) على أجر الاشتراك.</td>
+                                <td><span class="badge bg-success">مطبق بـ secondment_rates</span></td>
+                            </tr>
+                            <tr>
+                                <td class="fw-bold">2</td>
+                                <td class="fw-bold text-dark">من 20 سنة إلى أقل من 40 سنة</td>
+                                <td>من سن 20 إلى أقل من 40 سنة</td>
+                                <td><span class="badge bg-danger fs-6 px-3 py-2">13.00%</span></td>
+                                <td class="text-start">سداد سنوي مقدم (أو شهري في النقل السيادي) على أجر الاشتراك.</td>
+                                <td><span class="badge bg-success">مطبق بـ secondment_rates</span></td>
+                            </tr>
+                            <tr>
+                                <td class="fw-bold">3</td>
+                                <td class="fw-bold text-dark">من 40 سنة إلى أقل من 50 سنة</td>
+                                <td>من سن 40 إلى أقل من 50 سنة</td>
+                                <td><span class="badge bg-danger fs-6 px-3 py-2">15.50%</span></td>
+                                <td class="text-start">سداد سنوي مقدم (أو شهري في النقل السيادي) على أجر الاشتراك.</td>
+                                <td><span class="badge bg-success">مطبق بـ secondment_rates</span></td>
+                            </tr>
+                            <tr>
+                                <td class="fw-bold">4</td>
+                                <td class="fw-bold text-dark">50 سنة فأكثر</td>
+                                <td>من سن 50 سنة حتى بلوغ سن التقاعد</td>
+                                <td><span class="badge bg-danger fs-6 px-3 py-2">18.00%</span></td>
+                                <td class="text-start">سداد سنوي مقدم (أو شهري في النقل السيادي) على أجر الاشتراك.</td>
+                                <td><span class="badge bg-success">مطبق بـ secondment_rates</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="table table-bordered table-striped align-middle mb-0">
+                        <thead class="table-light">
+                            <tr>
+                                <th style="width: 50px;">#</th>
+                                <th style="width: 220px;">المفتاح البرمجي (Key)</th>
+                                <th>القاعدة اللائحية</th>
+                                <th style="width: 140px;">القيمة المعتمدة</th>
+                                <th style="width: 110px;">السند اللائحي</th>
+                                <th>الأثر التشغيلي والمحاسبي</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="text-center fw-bold">11</td>
+                                <td><span class="badge-rule">secondment_advance_annual_payment</span></td>
+                                <td class="fw-bold">إلزامية السداد السنوي المقدم</td>
+                                <td class="text-center"><span class="badge bg-dark badge-value">مقدماً سنوياً</span></td>
+                                <td class="text-center text-muted">المادة 12</td>
+                                <td>يسدد العضو المعار أو الحاصل على إجازة كامل النسبة مقدماً عن كل سنة.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">12</td>
+                                <td><span class="badge-rule">secondment_delay_interest_rate</span></td>
+                                <td class="fw-bold">فائدة التأخير السنوية للاشتراكات المتأخرة</td>
+                                <td class="text-center"><span class="badge bg-danger badge-value">12.50% سنوياً</span></td>
+                                <td class="text-center text-muted">المادة 7 و 12</td>
+                                <td>فائدة لائحية إلزامية على الاشتراكات المتأخرة، وتخصم جبراً من مستحقاته عند الخروج.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">13</td>
+                                <td><span class="badge-rule">loan_delay_rate</span></td>
+                                <td class="fw-bold">معدل استثمار الفرصة البديلة المحاسبية</td>
+                                <td class="text-center"><span class="badge bg-warning text-dark badge-value">5.00% سنوياً</span></td>
+                                <td class="text-center text-muted">إعدادات الصندوق ومطالبات الإجازات</td>
+                                <td>تعويض مالي مرن عن فقدان استثمار أموال الصندوق عند السداد المسبق/المتأخر.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">14</td>
+                                <td><span class="badge-rule">loan_delay_penalty_percentage</span></td>
+                                <td class="fw-bold">نسبة غرامة التأخير الشهرية</td>
+                                <td class="text-center"><span class="badge bg-danger badge-value">5.00% شهرياً</span></td>
+                                <td class="text-center text-muted">المادة 17 بند 12</td>
+                                <td>تطبق كغرامة تأخير على أصل الاشتراكات المتأخرة.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. القسم الرابع: السلف والقروض الحسنة (المادة 17) -->
+        <div class="section-card rule-section" id="sec-4">
+            <div class="section-header">
+                <h2 class="section-title"><i class="fas fa-hand-holding-usd text-success me-2"></i> القسم الرابع: قواعد وضوابط السلف والقروض الحسنة وتأخر السداد (المادة 17)</h2>
+                <span class="badge bg-success px-3 py-1">المادة 17 من اللائحة</span>
+            </div>
+            <div class="p-3">
+                <div class="table-responsive">
+                    <table class="table table-bordered table-striped align-middle mb-0">
+                        <thead class="table-light">
+                            <tr>
+                                <th style="width: 50px;">#</th>
+                                <th style="width: 220px;">المفتاح البرمجي (Key)</th>
+                                <th>القاعدة اللائحية</th>
+                                <th style="width: 140px;">القيمة المعتمدة</th>
+                                <th style="width: 110px;">السند اللائحي</th>
+                                <th>الأثر التشغيلي والمحاسبي</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="text-center fw-bold">15</td>
+                                <td><span class="badge-rule">max_loan_percentage_fund</span></td>
+                                <td class="fw-bold">سقف محفظة السلف الإجمالية من أموال الصندوق</td>
+                                <td class="text-center"><span class="badge bg-primary badge-value">25.00%</span></td>
+                                <td class="text-center text-muted">المادة 17 من اللائحة</td>
+                                <td>أقصى نسبة مسموح بتوظيفها في القروض من إجمالي أموال وودائع الصندوق.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">16</td>
+                                <td><span class="badge-rule">max_loan_percentage_member</span></td>
+                                <td class="fw-bold">سقف القرض للعضو الفرد من اشتراكاته</td>
+                                <td class="text-center"><span class="badge bg-success badge-value">75.00%</span></td>
+                                <td class="text-center text-muted">المادة 17 بند 12</td>
+                                <td>الحد الأقصى لمبلغ القرض هو 75% من رصيد الاشتراكات المسددة للعضو بالصندوق.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">17</td>
+                                <td><span class="badge-rule">loan_max_term_months</span></td>
+                                <td class="fw-bold">الحد الأقصى لأشهر سداد القرض</td>
+                                <td class="text-center"><span class="badge bg-dark badge-value">36 شهراً</span></td>
+                                <td class="text-center text-muted">المادة 17 بند 12</td>
+                                <td>فترة سداد أقساط القرض بحد أقصى 3 سنوات (36 قسطاً شهرياً).</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">18</td>
+                                <td><span class="badge-rule">loan_interest_rate</span></td>
+                                <td class="fw-bold">المصاريف الإدارية وعائد السلفة</td>
+                                <td class="text-center"><span class="badge bg-warning text-dark badge-value">12.50%</span></td>
+                                <td class="text-center text-muted">المادة 17 بند 12</td>
+                                <td>عائد سنوي يغطي مصاريف التشغيل والتكافل الاكتواري.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">19</td>
+                                <td><span class="badge-rule">waive_future_interest_on_early_settle</span></td>
+                                <td class="fw-bold">إسقاط الفوائد المستقبلية عند السداد المعجل</td>
+                                <td class="text-center"><span class="badge bg-success badge-value">مفعل (True)</span></td>
+                                <td class="text-center text-muted">قرارات مجلس الإدارة</td>
+                                <td>إسقاط الفوائد غير المكتسبة عند قيام العضو بسداد مبكر أو تسوية شاملة.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5. القسم الخامس: المزايا وجداول حالات الخروج لأقل وأكثر من 5 سنوات ونسب سن الخروج -->
+        <div class="section-card rule-section" id="sec-5">
+            <div class="section-header">
+                <h2 class="section-title"><i class="fas fa-award text-primary me-2"></i> القسم الخامس: قواعد المزايا، جداول حالات الخروج (أقل وأكثر من 5 سنوات)، وجدول نسب سن الخروج</h2>
+                <span class="badge bg-primary px-3 py-1">المواد (8، 9، 11، 12 مكرر 2 و 3)</span>
+            </div>
+            <div class="p-3">
+                <div class="table-responsive mb-4">
+                    <table class="table table-bordered table-striped align-middle mb-0">
+                        <thead class="table-light">
+                            <tr>
+                                <th style="width: 50px;">#</th>
+                                <th style="width: 220px;">المفتاح البرمجي (Key)</th>
+                                <th>القاعدة اللائحية</th>
+                                <th style="width: 140px;">القيمة المعتمدة</th>
+                                <th style="width: 110px;">السند اللائحي</th>
+                                <th>الأثر التشغيلي والمحاسبي</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="text-center fw-bold">20</td>
+                                <td><span class="badge-rule">retirement_age</span></td>
+                                <td class="fw-bold">سن التقاعد وبلوغ سن المعاش القانوني</td>
+                                <td class="text-center"><span class="badge bg-dark badge-value">60 سنة</span></td>
+                                <td class="text-center text-muted">المادة 8 بند 1</td>
+                                <td>السن الإلزامي لاستحقاق الميزة التأمينية كاملة (100%).</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">21</td>
+                                <td><span class="badge-rule">actual_service_factor</span></td>
+                                <td class="fw-bold">معامل مكافأة الخدمة الفعلية بالصندوق</td>
+                                <td class="text-center"><span class="badge bg-primary badge-value">1.50 شهر / سنة</span></td>
+                                <td class="text-center text-muted">المادة 8 بند 1</td>
+                                <td>صرف أجر شهر ونصف عن كل سنة اشتراك فعلي بالصندوق.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">22</td>
+                                <td><span class="badge-rule">previous_service_factor</span></td>
+                                <td class="fw-bold">معامل مكافأة الخدمة السابقة للمؤسسين</td>
+                                <td class="text-center"><span class="badge bg-secondary badge-value">0.20 شهر / سنة</span></td>
+                                <td class="text-center text-muted">المادة 8 بند 1</td>
+                                <td>صرف 0.2 شهر (20%) عن كل سنة خدمة سابقة للمؤسس بحد أقصى 20 سنة.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">23</td>
+                                <td><span class="badge-rule">min_death_disability_months</span></td>
+                                <td class="fw-bold">الحد الأدنى لمكافأة الوفاة والعجز الكلي</td>
+                                <td class="text-center"><span class="badge bg-danger badge-value">10 أشهر</span></td>
+                                <td class="text-center text-muted">المادة 8 بند 2</td>
+                                <td>ألا تقل الميزة المنصرفة في حالات الوفاة أو العجز الكلي عن أجر 10 أشهر.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">24</td>
+                                <td><span class="badge-rule">partial_disability_percentage</span></td>
+                                <td class="fw-bold">نسبة مكافأة العجز الجزئي المنهي للخدمة</td>
+                                <td class="text-center"><span class="badge bg-warning text-dark badge-value">50.00%</span></td>
+                                <td class="text-center text-muted">المادة 8 بند 3</td>
+                                <td>يستحق 50% من مكافأة العجز الكلي أو معاملة الخروج بالمادة 9 أيهما أفضل للعضو.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">25</td>
+                                <td><span class="badge-rule">short_service_threshold_years</span></td>
+                                <td class="fw-bold">الحد الفاصل لسنوات الخدمة (الخروج القصير)</td>
+                                <td class="text-center"><span class="badge bg-info text-dark badge-value">5 سنوات</span></td>
+                                <td class="text-center text-muted">المادة 9</td>
+                                <td>الحد الفاصل الحاسم بين رد الاشتراكات وبين استحقاق المكافأة التناسبية.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">26</td>
+                                <td><span class="badge-rule">resignation_refund_percentage</span></td>
+                                <td class="fw-bold">نسبة رد الاشتراكات عند الخروج لأقل من 5 سنوات</td>
+                                <td class="text-center"><span class="badge bg-danger badge-value">80.00%</span></td>
+                                <td class="text-center text-muted">المادتان 9 و 11</td>
+                                <td>رد 80% من إجمالي الاشتراكات المسددة من العضو فقط.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">27</td>
+                                <td><span class="badge-rule">mass_exit_threshold_percentage</span></td>
+                                <td class="fw-bold">عتبة الخروج الجماعي المهددة للملاءة</td>
+                                <td class="text-center"><span class="badge bg-danger badge-value">10% - 20%</span></td>
+                                <td class="text-center text-muted">المادة 12 مكرر 3</td>
+                                <td>إيقاف الصرف فوراً بقرار رقابي وإلزام إعداد دراسة اكتوارية تعتمدها الهيئة.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- جدول حالات الخروج الشامل من الصندوق (أقل من 5 سنوات مقابل 5 سنوات فأكثر) -->
+                <div class="mb-4">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <h5 class="fw-bold text-dark mb-0"><i class="fas fa-sign-out-alt text-danger me-2"></i> ⭐ جدول حالات الخروج من الصندوق وتفصيل شرط (أقل من 5 سنوات مقابل 5 سنوات فأكثر):</h5>
+                        <span class="badge bg-danger px-3 py-1">المادتان 9 و 11 من اللائحة</span>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="table table-bordered table-hover align-middle mb-0 bg-white">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th style="width: 40px;">م</th>
+                                    <th style="width: 260px;">حالة الخروج من الصندوق</th>
+                                    <th style="width: 200px;">السند والشرط اللائحي</th>
+                                    <th>معادلة الاحتساب وطريقة صرف المستحقات التأمينية</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="table-warning bg-opacity-25">
+                                    <td class="text-center fw-bold">1</td>
+                                    <td class="fw-bold text-danger"><i class="fas fa-hourglass-start me-1"></i> الخروج لأقل من خمس سنوات خدمة (exit_under_5)</td>
+                                    <td>المادة 9 (بند 1) والمادة 11<br><small class="text-muted">(مدة الاشتراك الفعلي &lt; 5 سنوات)</small></td>
+                                    <td><strong>يُصرف للعضو حصراً 80% من إجمالي الاشتراكات المسددة منه فقط</strong>، دون استحقاق أي ميزة تأمينية عن شهور الخدمة أو كسورها.</td>
+                                </tr>
+                                <tr class="table-info bg-opacity-25">
+                                    <td class="text-center fw-bold">2</td>
+                                    <td class="fw-bold text-primary"><i class="fas fa-chart-line me-1"></i> الخروج لخمس سنوات خدمة فأكثر (exit_above_5)</td>
+                                    <td>المادة 9 (بند 2)<br><small class="text-muted">(مدة الاشتراك الفعلي ≥ 5 سنوات)</small></td>
+                                    <td>
+                                        يُصرف للعضو مبلغ تأميني يحسب بمعدلات المادة 8 (أجر شهر ونصف عن كل سنة اشتراك فعلي + 0.2 شهر خدمة سابقة للمؤسس) <strong>مضروباً في النسبة المقابلة لسنه في جدول نسب سن الخروج</strong>.<br>
+                                        <strong class="text-danger">ضمان الحد الأدنى اللائحي:</strong> ألا يقل المبلغ المنصرف في جميع الأحوال عن <strong>80% من إجمالي الاشتراكات المسددة من العضو</strong>.
+                                    </td>
+                                </tr>
+                                <tr class="table-success bg-opacity-25">
+                                    <td class="text-center fw-bold">3</td>
+                                    <td class="fw-bold text-success"><i class="fas fa-user-check me-1"></i> بلوغ سن التقاعد القانونية (سن الستين 60 سنة)</td>
+                                    <td>المادة 8 (بند 1) والمادة 12 مكرر 2<br><small class="text-muted">(بلوغ سن الستين بالخدمة)</small></td>
+                                    <td>صرف كامل الميزة التأمينية (بنسبة استحقاق 100%): <code>(سنوات الاشتراك الفعلي × 1.5 شهر) + (سنوات الخدمة السابقة للمؤسسين × 0.2 شهر) × أجر الاشتراك المعتمد</code>.</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-center fw-bold">4</td>
+                                    <td class="fw-bold text-dark"><i class="fas fa-ribbon me-1"></i> الوفاة أثناء الخدمة أو العجز الكلي</td>
+                                    <td>المادة 8 (بند 2)<br><small class="text-muted">(وفاة أو عجز طبي كلي)</small></td>
+                                    <td>صرف كامل الميزة التأمينية المقررة بالمادة 8، على <strong>ألا يقل الحد الأدنى للميزة المنصرفة عن أجر 10 أشهر</strong> من أجر الاشتراك في جميع الأحوال.</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-center fw-bold">5</td>
+                                    <td class="fw-bold text-dark"><i class="fas fa-user-injured me-1"></i> العجز الجزئي المنهي للخدمة</td>
+                                    <td>المادة 8 (بند 3)<br><small class="text-muted">(عجز طبي جزئي)</small></td>
+                                    <td>صرف <strong>50%</strong> من مبلغ التأمين المستحق في حالة العجز الكلي، أو يعامل طبقاً للمادة (9) أيهما أفضل للعضو.</td>
+                                </tr>
+                                <tr>
+                                    <td class="text-center fw-bold">6</td>
+                                    <td class="fw-bold text-danger"><i class="fas fa-users-slash me-1"></i> الخروج الجماعي (mass_exit)</td>
+                                    <td>المادة 12 مكرر 3<br><small class="text-muted">(تجاوز عتبة 10% - 20%)</small></td>
+                                    <td>وقف الصرف فوراً بقرار رقابي، وإلزام إعداد دراسة اكتوارية تعتمدها الهيئة العامة للرقابة المالية (FRA).</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- جدول نسب سن الخروج الكامل (Exit Age Percentages) -->
+                <div class="p-3 bg-light rounded border border-2 border-primary shadow-sm">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <h5 class="fw-bold text-primary mb-0"><i class="fas fa-table me-2"></i> ⭐ جدول نسب سن الخروج الكامل (Exit Age Percentages) — من سن 20 حتى سن 60 سنة (المادة 9):</h5>
+                        <span class="badge bg-primary px-3 py-1">41 سنة مسجلة بجدول exit_age_percentages</span>
+                    </div>
+                    <p class="text-muted small mb-3">
+                        وفقاً للجدول الوارد بنص المادة (9) من لائحة النظام الأساسي، في حالة تحقق مدة اشتراك فعلي خمس سنوات فأكثر، تُضرب الميزة التأمينية المستحقة في النسبة المقابلة لسن العضو في تاريخ الخروج (مع ضمان حد أدنى 80% من الاشتراكات المسددة):
+                    </p>
+                    
+                    <div class="table-responsive">
+                        <table class="table table-sm table-bordered table-hover text-center align-middle mb-0 bg-white">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th>سن الخروج</th>
+                                    <th>نسبة الاستحقاق</th>
+                                    <th>الكسر العشري</th>
+                                    <th style="border-right: 3px solid #1B365D;">سن الخروج</th>
+                                    <th>نسبة الاستحقاق</th>
+                                    <th>الكسر العشري</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>سن 20</td><td>5.00%</td><td>0.0500</td><td style="border-right: 3px solid #1B365D;">سن 41</td><td>23.00%</td><td>0.2300</td></tr>
+                                <tr><td>سن 21</td><td>5.00%</td><td>0.0500</td><td style="border-right: 3px solid #1B365D;">سن 42</td><td>25.00%</td><td>0.2500</td></tr>
+                                <tr><td>سن 22</td><td>5.00%</td><td>0.0500</td><td style="border-right: 3px solid #1B365D;">سن 43</td><td>27.00%</td><td>0.2700</td></tr>
+                                <tr><td>سن 23</td><td>6.00%</td><td>0.0600</td><td style="border-right: 3px solid #1B365D;">سن 44</td><td>29.00%</td><td>0.2900</td></tr>
+                                <tr><td>سن 24</td><td>6.00%</td><td>0.0600</td><td style="border-right: 3px solid #1B365D;">سن 45</td><td>32.00%</td><td>0.3200</td></tr>
+                                <tr><td>سن 25</td><td>7.00%</td><td>0.0700</td><td style="border-right: 3px solid #1B365D;">سن 46</td><td>34.00%</td><td>0.3400</td></tr>
+                                <tr><td>سن 26</td><td>7.00%</td><td>0.0700</td><td style="border-right: 3px solid #1B365D;">سن 47</td><td>37.00%</td><td>0.3700</td></tr>
+                                <tr><td>سن 27</td><td>8.00%</td><td>0.0800</td><td style="border-right: 3px solid #1B365D;">سن 48</td><td>40.00%</td><td>0.4000</td></tr>
+                                <tr><td>سن 28</td><td>9.00%</td><td>0.0900</td><td style="border-right: 3px solid #1B365D;">سن 49</td><td>43.00%</td><td>0.4300</td></tr>
+                                <tr><td>سن 29</td><td>9.00%</td><td>0.0900</td><td style="border-right: 3px solid #1B365D;">سن 50</td><td>46.00%</td><td>0.4600</td></tr>
+                                <tr><td>سن 30</td><td>10.00%</td><td>0.1000</td><td style="border-right: 3px solid #1B365D;">سن 51</td><td>50.00%</td><td>0.5000</td></tr>
+                                <tr><td>سن 31</td><td>11.00%</td><td>0.1100</td><td style="border-right: 3px solid #1B365D;">سن 52</td><td>54.00%</td><td>0.5400</td></tr>
+                                <tr><td>سن 32</td><td>12.00%</td><td>0.1200</td><td style="border-right: 3px solid #1B365D;">سن 53</td><td>58.00%</td><td>0.5800</td></tr>
+                                <tr><td>سن 33</td><td>13.00%</td><td>0.1300</td><td style="border-right: 3px solid #1B365D;">سن 54</td><td>63.00%</td><td>0.6300</td></tr>
+                                <tr><td>سن 34</td><td>14.00%</td><td>0.1400</td><td style="border-right: 3px solid #1B365D;">سن 55</td><td>68.00%</td><td>0.6800</td></tr>
+                                <tr><td>سن 35</td><td>15.00%</td><td>0.1500</td><td style="border-right: 3px solid #1B365D;">سن 56</td><td>74.00%</td><td>0.7400</td></tr>
+                                <tr><td>سن 36</td><td>16.00%</td><td>0.1600</td><td style="border-right: 3px solid #1B365D;">سن 57</td><td>79.00%</td><td>0.7900</td></tr>
+                                <tr><td>سن 37</td><td>17.00%</td><td>0.1700</td><td style="border-right: 3px solid #1B365D;">سن 58</td><td>86.00%</td><td>0.8600</td></tr>
+                                <tr><td>سن 38</td><td>18.00%</td><td>0.1800</td><td style="border-right: 3px solid #1B365D;">سن 59</td><td>93.00%</td><td>0.9300</td></tr>
+                                <tr><td>سن 39</td><td>20.00%</td><td>0.2000</td><td style="border-right: 3px solid #1B365D;">سن 60 (المعاش)</td><td>100.00%</td><td>1.0000</td></tr>
+                                <tr><td>سن 40</td><td>21.00%</td><td>0.2100</td><td style="border-right: 3px solid #1B365D;">—</td><td>—</td><td>—</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 6. القسم السادس: قواعد الحوكمة والرقابة المالية -->
+        <div class="section-card rule-section" id="sec-6">
+            <div class="section-header">
+                <h2 class="section-title"><i class="fas fa-university text-dark me-2"></i> القسم السادس: قواعد الحوكمة المؤسسية، الرقابة المالية، واليومية العامة المغلقة</h2>
+                <span class="badge bg-dark px-3 py-1">معايير الرقابة المالية (FRA)</span>
+            </div>
+            <div class="p-3">
+                <div class="table-responsive">
+                    <table class="table table-bordered table-striped align-middle mb-0">
+                        <thead class="table-light">
+                            <tr>
+                                <th style="width: 50px;">#</th>
+                                <th style="width: 220px;">المفتاح البرمجي (Key)</th>
+                                <th>القاعدة والحوكمة</th>
+                                <th style="width: 140px;">القيمة المعتمدة</th>
+                                <th style="width: 110px;">المستند</th>
+                                <th>الأثر التشغيلي والمالي</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="text-center fw-bold">28</td>
+                                <td><span class="badge-rule">enable_maker_checker</span></td>
+                                <td class="fw-bold">تفعيل مبدأ الفصل بين المهام (Maker-Checker)</td>
+                                <td class="text-center"><span class="badge bg-success badge-value">مفعل (True)</span></td>
+                                <td class="text-center text-muted">معايير الحوكمة</td>
+                                <td>حظر اعتماد أي سند أو قيد أو مطالبة بواسطة منشئ الحركة نفسه.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">29</td>
+                                <td><span class="badge-rule">max_cash_payment_amount</span></td>
+                                <td class="fw-bold">سقف الصرف النقدي الفردي دون شيك</td>
+                                <td class="text-center"><span class="badge bg-warning text-dark badge-value">500.00 ج.م</span></td>
+                                <td class="text-center text-muted">المادة 18</td>
+                                <td>حظر صرف ما زاد عن 500 جنيه نقداً وإلزام الصرف بشيك مصرفي.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">30</td>
+                                <td><span class="badge-rule">max_cash_on_hand</span></td>
+                                <td class="fw-bold">سقف العهدة النقدية المستديمة بالخزينة</td>
+                                <td class="text-center"><span class="badge bg-dark badge-value">10,000.00 ج.م</span></td>
+                                <td class="text-center text-muted">المادة 18</td>
+                                <td>الحد الأقصى للسيولة النقدية المسموح ببقائها بالخزينة نهاية يوم العمل.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">31</td>
+                                <td><span class="badge-rule">admin_expenses_limit</span></td>
+                                <td class="fw-bold">سقف المصروفات الإدارية السنوية</td>
+                                <td class="text-center"><span class="badge bg-danger badge-value">3.00%</span></td>
+                                <td class="text-center text-muted">المادة 21</td>
+                                <td>ألا تتجاوز المصروفات الإدارية 3% من جملة إيرادات الاشتراكات المحصلة.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">32</td>
+                                <td><span class="badge-rule">immutable_ledger_rule</span></td>
+                                <td class="fw-bold">حظر الحذف المادي للدفاتر المحاسبية</td>
+                                <td class="text-center"><span class="badge bg-danger badge-value">مطلق (No Delete)</span></td>
+                                <td class="text-center text-muted">المعايير المالية</td>
+                                <td>منع delete() نهائياً، والتصحيح بالقيد العكسي الحصري (Reversal Only).</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">33</td>
+                                <td><span class="badge-rule">balanced_entry_rule</span></td>
+                                <td class="fw-bold">التوازن الصارم للقيد المزدوج</td>
+                                <td class="text-center"><span class="badge bg-primary badge-value">ΣD == ΣC &gt; 0</span></td>
+                                <td class="text-center text-muted">القيد المزدوج</td>
+                                <td>حظر ترحيل أي قيد غير متوازن أو بأطراف صفرية نهائياً.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- 7. القسم السابع: المعايير الرياضية للدقة الممتدة -->
+        <div class="section-card rule-section" id="sec-7">
+            <div class="section-header">
+                <h2 class="section-title"><i class="fas fa-calculator text-secondary me-2"></i> القسم السابع: المعايير الرياضية للدقة الممتدة والتقريب المالي وقواعد البيانات</h2>
+                <span class="badge bg-secondary px-3 py-1">معايير IEEE 754 و bcmath</span>
+            </div>
+            <div class="p-3">
+                <div class="table-responsive">
+                    <table class="table table-bordered table-striped align-middle mb-0">
+                        <thead class="table-light">
+                            <tr>
+                                <th style="width: 50px;">#</th>
+                                <th style="width: 220px;">المفتاح البرمجي (Key)</th>
+                                <th>المعيار الرياضي / التقني</th>
+                                <th style="width: 140px;">القيمة المعتمدة</th>
+                                <th style="width: 110px;">المستند</th>
+                                <th>الأثر التشغيلي والمالي</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="text-center fw-bold">34</td>
+                                <td><span class="badge-rule">bcmath_scale_internal</span></td>
+                                <td class="fw-bold">الدقة الحسابية الممتدة داخلياً عبر bcmath</td>
+                                <td class="text-center"><span class="badge bg-primary badge-value">4 منازل (scale = 4)</span></td>
+                                <td class="text-center text-muted">وثيقة ROUNDING_POLICY</td>
+                                <td>استخدام دوال bcmath بدقة 4 منازل عشرية مع حظر التقريب المبكر.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">35</td>
+                                <td><span class="badge-rule">component_level_rounding</span></td>
+                                <td class="fw-bold">التقريب المالي النهائي للمكونات</td>
+                                <td class="text-center"><span class="badge bg-success badge-value">أقرب قرش (0.01 ج.م)</span></td>
+                                <td class="text-center text-muted">وثيقة ROUNDING_POLICY</td>
+                                <td>تقريب ناتج كل مكون مالي مستقل لأقرب قرش مصري round(..., 2).</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">36</td>
+                                <td><span class="badge-rule">service_month_rounding</span></td>
+                                <td class="fw-bold">جبر كسور شهور الخدمة</td>
+                                <td class="text-center"><span class="badge bg-dark badge-value">شهر كامل</span></td>
+                                <td class="text-center text-muted">المادة 3 من اللائحة</td>
+                                <td>يجبر كسر الشهر إلى شهر كامل ويعامل كسر السنة بالطريقة النسبية.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">37</td>
+                                <td><span class="badge-rule">decimal_schema_invariant</span></td>
+                                <td class="fw-bold">أنواع الأعمدة المالية بقاعدة البيانات</td>
+                                <td class="text-center"><span class="badge bg-danger badge-value">DECIMAL(15,2)/(18,4)</span></td>
+                                <td class="text-center text-muted">وثيقة DATABASE_INVARIANTS</td>
+                                <td>حظر استخدام FLOAT أو DOUBLE نهائياً في الحسابات النقدية.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold">38</td>
+                                <td><span class="badge-rule">exit_age_percentage_check</span></td>
+                                <td class="fw-bold">قيد التحقق لنسب سن الخروج</td>
+                                <td class="text-center"><span class="badge bg-info text-dark badge-value">CHECK [0.00, 1.00]</span></td>
+                                <td class="text-center text-muted">وثيقة DATABASE_INVARIANTS</td>
+                                <td>تخزين نسب الخروج ككسر عشري حصراً في قاعدة البيانات.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- 8. القسم الثامن: المسائل القانونية المعلقة -->
+        <div class="section-card rule-section" id="sec-8">
+            <div class="section-header">
+                <h2 class="section-title"><i class="fas fa-gavel text-danger me-2"></i> القسم الثامن: سجل المسائل القانونية المعلقة وقرارات الحسم (Pending Legal Decisions)</h2>
+                <span class="badge bg-danger px-3 py-1">سجل التوثيق الرقابي</span>
+            </div>
+            <div class="p-3">
+                <div class="table-responsive">
+                    <table class="table table-bordered table-striped align-middle mb-0">
+                        <thead class="table-light">
+                            <tr>
+                                <th style="width: 80px;">الرمز</th>
+                                <th>المسألة القانونية</th>
+                                <th>الخيارات المطروحة للدراسة</th>
+                                <th style="width: 250px;">الإجراء المطلوب للحسم الرسمي</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="text-center fw-bold text-danger">L-01</td>
+                                <td class="fw-bold">القانون الحاكم والمنظم للصندوق</td>
+                                <td>قانون 54 لسنة 1975 أم قانون التأمين الموحد 155 لسنة 2024</td>
+                                <td>إفادة المستشار القانوني بتوفيق الأوضاع.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold text-danger">L-02</td>
+                                <td class="fw-bold">أجر الاشتراك وتاريخ اعتماده</td>
+                                <td>أجر 2023/7/1 بزيادة 3% أم أجر 2024/7/1 بزيادة 3.5% بالدراسة الاكتوارية 14</td>
+                                <td>قرار الجمعية العمومية واعتماد الرقابة المالية.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold text-danger">L-03</td>
+                                <td class="fw-bold">غرامة وفائدة التأخير على القروض</td>
+                                <td>5% شهرياً بنص المادة 16 أم 12.5% سنوياً بالدراسة الاكتوارية</td>
+                                <td>اعتماد مجلس الإدارة لتحديث لائحة السلف.</td>
+                            </tr>
+                            <tr>
+                                <td class="text-center fw-bold text-danger">L-04</td>
+                                <td class="fw-bold">النقل السيادي للجهات الحكومية</td>
+                                <td>تسوية كاستقالة أم تحويل مبالغ الاشتراكات للصندوق الآخر</td>
+                                <td>مراجعة قرارات الضم الحكومي والتبادل بين الصناديق.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- تذييل الصفحة -->
+    <footer class="text-center text-muted py-4 border-top bg-white no-print">
+        <div class="container">
+            <p class="mb-1 fw-bold text-dark">نظام سند المالي والمحاسبي الموحد (Sanad5) — صندوق التأمين الخاص للعاملين بالهيئة العامة للطرق والكباري</p>
+            <p class="small text-muted mb-0">تم إنشاء هذا الدليل آلياً وفق أحدث البيانات اللائحية والاكتوارية المسجلة والمعتمدة | قرار 548 لسنة 1994</p>
+        </div>
+    </footer>
+
+    <!-- سكريبت البحث السريع -->
+    <script>
+        document.getElementById('searchInput').addEventListener('input', function(e) {
+            const query = e.target.value.toLowerCase().trim();
+            const rows = document.querySelectorAll('tbody tr');
+            rows.forEach(row => {
+                const text = row.innerText.toLowerCase();
+                if (text.includes(query)) {
+                    row.style.display = '';
+                } else {
+                    row.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

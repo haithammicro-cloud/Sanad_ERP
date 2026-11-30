@@ -1,0 +1,15 @@
+{
+    "preset": "laravel",
+    "rules": {
+        "simplified_null_return": true
+    },
+    "exclude": [
+        "node_modules",
+        "vendor",
+        "storage",
+        "bootstrap/cache",
+        "Test",
+        "docs",
+        "public"
+    ]
+}

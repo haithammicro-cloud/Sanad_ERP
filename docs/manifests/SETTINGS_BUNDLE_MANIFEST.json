@@ -1,0 +1,580 @@
+{
+    "generated_at": "2026-10-25 00:38:16",
+    "directive": "G8A-01",
+    "total_files": 57,
+    "duplicates_count": 16,
+    "snapshots_count": 36,
+    "standalone_count": 5,
+    "files": [
+        {
+            "relative_path": "Settings_Bundle/00_AI_READ_ME_FIRST.md",
+            "filename": "00_AI_READ_ME_FIRST.md",
+            "size_bytes": 20056,
+            "md5": "1726efbf4d974dfe50b5e2359343d853",
+            "classification": "STANDALONE_ARTIFACT",
+            "runtime_counterpart": null,
+            "runtime_md5": null,
+            "recommendation": "Review standalone asset before archival"
+        },
+        {
+            "relative_path": "Settings_Bundle/01_Controllers/ActuarialStudyController.php",
+            "filename": "ActuarialStudyController.php",
+            "size_bytes": 8645,
+            "md5": "2943c3d249e806ca6fd671d6aaa37a9f",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "app/Http/Controllers/ActuarialStudyController.php",
+            "runtime_md5": "e5bda957d4701c7ffa3a378705e20859",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/01_Controllers/BackupController.php",
+            "filename": "BackupController.php",
+            "size_bytes": 7662,
+            "md5": "f9faaf586efa236d66b5e52dfde764b1",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "app/Http/Controllers/BackupController.php",
+            "runtime_md5": "7e671e3075c9de4d3b51fdb97536ce56",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/01_Controllers/BrandingIdentityController.php",
+            "filename": "BrandingIdentityController.php",
+            "size_bytes": 3832,
+            "md5": "b336ebb9771033666af9406307d3e8f1",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "app/Http/Controllers/BrandingIdentityController.php",
+            "runtime_md5": "51606bf3c5f98e34db9b635ef65ae4ce",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/01_Controllers/FundSettingsController.php",
+            "filename": "FundSettingsController.php",
+            "size_bytes": 7747,
+            "md5": "724a27c8f8f400394ea0b3f00f7d6494",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "app/Http/Controllers/FundSettingsController.php",
+            "runtime_md5": "62c7f45fb2c3e67cb82d10ce06b93dd3",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/01_Controllers/ReportSignatureController.php",
+            "filename": "ReportSignatureController.php",
+            "size_bytes": 1639,
+            "md5": "ab2b19b670410eb74dff7a54b522e578",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "app/Http/Controllers/ReportSignatureController.php",
+            "runtime_md5": "a9273b8e5179a4a1f3f3de225525c466",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/01_Controllers/SettingController.php",
+            "filename": "SettingController.php",
+            "size_bytes": 9356,
+            "md5": "3dab6f8213ba358fb265650ead223343",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "app/Http/Controllers/SettingController.php",
+            "runtime_md5": "4bb3cda3d5a6a54657539edebae3883d",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/02_Models/ActuarialStudy.php",
+            "filename": "ActuarialStudy.php",
+            "size_bytes": 4525,
+            "md5": "0988bf6ea17e33f4d1ae580583c43973",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "app/Models/ActuarialStudy.php",
+            "runtime_md5": "709fa2a4b605381e5c59f09edf1f7da4",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/02_Models/BenefitType.php",
+            "filename": "BenefitType.php",
+            "size_bytes": 976,
+            "md5": "2423e5c13329b4d36324bcf62d5ddfcc",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "app/Models/BenefitType.php",
+            "runtime_md5": "c038dd06bf12e7fc89320f4926dd37c8",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/02_Models/ExitAgePercentage.php",
+            "filename": "ExitAgePercentage.php",
+            "size_bytes": 265,
+            "md5": "64086535b74685a057ea50655414185d",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "app/Models/ExitAgePercentage.php",
+            "runtime_md5": "b2cd15a8161f58816a5652da13234d54",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/02_Models/FinancialSettingArchive.php",
+            "filename": "FinancialSettingArchive.php",
+            "size_bytes": 457,
+            "md5": "602132e21ff68720670d8060ddbcbc51",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "app/Models/FinancialSettingArchive.php",
+            "runtime_md5": "55af76310e22356464cf73916d061bc8",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/02_Models/FundProfile.php",
+            "filename": "FundProfile.php",
+            "size_bytes": 3066,
+            "md5": "5862cb0344db80b8983fe3dbe8f574d4",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "app/Models/FundProfile.php",
+            "runtime_md5": "8788c9705354fe33c4a0e48511ee0264",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/02_Models/MembershipFee.php",
+            "filename": "MembershipFee.php",
+            "size_bytes": 256,
+            "md5": "955ec50fbdf392b78a111132bcd3f943",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "app/Models/MembershipFee.php",
+            "runtime_md5": "8ece103eeef8eb58ab7d80fd2a3761cc",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/02_Models/ReportSignature.php",
+            "filename": "ReportSignature.php",
+            "size_bytes": 217,
+            "md5": "ef03ee5c7ca1c0f305d0f7e01ba8024f",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "app/Models/ReportSignature.php",
+            "runtime_md5": "228b44674af2bcc9687176c2558e8634",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/02_Models/SecondmentRate.php",
+            "filename": "SecondmentRate.php",
+            "size_bytes": 290,
+            "md5": "974b6d9b88a09781bcfb5a91a0f3491d",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "app/Models/SecondmentRate.php",
+            "runtime_md5": "cc0d39dcdc0ad82c26be01955d2e1e9c",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/02_Models/Setting.php",
+            "filename": "Setting.php",
+            "size_bytes": 333,
+            "md5": "538024566ce96e49801df95a175ff0f7",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "app/Models/Setting.php",
+            "runtime_md5": "685580cc70915fb1a94d54bc0c4b4c1e",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/03_Services/BenefitCalculationService.php",
+            "filename": "BenefitCalculationService.php",
+            "size_bytes": 40046,
+            "md5": "30b3a81cec22da24ec654e282e4de619",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "app/Services/BenefitCalculationService.php",
+            "runtime_md5": "e714c4010513bcfb9e5caa4adfc9aa6a",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/03_Services/FundConfigService.php",
+            "filename": "FundConfigService.php",
+            "size_bytes": 16591,
+            "md5": "512e2c74f6ea5eb651a029f444599f06",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "app/Services/FundConfigService.php",
+            "runtime_md5": "abd5d5c6c4c538c83fc9fab8fa0e3d7c",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/04_Views/actuarial_studies/index.blade.php",
+            "filename": "index.blade.php",
+            "size_bytes": 35648,
+            "md5": "52d042d9f86b39400758d454297024d2",
+            "classification": "DUPLICATE_OF_RUNTIME",
+            "runtime_counterpart": "resources/views/actuarial_studies/index.blade.php",
+            "runtime_md5": "52d042d9f86b39400758d454297024d2",
+            "recommendation": "Safe to archive outside webroot (runtime copy is intact and verified)"
+        },
+        {
+            "relative_path": "Settings_Bundle/04_Views/actuarial_studies/show.blade.php",
+            "filename": "show.blade.php",
+            "size_bytes": 42497,
+            "md5": "c3f31b91517a0704cf26736d79a52213",
+            "classification": "DUPLICATE_OF_RUNTIME",
+            "runtime_counterpart": "resources/views/actuarial_studies/show.blade.php",
+            "runtime_md5": "c3f31b91517a0704cf26736d79a52213",
+            "recommendation": "Safe to archive outside webroot (runtime copy is intact and verified)"
+        },
+        {
+            "relative_path": "Settings_Bundle/04_Views/settings/backups/index.blade.php",
+            "filename": "index.blade.php",
+            "size_bytes": 8898,
+            "md5": "b7fb25c16cf974dd1f793c2c9d103b31",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "resources/views/about/index.blade.php",
+            "runtime_md5": "070b414f020f544ca2dd27292adc7e66",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/04_Views/settings/branding.blade.php",
+            "filename": "branding.blade.php",
+            "size_bytes": 3150,
+            "md5": "95caa7ff7be35c839b68248255748008",
+            "classification": "STANDALONE_ARTIFACT",
+            "runtime_counterpart": null,
+            "runtime_md5": null,
+            "recommendation": "Review standalone asset before archival"
+        },
+        {
+            "relative_path": "Settings_Bundle/04_Views/settings/index.blade.php",
+            "filename": "index.blade.php",
+            "size_bytes": 112828,
+            "md5": "b7430601eb7af786098485ca868cc561",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "resources/views/about/index.blade.php",
+            "runtime_md5": "070b414f020f544ca2dd27292adc7e66",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/04_Views/settings/organization.blade.php",
+            "filename": "organization.blade.php",
+            "size_bytes": 3136,
+            "md5": "ea397a036e4377fccb963d98ae33c725",
+            "classification": "DUPLICATE_OF_RUNTIME",
+            "runtime_counterpart": "resources/views/settings/organization.blade.php",
+            "runtime_md5": "ea397a036e4377fccb963d98ae33c725",
+            "recommendation": "Safe to archive outside webroot (runtime copy is intact and verified)"
+        },
+        {
+            "relative_path": "Settings_Bundle/04_Views/settings/partials/org_table.blade.php",
+            "filename": "org_table.blade.php",
+            "size_bytes": 6836,
+            "md5": "7cefd9f18001faac3275e76252bba7a9",
+            "classification": "DUPLICATE_OF_RUNTIME",
+            "runtime_counterpart": "resources/views/settings/partials/org_table.blade.php",
+            "runtime_md5": "7cefd9f18001faac3275e76252bba7a9",
+            "recommendation": "Safe to archive outside webroot (runtime copy is intact and verified)"
+        },
+        {
+            "relative_path": "Settings_Bundle/04_Views/settings/signatures.blade.php",
+            "filename": "signatures.blade.php",
+            "size_bytes": 7077,
+            "md5": "68cd3ff575e8bea405d002d98f6cefdd",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "resources/views/settings/signatures.blade.php",
+            "runtime_md5": "c202f34d7ac435cc71d437ff1a9106bd",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/05_Database_Migrations_and_Seeders/Migrations/2026_09_01_061337_create_settings_table.php",
+            "filename": "2026_09_01_061337_create_settings_table.php",
+            "size_bytes": 895,
+            "md5": "2a09d24925cb162ce76ba082601d975c",
+            "classification": "DUPLICATE_OF_RUNTIME",
+            "runtime_counterpart": "database/migrations/2026_09_01_061337_create_settings_table.php",
+            "runtime_md5": "2a09d24925cb162ce76ba082601d975c",
+            "recommendation": "Safe to archive outside webroot (runtime copy is intact and verified)"
+        },
+        {
+            "relative_path": "Settings_Bundle/05_Database_Migrations_and_Seeders/Migrations/2026_09_02_224530_create_insurance_settings_table.php",
+            "filename": "2026_09_02_224530_create_insurance_settings_table.php",
+            "size_bytes": 909,
+            "md5": "4ba7de2914671cc69fc082a63a282169",
+            "classification": "DUPLICATE_OF_RUNTIME",
+            "runtime_counterpart": "database/migrations/2026_09_02_224530_create_insurance_settings_table.php",
+            "runtime_md5": "4ba7de2914671cc69fc082a63a282169",
+            "recommendation": "Safe to archive outside webroot (runtime copy is intact and verified)"
+        },
+        {
+            "relative_path": "Settings_Bundle/05_Database_Migrations_and_Seeders/Migrations/2026_09_03_143730_create_actuarial_settings_table.php",
+            "filename": "2026_09_03_143730_create_actuarial_settings_table.php",
+            "size_bytes": 691,
+            "md5": "3c46440464053766a4a83a8bc861b045",
+            "classification": "DUPLICATE_OF_RUNTIME",
+            "runtime_counterpart": "database/migrations/2026_09_03_143730_create_actuarial_settings_table.php",
+            "runtime_md5": "3c46440464053766a4a83a8bc861b045",
+            "recommendation": "Safe to archive outside webroot (runtime copy is intact and verified)"
+        },
+        {
+            "relative_path": "Settings_Bundle/05_Database_Migrations_and_Seeders/Migrations/2026_09_03_143731_create_secondment_rates_table.php",
+            "filename": "2026_09_03_143731_create_secondment_rates_table.php",
+            "size_bytes": 682,
+            "md5": "2f7f9ed50140e45513e8eb1797822191",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "database/migrations/2026_09_03_143731_create_secondment_rates_table.php",
+            "runtime_md5": "d1130af0c971fb0f742b2b2406dfd9b3",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/05_Database_Migrations_and_Seeders/Migrations/2026_09_03_143831_create_exit_age_percentages_table.php",
+            "filename": "2026_09_03_143831_create_exit_age_percentages_table.php",
+            "size_bytes": 638,
+            "md5": "e949997f2cc3a267dbdb6bf6d2b75e1c",
+            "classification": "DUPLICATE_OF_RUNTIME",
+            "runtime_counterpart": "database/migrations/2026_09_03_143831_create_exit_age_percentages_table.php",
+            "runtime_md5": "e949997f2cc3a267dbdb6bf6d2b75e1c",
+            "recommendation": "Safe to archive outside webroot (runtime copy is intact and verified)"
+        },
+        {
+            "relative_path": "Settings_Bundle/05_Database_Migrations_and_Seeders/Migrations/2026_09_03_143925_create_contribution_rates_table.php",
+            "filename": "2026_09_03_143925_create_contribution_rates_table.php",
+            "size_bytes": 886,
+            "md5": "8088252a6d1864a1251c225b53fe7946",
+            "classification": "DUPLICATE_OF_RUNTIME",
+            "runtime_counterpart": "database/migrations/2026_09_03_143925_create_contribution_rates_table.php",
+            "runtime_md5": "8088252a6d1864a1251c225b53fe7946",
+            "recommendation": "Safe to archive outside webroot (runtime copy is intact and verified)"
+        },
+        {
+            "relative_path": "Settings_Bundle/05_Database_Migrations_and_Seeders/Migrations/2026_09_09_125113_make_effective_from_nullable_in_settings_table.php",
+            "filename": "2026_09_09_125113_make_effective_from_nullable_in_settings_table.php",
+            "size_bytes": 964,
+            "md5": "ab06352fec3231a135961ddf8ccba624",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "database/migrations/2026_09_09_125113_make_effective_from_nullable_in_settings_table.php",
+            "runtime_md5": "2943d39ee6645e309fc22c2b8ba63a7e",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/05_Database_Migrations_and_Seeders/Migrations/2026_09_15_080955_create_report_signatures_table.php",
+            "filename": "2026_09_15_080955_create_report_signatures_table.php",
+            "size_bytes": 866,
+            "md5": "a70ebc824455a356e5efdd984641c232",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "database/migrations/2026_09_15_080955_create_report_signatures_table.php",
+            "runtime_md5": "4eaffee96e82f71909502f28b6092a0f",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/05_Database_Migrations_and_Seeders/Migrations/2026_09_30_150348_create_benefit_types_table.php",
+            "filename": "2026_09_30_150348_create_benefit_types_table.php",
+            "size_bytes": 2131,
+            "md5": "cff4f32d4ad60d265a7f2d1c649fca0d",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "database/migrations/2026_09_30_150348_create_benefit_types_table.php",
+            "runtime_md5": "366bce87788d7ec888e23b604de1fc9e",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/05_Database_Migrations_and_Seeders/Migrations/2026_10_01_030736_create_membership_fees_table.php",
+            "filename": "2026_10_01_030736_create_membership_fees_table.php",
+            "size_bytes": 769,
+            "md5": "139f5342b92ed6ceaac617b166dbc6fc",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "database/migrations/2026_10_01_030736_create_membership_fees_table.php",
+            "runtime_md5": "234591850eac9ec44d9daf900099b847",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/05_Database_Migrations_and_Seeders/Migrations/2026_10_01_035023_create_financial_setting_archives_table.php",
+            "filename": "2026_10_01_035023_create_financial_setting_archives_table.php",
+            "size_bytes": 990,
+            "md5": "6d0567ea6c24626bf19b908ac4e68d44",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "database/migrations/2026_10_01_035023_create_financial_setting_archives_table.php",
+            "runtime_md5": "47350fb2be57729e2c93db7d36c2547f",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/05_Database_Migrations_and_Seeders/Migrations/2026_10_06_110000_create_actuarial_studies_table.php",
+            "filename": "2026_10_06_110000_create_actuarial_studies_table.php",
+            "size_bytes": 2721,
+            "md5": "59132aae7cce229c35333be96747f9f4",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "database/migrations/2026_10_06_110000_create_actuarial_studies_table.php",
+            "runtime_md5": "9d333dbb06fd6306e6d0ec8ca60d8766",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/05_Database_Migrations_and_Seeders/Migrations/2026_10_06_120000_add_bylaw_dossier_fields_to_actuarial_studies_table.php",
+            "filename": "2026_10_06_120000_add_bylaw_dossier_fields_to_actuarial_studies_table.php",
+            "size_bytes": 4050,
+            "md5": "0e60b79949df0bb09392e749f9945a4b",
+            "classification": "DUPLICATE_OF_RUNTIME",
+            "runtime_counterpart": "database/migrations/2026_10_06_120000_add_bylaw_dossier_fields_to_actuarial_studies_table.php",
+            "runtime_md5": "0e60b79949df0bb09392e749f9945a4b",
+            "recommendation": "Safe to archive outside webroot (runtime copy is intact and verified)"
+        },
+        {
+            "relative_path": "Settings_Bundle/05_Database_Migrations_and_Seeders/Migrations/2026_10_08_000001_create_bank_return_rates_table.php",
+            "filename": "2026_10_08_000001_create_bank_return_rates_table.php",
+            "size_bytes": 1130,
+            "md5": "4ecc97597f3c92cb3e1947b728cd150a",
+            "classification": "DUPLICATE_OF_RUNTIME",
+            "runtime_counterpart": "database/migrations/2026_10_08_000001_create_bank_return_rates_table.php",
+            "runtime_md5": "4ecc97597f3c92cb3e1947b728cd150a",
+            "recommendation": "Safe to archive outside webroot (runtime copy is intact and verified)"
+        },
+        {
+            "relative_path": "Settings_Bundle/05_Database_Migrations_and_Seeders/Migrations/2026_10_10_000001_create_fund_profiles_table.php",
+            "filename": "2026_10_10_000001_create_fund_profiles_table.php",
+            "size_bytes": 3276,
+            "md5": "26bcc182f0a8523d8bd271204aea98f4",
+            "classification": "DUPLICATE_OF_RUNTIME",
+            "runtime_counterpart": "database/migrations/2026_10_10_000001_create_fund_profiles_table.php",
+            "runtime_md5": "26bcc182f0a8523d8bd271204aea98f4",
+            "recommendation": "Safe to archive outside webroot (runtime copy is intact and verified)"
+        },
+        {
+            "relative_path": "Settings_Bundle/05_Database_Migrations_and_Seeders/Migrations/2026_10_12_190836_add_contribution_rate_to_member_career_movements_table.php",
+            "filename": "2026_10_12_190836_add_contribution_rate_to_member_career_movements_table.php",
+            "size_bytes": 1013,
+            "md5": "c1adf38f8728209e9ed8df9e602b5b89",
+            "classification": "DUPLICATE_OF_RUNTIME",
+            "runtime_counterpart": "database/migrations/2026_10_12_190836_add_contribution_rate_to_member_career_movements_table.php",
+            "runtime_md5": "c1adf38f8728209e9ed8df9e602b5b89",
+            "recommendation": "Safe to archive outside webroot (runtime copy is intact and verified)"
+        },
+        {
+            "relative_path": "Settings_Bundle/05_Database_Migrations_and_Seeders/Migrations/2026_10_13_040100_create_fund_operators_table.php",
+            "filename": "2026_10_13_040100_create_fund_operators_table.php",
+            "size_bytes": 1859,
+            "md5": "5ff3a95c8a9cc82019c6f7a180d2be49",
+            "classification": "DUPLICATE_OF_RUNTIME",
+            "runtime_counterpart": "database/migrations/2026_10_13_040100_create_fund_operators_table.php",
+            "runtime_md5": "5ff3a95c8a9cc82019c6f7a180d2be49",
+            "recommendation": "Safe to archive outside webroot (runtime copy is intact and verified)"
+        },
+        {
+            "relative_path": "Settings_Bundle/05_Database_Migrations_and_Seeders/Seeders/ActuarialSettingSeeder.php",
+            "filename": "ActuarialSettingSeeder.php",
+            "size_bytes": 3041,
+            "md5": "07852af2ef77efc5b937bdb6f039326c",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "database/seeders/ActuarialSettingSeeder.php",
+            "runtime_md5": "241b74ecd4f13097af5f56344dc5182d",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/05_Database_Migrations_and_Seeders/Seeders/ActuarialStudySeeder.php",
+            "filename": "ActuarialStudySeeder.php",
+            "size_bytes": 17358,
+            "md5": "de894defea46ed43a9c863f36e7598e6",
+            "classification": "DUPLICATE_OF_RUNTIME",
+            "runtime_counterpart": "database/seeders/ActuarialStudySeeder.php",
+            "runtime_md5": "de894defea46ed43a9c863f36e7598e6",
+            "recommendation": "Safe to archive outside webroot (runtime copy is intact and verified)"
+        },
+        {
+            "relative_path": "Settings_Bundle/05_Database_Migrations_and_Seeders/Seeders/BenefitTypeSeeder.php",
+            "filename": "BenefitTypeSeeder.php",
+            "size_bytes": 4926,
+            "md5": "2d9eb289204c2c8c325769dcc405a013",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "database/seeders/BenefitTypeSeeder.php",
+            "runtime_md5": "8fd2fc3e4c6db4f48ee99b1ce1da0f34",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/05_Database_Migrations_and_Seeders/Seeders/FundProfileSeeder.php",
+            "filename": "FundProfileSeeder.php",
+            "size_bytes": 4400,
+            "md5": "5d1a7717d0e5354d0450965f3a942e7a",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "database/seeders/FundProfileSeeder.php",
+            "runtime_md5": "9cb36f273f6e7d65d5b38c008dd3f4cd",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/05_Database_Migrations_and_Seeders/Seeders/MembershipFeeSeeder.php",
+            "filename": "MembershipFeeSeeder.php",
+            "size_bytes": 3503,
+            "md5": "ca655ea41f45c71a66e64d86dc731a81",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "database/seeders/MembershipFeeSeeder.php",
+            "runtime_md5": "3834cc027c2cd267eb3b6914f6b3d707",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/05_Database_Migrations_and_Seeders/Seeders/ReportSignatureSeeder.php",
+            "filename": "ReportSignatureSeeder.php",
+            "size_bytes": 4757,
+            "md5": "5d5427868c49299df6464b4c956ab39c",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "database/seeders/ReportSignatureSeeder.php",
+            "runtime_md5": "9c5980d728d10ea10acf518ec604f8c8",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/05_Database_Migrations_and_Seeders/Seeders/SettingsSeeder.php",
+            "filename": "SettingsSeeder.php",
+            "size_bytes": 2475,
+            "md5": "68ee6e6d46475738cbe64c539c74f3f3",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "database/seeders/SettingsSeeder.php",
+            "runtime_md5": "6feae6c424b5d230f7cbe931888e139e",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/06_Routes/settings_routes_excerpt.php",
+            "filename": "settings_routes_excerpt.php",
+            "size_bytes": 5993,
+            "md5": "5e5d108508f9ea20b2350bd7ed0b89ab",
+            "classification": "STANDALONE_ARTIFACT",
+            "runtime_counterpart": null,
+            "runtime_md5": null,
+            "recommendation": "Review standalone asset before archival"
+        },
+        {
+            "relative_path": "Settings_Bundle/07_Knowledge_Base_and_Architecture_Docs/AGENTS.md",
+            "filename": "AGENTS.md",
+            "size_bytes": 9059,
+            "md5": "696dca8461987c551caa69cf655166df",
+            "classification": "STANDALONE_ARTIFACT",
+            "runtime_counterpart": null,
+            "runtime_md5": null,
+            "recommendation": "Review standalone asset before archival"
+        },
+        {
+            "relative_path": "Settings_Bundle/07_Knowledge_Base_and_Architecture_Docs/AI_EXECUTION_PLAYBOOK.md",
+            "filename": "AI_EXECUTION_PLAYBOOK.md",
+            "size_bytes": 9179,
+            "md5": "3048cbeb5f1f2ccada34d87cf36d4835",
+            "classification": "DUPLICATE_OF_RUNTIME",
+            "runtime_counterpart": "docs/architecture/AI_EXECUTION_PLAYBOOK.md",
+            "runtime_md5": "3048cbeb5f1f2ccada34d87cf36d4835",
+            "recommendation": "Safe to archive outside webroot (runtime copy is intact and verified)"
+        },
+        {
+            "relative_path": "Settings_Bundle/07_Knowledge_Base_and_Architecture_Docs/BYLAWS_AND_SYSTEM_MODULES.md",
+            "filename": "BYLAWS_AND_SYSTEM_MODULES.md",
+            "size_bytes": 14587,
+            "md5": "699707a5d992266b951bb8a706d6abf0",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "docs/architecture/BYLAWS_AND_SYSTEM_MODULES.md",
+            "runtime_md5": "fa50ea87e50e8a5b198fc2ede2402532",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/07_Knowledge_Base_and_Architecture_Docs/DATABASE_INVARIANTS.md",
+            "filename": "DATABASE_INVARIANTS.md",
+            "size_bytes": 5443,
+            "md5": "5c5436a6759c37b702af2f7e13d23668",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "docs/architecture/DATABASE_INVARIANTS.md",
+            "runtime_md5": "a64afada67325ba46e26459ad59ac28e",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/07_Knowledge_Base_and_Architecture_Docs/FINANCIAL_ARCHITECTURE.md",
+            "filename": "FINANCIAL_ARCHITECTURE.md",
+            "size_bytes": 8035,
+            "md5": "e26d77d4957b2349873cdc3d3f20e4cd",
+            "classification": "HISTORICAL_SNAPSHOT",
+            "runtime_counterpart": "docs/architecture/FINANCIAL_ARCHITECTURE.md",
+            "runtime_md5": "2867a93103ed99e7ddc40391c6c61010",
+            "recommendation": "Preserve in archival storage (contains previous version snapshot)"
+        },
+        {
+            "relative_path": "Settings_Bundle/07_Knowledge_Base_and_Architecture_Docs/project_overview.md",
+            "filename": "project_overview.md",
+            "size_bytes": 6661,
+            "md5": "9d768b6bf5f548c3aaf79bcfcb6e2f2c",
+            "classification": "STANDALONE_ARTIFACT",
+            "runtime_counterpart": null,
+            "runtime_md5": null,
+            "recommendation": "Review standalone asset before archival"
+        }
+    ]
+}

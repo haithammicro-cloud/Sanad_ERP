@@ -1,0 +1,87 @@
+{
+    "generated_at": "2026-10-25 00:38:47",
+    "directive": "G8A-02",
+    "total_items": 8,
+    "items": [
+        {
+            "path": "database.zip",
+            "type": "FILE",
+            "category": "ARCHIVE_BACKUP",
+            "size_bytes": 109862,
+            "size_human": "107.29 KB",
+            "md5": "9c539a60715c41262971627c5000a464",
+            "runtime_impact": "NONE (Not accessed by Laravel web runtime)",
+            "security_recommendation": "Store in offline/external deployment storage; exclude from git production webroot."
+        },
+        {
+            "path": "Settings_Bundle.zip",
+            "type": "FILE",
+            "category": "ARCHIVE_BACKUP",
+            "size_bytes": 125752,
+            "size_human": "122.8 KB",
+            "md5": "7856b9e1aa7c3d33ac6344b5ea9a702c",
+            "runtime_impact": "NONE (Not accessed by Laravel web runtime)",
+            "security_recommendation": "Store in offline/external deployment storage; exclude from git production webroot."
+        },
+        {
+            "path": "Sanad5.exe",
+            "type": "FILE",
+            "category": "STANDALONE_EXECUTABLE",
+            "size_bytes": 12800,
+            "size_human": "12.5 KB",
+            "md5": "f985a5e55972fdb9d9f8796ec29bca61",
+            "runtime_impact": "NONE (Not accessed by Laravel web runtime)",
+            "security_recommendation": "Store in offline/external deployment storage; exclude from git production webroot."
+        },
+        {
+            "path": "SanadUpdater.exe",
+            "type": "FILE",
+            "category": "STANDALONE_EXECUTABLE",
+            "size_bytes": 9216,
+            "size_human": "9 KB",
+            "md5": "4ba5fbb524b08640e10c58ccb9b34504",
+            "runtime_impact": "NONE (Not accessed by Laravel web runtime)",
+            "security_recommendation": "Store in offline/external deployment storage; exclude from git production webroot."
+        },
+        {
+            "path": "dist",
+            "type": "DIRECTORY",
+            "category": "DISTRIBUTION_PACKAGES",
+            "file_count": 11035,
+            "size_bytes": 167467296,
+            "size_human": "159.71 MB",
+            "runtime_impact": "NONE (Not loaded during HTTP application bootstrap)",
+            "security_recommendation": "Preserve repository history; exclude from lightweight cloud container deployments."
+        },
+        {
+            "path": "Test",
+            "type": "DIRECTORY",
+            "category": "TESTING_SCRIPTS_AND_FIXTURES",
+            "file_count": 86,
+            "size_bytes": 530143645,
+            "size_human": "505.58 MB",
+            "runtime_impact": "NONE (Not loaded during HTTP application bootstrap)",
+            "security_recommendation": "Preserve repository history; exclude from lightweight cloud container deployments."
+        },
+        {
+            "path": "packaging",
+            "type": "DIRECTORY",
+            "category": "DESKTOP_PACKAGING_CONFIG",
+            "file_count": 8,
+            "size_bytes": 59724,
+            "size_human": "0.06 MB",
+            "runtime_impact": "NONE (Not loaded during HTTP application bootstrap)",
+            "security_recommendation": "Preserve repository history; exclude from lightweight cloud container deployments."
+        },
+        {
+            "path": "file restore_seting",
+            "type": "DIRECTORY",
+            "category": "HISTORICAL_SETTING_BACKUPS",
+            "file_count": 2,
+            "size_bytes": 36685,
+            "size_human": "0.03 MB",
+            "runtime_impact": "NONE (Not loaded during HTTP application bootstrap)",
+            "security_recommendation": "Preserve repository history; exclude from lightweight cloud container deployments."
+        }
+    ]
+}

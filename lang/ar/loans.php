@@ -1,0 +1,35 @@
+<?php
+
+return [
+    'new_request' => 'تقديم طلب قرض جديد',
+    'member_info' => 'بيانات العضو',
+    'eligibility_data' => 'بيانات استحقاق القرض',
+    'total_paid' => 'إجمالي الاشتراكات المسددة',
+    'max_allowed' => 'الحد الأقصى المسموح (75%)',
+    'interest_rate' => 'الفائدة السنوية المطبقة',
+    'max_duration' => 'الحد الأقصى للسداد',
+    'months' => 'شهراً',
+    'loan_details' => 'إدخال بيانات القرض المطلوبة',
+    'requested_amount' => 'المبلغ المطلوب صرفه (بالجنيه) *',
+    'duration_months' => 'مدة السداد بالشهور *',
+    'request_date' => 'تاريخ الطلب *',
+    'calculate_save' => 'حساب الأقساط وحفظ الطلب',
+    'cancel' => 'إلغاء',
+
+    // Approvals Screen
+    'approvals_memo' => 'مذكرة اعتماد القروض',
+    'approvals_desc' => 'طلبات القروض المعروضة على السلطة المختصة للاعتماد والموافقة على الصرف.',
+    'pending_list' => 'قائمة الطلبات تحت الإجراء (Pending)',
+    'emp_id' => 'رقم الموظف',
+    'member_name' => 'اسم العضو',
+    'amount' => 'قيمة القرض',
+    'total_with_interest' => 'الإجمالي بالفوائد',
+    'normal_installment' => 'القسط العادي',
+    'first_installment' => 'القسط الأول',
+    'actions' => 'إجراءات الاعتماد',
+    'approve' => 'اعتماد',
+    'reject' => 'رفض',
+    'no_pending' => 'لا توجد طلبات قروض معلقة في الوقت الحالي.',
+    'confirm_approve' => 'هل أنت متأكد من اعتماد هذا القرض؟',
+    'confirm_reject' => 'هل أنت متأكد من رفض وحذف هذا الطلب؟',
+];

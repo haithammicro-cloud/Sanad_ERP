@@ -1,0 +1,6 @@
+@extends('layouts.app')
+
+@section('content')
+<div class="d-flex justify-content-between align-items-center mb-4"><div><h1 class="h3 mb-1">اشتراك {{ $subscriptionEnrollment->member?->name }}</h1><p class="text-muted mb-0">تاريخ البداية {{ $subscriptionEnrollment->start_date->format('Y-m-d') }}</p></div><a href="{{ route('subscription-enrollments.edit', $subscriptionEnrollment) }}" class="btn btn-primary">تحديث الحالة</a></div>
+<div class="card border-0 shadow-sm"><div class="card-body"><dl class="row mb-0"><dt class="col-sm-4">الأجر وقت التأسيس</dt><dd class="col-sm-8">{{ number_format($subscriptionEnrollment->salary_at_enrollment, 2) }}</dd><dt class="col-sm-4">نسبة الأجر الأولى</dt><dd class="col-sm-8">{{ $subscriptionEnrollment->salary_share_percentage }}%</dd><dt class="col-sm-4">نسبة السن</dt><dd class="col-sm-8">{{ $subscriptionEnrollment->age_rate_percentage }}%</dd><dt class="col-sm-4">المطالبة الأولى</dt><dd class="col-sm-8 fw-bold">{{ number_format($subscriptionEnrollment->initial_claim_amount, 2) }}</dd><dt class="col-sm-4">الحالة</dt><dd class="col-sm-8">{{ $subscriptionEnrollment->status }}</dd></dl></div></div>
+@endsection

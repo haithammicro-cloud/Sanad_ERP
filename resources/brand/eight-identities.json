@@ -1,0 +1,135 @@
+{
+  "tokenNote": "جميع القيم اللونية HEX و HSL متوافقة مع معايير WCAG AA ومصممة للاستخدام المحلي دون اتصال بالإنترنت.",
+  "identities": {
+    "ledger_waha": {
+      "nameAr": "دفتر الأستاذ (مدمجة مع الواحة)",
+      "family": "editorial-accounting",
+      "colors": {
+        "bg": "#FAF8F3", "surface": "#FFFFFF", "ink": "#1E2A30", "inkSoft": "#46545B",
+        "line": "#E2DED3", "lineStrong": "#C9C4B6",
+        "primary": "#17675B", "onPrimary": "#FFFFFF", "primaryTint": "#E2F1EC", "accent": "#17675B",
+        "topbarBg": "#FFFFFF", "topbarInk": "#1E2A30",
+        "sidebarBg": "#FFFFFF", "sidebarInk": "#46545B", "sidebarActiveBg": "#E2F1EC", "sidebarActiveInk": "#17675B",
+        "thBg": "#F1EEE5", "thInk": "#46545B", "rowAlt": "#FCFBF8",
+        "ok": "#1B6B4A", "okBg": "#E3F3EA", "warn": "#7A4E00", "warnBg": "#FFF1D6", "danger": "#A12B22", "dangerBg": "#FBE7E4"
+      },
+      "type": { "body": "Cairo", "head": "Cairo", "headWeight": 700, "fsBase": "13.5px" },
+      "shape": { "radiusControl": "8px", "radiusCard": "8px", "radiusPill": "20px", "rowPadY": "8px", "rowPadX": "14px" },
+      "style": { "status": "soft", "kpi": "inline-card", "th": "filled", "navLayout": "sidebar" }
+    },
+    "mizan": {
+      "nameAr": "الميزان (رسمية سيادية)",
+      "family": "institutional-formal",
+      "colors": {
+        "bg": "#F3F5F8", "surface": "#FFFFFF", "ink": "#17203A", "inkSoft": "#44506B",
+        "line": "#D9DEE8", "lineStrong": "#9AA6BD",
+        "primary": "#14284B", "onPrimary": "#FFFFFF", "primaryTint": "#E8EDF6", "accent": "#B8892B", "accentText": "#7A5A12",
+        "topbarBg": "#FFFFFF", "topbarInk": "#17203A",
+        "sidebarBg": "#14284B", "sidebarInk": "#D7DFEE", "sidebarActiveBg": "#1F3866", "sidebarActiveInk": "#F0C96B",
+        "thBg": "#14284B", "thInk": "#FFFFFF", "rowAlt": "#FFFFFF",
+        "ok": "#1E6B4A", "okBg": "#E4F2EA", "okBorder": "#A9D3BD",
+        "warn": "#7A5A12", "warnBg": "#FBF1D8", "warnBorder": "#E3C987",
+        "danger": "#9B2226", "dangerBg": "#FBE9E9", "dangerBorder": "#E3A9AB"
+      },
+      "type": { "body": "Tajawal", "head": "Amiri", "headWeight": 700, "fsBase": "15px" },
+      "shape": { "radiusControl": "3px", "radiusCard": "3px", "radiusPill": "3px", "rowPadY": "13px", "rowPadX": "16px" },
+      "style": { "status": "outline", "kpi": "top-accent-border", "th": "filled-dark", "navLayout": "sidebar", "titleUnderline": "accent" }
+    },
+    "asala": {
+      "nameAr": "الأصالة (عنابي تراثي)",
+      "family": "editorial-heritage",
+      "colors": {
+        "bg": "#F6F4F4", "surface": "#FFFFFF", "ink": "#261A1F", "inkSoft": "#55464C",
+        "line": "#E4DCDF", "lineStrong": "#BFAFB5",
+        "primary": "#7A1F36", "onPrimary": "#FFFFFF", "primaryTint": "#F6E8EC", "accent": "#E8C98F", "accentText": "#8A5F23",
+        "topbarBg": "#7A1F36", "topbarInk": "#F3DDE3", "topActiveBg": "#FFFFFF", "topActiveInk": "#7A1F36",
+        "sidebarBg": "#7A1F36", "sidebarInk": "#F3DDE3", "sidebarActiveBg": "#FFFFFF", "sidebarActiveInk": "#7A1F36",
+        "thBg": "#F6E8EC", "thInk": "#7A1F36", "rowAlt": "#FFFFFF",
+        "ok": "#1B6B4A", "okBg": "#E3F3EA", "warn": "#7A4E00", "warnBg": "#FBF0DA", "danger": "#9B1C31", "dangerBg": "#FBE4E7"
+      },
+      "type": { "body": "Cairo", "head": "Cairo", "headWeight": 700, "fsBase": "14px" },
+      "shape": { "radiusControl": "24px", "radiusCard": "14px", "radiusPill": "20px", "rowPadY": "13px", "rowPadX": "18px" },
+      "style": { "status": "soft", "kpi": "card-primary-value", "th": "filled-tint", "navLayout": "topnav", "navFallback": "sidebar" }
+    },
+    "hibr": {
+      "nameAr": "الحبر (تحريرية بسيطة)",
+      "family": "quiet-minimal",
+      "colors": {
+        "bg": "#FAFAF9", "surface": "#FFFFFF", "ink": "#111111", "inkSoft": "#4A4A4A",
+        "line": "#E3E3E1", "lineStrong": "#8A8A8A",
+        "primary": "#111111", "onPrimary": "#FFFFFF", "primaryTint": "#EFEFED", "accent": "#B83A0A",
+        "topbarBg": "#111111", "topbarInk": "#FFFFFF",
+        "sidebarBg": "#FFFFFF", "sidebarInk": "#4A4A4A", "sidebarActiveBg": null, "sidebarActiveInk": "#B83A0A",
+        "thBg": null, "thInk": "#111111", "rowAlt": null,
+        "ok": "#1E6B4A", "okBg": null, "warn": "#7A4E00", "warnBg": null, "danger": "#9F1239", "dangerBg": null
+      },
+      "type": { "body": "Cairo", "head": "NotoKufiArabic", "headWeight": 700, "fsBase": "14px" },
+      "shape": { "radiusControl": "2px", "radiusCard": "2px", "radiusPill": "2px", "rowPadY": "12px", "rowPadX": "12px" },
+      "style": { "status": "outline-text", "kpi": "open-stats-rules", "th": "bottom-rule-2px", "navLayout": "sidebar", "navActiveMarker": "square" }
+    },
+    "canva_spectrum": {
+      "nameAr": "طيف الابتكار — Canva FinSpectrum",
+      "family": "tech-modern",
+      "colors": {
+        "bg": "#F8FAFC", "surface": "#FFFFFF", "ink": "#0F172A", "inkSoft": "#64748B",
+        "line": "#E2E8F0", "lineStrong": "#CBD5E1",
+        "primary": "#4F46E5", "onPrimary": "#FFFFFF", "primaryTint": "#EEF2FF", "accent": "#0E7490", "accentText": "#0E7490",
+        "topbarBg": "#FFFFFF", "topbarInk": "#0F172A",
+        "sidebarBg": "#FFFFFF", "sidebarInk": "#64748B", "sidebarActiveBg": "#EEF2FF", "sidebarActiveInk": "#4F46E5",
+        "thBg": "#F1F5F9", "thInk": "#0F172A", "rowAlt": "#F8FAFC",
+        "ok": "#065F46", "okBg": "#D1FAE5", "warn": "#92400E", "warnBg": "#FEF3C7", "danger": "#991B1B", "dangerBg": "#FEE2E2"
+      },
+      "type": { "body": "Tajawal", "head": "Cairo", "headWeight": 700, "fsBase": "14px" },
+      "shape": { "radiusControl": "10px", "radiusCard": "12px", "radiusPill": "30px", "rowPadY": "10px", "rowPadX": "16px" },
+      "style": { "status": "soft", "kpi": "gradient-accent", "th": "filled", "navLayout": "topbar" }
+    },
+    "canva_emerald": {
+      "nameAr": "النمو الأخضر — Canva Emerald Eco",
+      "family": "sustainability-growth",
+      "colors": {
+        "bg": "#F4F7F5", "surface": "#FFFFFF", "ink": "#132E27", "inkSoft": "#4D6B62",
+        "line": "#D1E0D9", "lineStrong": "#A3BFB2",
+        "primary": "#047857", "onPrimary": "#FFFFFF", "primaryTint": "#E6EFEA", "accent": "#92400E", "accentText": "#92400E",
+        "topbarBg": "#FFFFFF", "topbarInk": "#132E27",
+        "sidebarBg": "#064E3B", "sidebarInk": "#D1E0D9", "sidebarActiveBg": "#047857", "sidebarActiveInk": "#FFFFFF",
+        "thBg": "#E6EFEA", "thInk": "#064E3B", "rowAlt": "#F9FBFA",
+        "ok": "#065F46", "okBg": "#D1FAE5", "warn": "#92400E", "warnBg": "#FEF3C7", "danger": "#991B1B", "dangerBg": "#FEE2E2"
+      },
+      "type": { "body": "Cairo", "head": "Amiri", "headWeight": 700, "fsBase": "14px" },
+      "shape": { "radiusControl": "8px", "radiusCard": "10px", "radiusPill": "20px", "rowPadY": "10px", "rowPadX": "16px" },
+      "style": { "status": "soft", "kpi": "top-accent-border", "th": "filled-tint", "navLayout": "sidebar" }
+    },
+    "canva_obsidian": {
+      "nameAr": "أوبسيديان الفاخر — Canva Obsidian Luxury",
+      "family": "executive-dark",
+      "colors": {
+        "bg": "#0B1120", "surface": "#1E293B", "ink": "#F8FAFC", "inkSoft": "#94A3B8",
+        "line": "#334155", "lineStrong": "#475569",
+        "primary": "#F59E0B", "onPrimary": "#0F172A", "primaryTint": "#334155", "accent": "#38BDF8", "accentText": "#38BDF8",
+        "topbarBg": "#0F172A", "topbarInk": "#F8FAFC",
+        "sidebarBg": "#0F172A", "sidebarInk": "#94A3B8", "sidebarActiveBg": "#1E293B", "sidebarActiveInk": "#F59E0B",
+        "thBg": "#0F172A", "thInk": "#F59E0B", "rowAlt": "#172338",
+        "ok": "#34D399", "okBg": "#064E3B", "warn": "#FBBF24", "warnBg": "#78350F", "danger": "#F87171", "dangerBg": "#7F1D1D"
+      },
+      "type": { "body": "Cairo", "head": "NotoKufiArabic", "headWeight": 700, "fsBase": "14px" },
+      "shape": { "radiusControl": "8px", "radiusCard": "10px", "radiusPill": "20px", "rowPadY": "10px", "rowPadX": "16px" },
+      "style": { "status": "outline", "kpi": "dark-cockpit", "th": "filled-dark", "navLayout": "sidebar" }
+    },
+    "canva_studio": {
+      "nameAr": "استوديو الباستيل الإبداعي — Canva Warm Studio",
+      "family": "creative-studio",
+      "colors": {
+        "bg": "#FFFBF7", "surface": "#FFFFFF", "ink": "#292524", "inkSoft": "#78716C",
+        "line": "#F5EBE1", "lineStrong": "#D7C4B7",
+        "primary": "#C2410C", "onPrimary": "#FFFFFF", "primaryTint": "#FFEDD5", "accent": "#0F766E", "accentText": "#0F766E",
+        "topbarBg": "#FFFFFF", "topbarInk": "#292524",
+        "sidebarBg": "#FFFFFF", "sidebarInk": "#78716C", "sidebarActiveBg": "#FFEDD5", "sidebarActiveInk": "#C2410C",
+        "thBg": "#FFEDD5", "thInk": "#9A3412", "rowAlt": "#FFF7ED",
+        "ok": "#166534", "okBg": "#DCFCE7", "warn": "#9A3412", "warnBg": "#FEF3C7", "danger": "#9F1239", "dangerBg": "#FFE4E6"
+      },
+      "type": { "body": "Cairo", "head": "Cairo", "headWeight": 700, "fsBase": "14px" },
+      "shape": { "radiusControl": "10px", "radiusCard": "16px", "radiusPill": "24px", "rowPadY": "12px", "rowPadX": "16px" },
+      "style": { "status": "soft", "kpi": "card-primary-value", "th": "filled-tint", "navLayout": "topbar" }
+    }
+  }
+}

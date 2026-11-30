@@ -1,0 +1,753 @@
+<html xmlns:o='urn:schemas-microsoft-com:office:office'
+      xmlns:w='urn:schemas-microsoft-com:office:word'
+      xmlns='http://www.w3.org/TR/REC-html40'>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>الدليل الإرشادي الشامل لتثبيت وتشغيل نظام سند المالي (Sanad5)</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>100</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+        @page {
+            size: A4 portrait;
+            margin: 2.0cm 1.8cm 2.0cm 1.8cm;
+            mso-header-margin: 1.0cm;
+            mso-footer-margin: 1.0cm;
+        }
+        body {
+            font-family: 'Traditional Arabic', 'Simplified Arabic', Tahoma, Arial, sans-serif;
+            direction: rtl;
+            text-align: right;
+            background-color: #ffffff;
+            color: #111111;
+            font-size: 13pt;
+            line-height: 1.6;
+        }
+        .cover-page {
+            text-align: center;
+            padding-top: 60px;
+            padding-bottom: 80px;
+            page-break-after: always;
+        }
+        .cover-title-org {
+            font-size: 18pt;
+            color: #1a365d;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        .cover-subtitle-law {
+            font-size: 14pt;
+            color: #4a5568;
+            margin-bottom: 40px;
+        }
+        .cover-divider {
+            height: 3pt;
+            background-color: #2b6cb0;
+            width: 80%;
+            margin: 0 auto 50px auto;
+        }
+        .cover-main-title {
+            font-size: 26pt;
+            color: #1a365d;
+            font-weight: bold;
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+        .cover-doc-type {
+            font-size: 17pt;
+            color: #2b6cb0;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+        .cover-desc {
+            font-size: 13pt;
+            color: #4a5568;
+            max-width: 80%;
+            margin: 0 auto 60px auto;
+            line-height: 1.8;
+        }
+        .cover-meta {
+            margin-top: 80px;
+            font-size: 12pt;
+            color: #2d3748;
+            border-top: 1pt solid #cbd5e0;
+            padding-top: 20px;
+            display: inline-block;
+            width: 70%;
+        }
+        h1, h2, h3, h4 {
+            color: #1a365d;
+            font-weight: bold;
+        }
+        h1 {
+            font-size: 19pt;
+            border-bottom: 2pt solid #2b6cb0;
+            padding-bottom: 8px;
+            margin-top: 40px;
+            margin-bottom: 18px;
+        }
+        h2 {
+            font-size: 15pt;
+            color: #2b6cb0;
+            margin-top: 25px;
+            margin-bottom: 12px;
+            border-right: 5pt solid #1a365d;
+            padding-right: 10px;
+        }
+        h3 {
+            font-size: 13.5pt;
+            color: #2d3748;
+            margin-top: 18px;
+            margin-bottom: 8px;
+        }
+        p, li {
+            font-size: 12pt;
+            line-height: 1.6;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 12px;
+            margin-bottom: 20px;
+            font-size: 11pt;
+        }
+        table, th, td {
+            border: 1pt solid #cbd5e0;
+        }
+        th {
+            background-color: #edf2f7;
+            color: #1a365d;
+            font-weight: bold;
+            padding: 8px 6px;
+            text-align: center;
+        }
+        td {
+            padding: 7px 9px;
+            vertical-align: middle;
+        }
+        .text-center { text-align: center; }
+        .text-bold { font-weight: bold; }
+        .font-mono { font-family: 'Consolas', 'Courier New', monospace; font-size: 10pt; direction: ltr; text-align: left; }
+        code {
+            font-family: 'Consolas', 'Courier New', monospace;
+            background-color: #f1f5f9;
+            color: #b91c1c;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 10.5pt;
+            direction: ltr;
+            display: inline-block;
+        }
+        pre {
+            background-color: #0f172a;
+            color: #f8fafc;
+            padding: 14px 18px;
+            border-radius: 6px;
+            font-family: 'Consolas', 'Courier New', monospace;
+            font-size: 10pt;
+            direction: ltr;
+            text-align: left;
+            overflow-x: auto;
+            line-height: 1.45;
+            margin: 14px 0;
+        }
+        .note-box {
+            background-color: #f0fdf4;
+            border-right: 4pt solid #16a34a;
+            padding: 12px 16px;
+            margin: 18px 0;
+            border-radius: 0 6px 6px 0;
+            font-size: 11.5pt;
+        }
+        .warning-box {
+            background-color: #fffbeb;
+            border-right: 4pt solid #d97706;
+            padding: 12px 16px;
+            margin: 18px 0;
+            border-radius: 0 6px 6px 0;
+            font-size: 11.5pt;
+        }
+        .badge {
+            background-color: #e2e8f0;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 9.5pt;
+            font-weight: bold;
+        }
+        .badge-success { background-color: #dcfce7; color: #15803d; }
+        .badge-primary { background-color: #dbeafe; color: #1e40af; }
+        .page-break { page-break-after: always; }
+        .diagram-box {
+            background-color: #f8fafc;
+            border: 1pt solid #cbd5e1;
+            padding: 15px;
+            margin: 15px 0;
+            text-align: center;
+            font-family: 'Consolas', monospace;
+            font-size: 9.5pt;
+            line-height: 1.3;
+            direction: ltr;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- صفحة الغلاف الرسمية -->
+    <div class="cover-page">
+        <div class="cover-title-org">الهيئة العامة للطرق والكباري</div>
+        <div class="cover-subtitle-law">صندوق التأمين الخاص للعاملين (قرار وزير الاقتصاد رقم 548 لسنة 1994)</div>
+        <div class="cover-divider"></div>
+        
+        <div class="cover-main-title">نظام سند المالي والمحاسبي الموحد<br>(Sanad 5 Enterprise Financial Engine)</div>
+        <div class="cover-doc-type">دليل التشغيل والتثبيت ومعمارية الخادم والشبكات الشامل</div>
+        
+        <div class="cover-desc">
+            دليل فني وإجرائي متكامل يتضمن خطوات تثبيت وتشغيل المنظومة لأول مرة على بيئات Windows و Linux، مع الروابط الرسمية لكافة الأدوات والبرمجيات المساعدة، وشرح معمارية تشغيل الخادم المركزي وربط المستخدمين بالشبكة الداخلية (LAN) والإنترنت المشفر (Tailscale Mesh VPN).
+        </div>
+
+        <div class="cover-meta">
+            <strong>الإصدار الفني:</strong> 5.0 Enterprise &nbsp;|&nbsp; 
+            <strong>تاريخ الاعتماد:</strong> أكتوبر 2026 &nbsp;|&nbsp; 
+            <strong>البيئة الحاكمة:</strong> التدقيق الجنائي المالي واشتراطات الرقابة المالية (FRA)
+        </div>
+    </div>
+
+    <!-- فهرس المحتويات -->
+    <h1>فهرس المحتويات</h1>
+    <ul>
+        <li><strong>الفصل الأول:</strong> المقدمة والمعمارية التقنية لنظام سند 5</li>
+        <li><strong>الفصل الثاني:</strong> جدول المتطلبات الأساسية وروابط التحميل الرسمية المباشرة</li>
+        <li><strong>الفصل الثالث:</strong> دليل التثبيت والتشغيل لأول مرة على بيئة Windows (مع Laragon)</li>
+        <li><strong>الفصل الرابع:</strong> دليل التثبيت والتشغيل على خوادم Linux (Ubuntu / Debian مع Nginx)</li>
+        <li><strong>الفصل الخامس:</strong> معمارية الخادم والعميل: التشغيل عبر الشبكة الداخلية (LAN)</li>
+        <li><strong>الفصل السادس:</strong> التشغيل والربط عبر الإنترنت بين الفروع والمقرات (WAN & VPN)</li>
+        <li><strong>الفصل السابع:</strong> الجدولة الدورية، النسخ الاحتياطي التلقائي، والتعافي من الكوارث</li>
+    </ul>
+
+    <div class="page-break"></div>
+
+    <!-- الفصل الأول -->
+    <h1>الفصل الأول: المقدمة والمعمارية التقنية</h1>
+    <p>
+        يمثل نظام <strong>سند 5 (Sanad5)</strong> المنظومة المالية والمحاسبية والاكتوارية المغلقة لصندوق التأمين الخاص للعاملين بالهيئة العامة للطرق والكباري، المؤسس بقرار وزير الاقتصاد رقم 548 لسنة 1994.
+    </p>
+    <p>
+        تعتمد المنظومة على نموذج المعمارية ثلاثية الطبقات (Three-Tier Architecture) حيث يعمل التطبيق وقاعدة البيانات على خادم مركزي واحد أو خوادم موزعة، ويتم الوصول إليها من قِبل المحاسبين والمراجعين عبر متصفحات الويب الحديثة، مما يلغي تماماً الحاجة لتثبيت أي برامج متخصصة على أجهزة الموظفين.
+    </p>
+
+    <div class="diagram-box">
++-------------------------------------------------------------------------+
+|                        أجهزة المستخدمين (Clients)                       |
+|          (متصفح Google Chrome / Microsoft Edge / Mozilla Firefox)        |
++------------------------------------+------------------------------------+
+                                     |
+                       [ بروتوكول HTTP / HTTPS ]
+                 [ شبكة محلية LAN أو VPN مشفر أو إنترنت ]
+                                     |
++------------------------------------v------------------------------------+
+|                       الخادم المركزي (Server Host)                      |
+|  +-------------------------------------------------------------------+  |
+|  | خادم الويب: Nginx أو Apache (إدارة الاتصالات والوسائط والمنافذ)   |  |
+|  +---------------------------------+---------------------------------+  |
+|                                    | (FastCGI / PHP-FPM)                |
+|  +---------------------------------v---------------------------------+  |
+|  | بيئة التشغيل الخلفية: PHP 8.3 + إطار عمل Laravel 11/12            |  |
+|  | - محرك اليومية العامة والقيد المزدوج غير القابل للحذف             |  |
+|  | - مكتبة bcmath للحسابات الاكتوارية عالية الدقة بدون أخطاء تقريب   |  |
+|  | - محرك القواعد اللائحية (قرار 548 لسنة 1994)                      |  |
+|  +---------------------------------+---------------------------------+  |
+|                                    | (PDO MySQL Driver)                 |
+|  +---------------------------------v---------------------------------+  |
+|  | محرك قاعدة البيانات: MySQL 8.0+ أو MariaDB 10.11+                 |  |
+|  | (معاملات ذرية DB Transactions + أقفال تشاؤمية ضد سباق العمليات)   |  |
+|  +-------------------------------------------------------------------+  |
++-------------------------------------------------------------------------+
+    </div>
+
+    <!-- الفصل الثاني -->
+    <h1>الفصل الثاني: المتطلبات الأساسية وروابط التحميل الرسمية المباشرة</h1>
+    <p>
+        حرصاً على سلامة البيانات والتحقق الجنائي من أمان المصدر، يجب تحميل كافة البرمجيات حصرياً من <strong>مواقعها الرسمية الموثوقة</strong>:
+    </p>
+
+    <table>
+        <thead>
+            <tr>
+                <th style="width: 20%;">البرنامج / الأداة</th>
+                <th style="width: 15%;">الإصدار الأدنى</th>
+                <th style="width: 30%;">الغرض الوظيفي في المنظومة</th>
+                <th style="width: 35%;">رابط التحميل الرسمي المباشر</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="text-bold">PHP</td>
+                <td class="text-center font-mono">8.3.x</td>
+                <td>لغة البرمجة الخلفية المشغلة لمحرك سند المالي</td>
+                <td class="font-mono">
+                    <a href="https://windows.php.net/download/">https://windows.php.net/download/</a><br>
+                    <a href="https://www.php.net/downloads">https://www.php.net/downloads</a>
+                </td>
+            </tr>
+            <tr>
+                <td class="text-bold">Laragon Full (ويندوز)</td>
+                <td class="text-center font-mono">6.0+ Full</td>
+                <td>بيئة خادم محلية متكاملة وسريعة (WAMP) تدعم Apache و MySQL و PHP بنقرة واحدة</td>
+                <td class="font-mono"><a href="https://laragon.org/download/">https://laragon.org/download/</a></td>
+            </tr>
+            <tr>
+                <td class="text-bold">Composer</td>
+                <td class="text-center font-mono">2.7+</td>
+                <td>مدير الحزم والمكتبات المحاسبية لبيئة PHP</td>
+                <td class="font-mono"><a href="https://getcomposer.org/download/">https://getcomposer.org/download/</a></td>
+            </tr>
+            <tr>
+                <td class="text-bold">Node.js & NPM</td>
+                <td class="text-center font-mono">LTS (20 أو 22)</td>
+                <td>مدير حزم الواجهة الأمامية وبناء ملفات التنسيق CSS والجافاسكريبت</td>
+                <td class="font-mono"><a href="https://nodejs.org/en/download/">https://nodejs.org/en/download/</a></td>
+            </tr>
+            <tr>
+                <td class="text-bold">Git for Windows</td>
+                <td class="text-center font-mono">2.40+</td>
+                <td>إدارة الإصدارات البرمجية وتحديث الأكواد بأمان</td>
+                <td class="font-mono"><a href="https://git-scm.com/downloads">https://git-scm.com/downloads</a></td>
+            </tr>
+            <tr>
+                <td class="text-bold">MySQL Server</td>
+                <td class="text-center font-mono">8.0 أو 8.4 LTS</td>
+                <td>محرك قاعدة البيانات العلائقية الرئيسي لحفظ القيود والأعضاء</td>
+                <td class="font-mono"><a href="https://dev.mysql.com/downloads/mysql/">https://dev.mysql.com/downloads/mysql/</a></td>
+            </tr>
+            <tr>
+                <td class="text-bold">HeidiSQL</td>
+                <td class="text-center font-mono">أحدث إصدار</td>
+                <td>أداة إدارة قواعد البيانات الرسومية، وإجراء النسخ الاحتياطي اليدوي السريع</td>
+                <td class="font-mono"><a href="https://www.heidisql.com/download.php">https://www.heidisql.com/download.php</a></td>
+            </tr>
+            <tr>
+                <td class="text-bold">Tailscale VPN</td>
+                <td class="text-center font-mono">أحدث إصدار</td>
+                <td>أداة الربط المشفرة بين المقرات والفروع عبر الإنترنت بأمان بنكي ودون فتح بورتات</td>
+                <td class="font-mono"><a href="https://tailscale.com/download">https://tailscale.com/download</a></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="warning-box">
+        <strong>تنبيه فني هام بشأن ملحقات PHP:</strong>
+        يجب التأكد من تفعيل ملحق <code>extension=bcmath</code> داخل ملف <code>php.ini</code>؛ حيث يعتمد محرك الحسابات المالية والاكتوارية في صندوق سند بالكامل على هذه المكتبة لضمان دقة العمليات الحسابية ومنع أخطاء الكسور العشرية المعتادة.
+    </div>
+
+    <div class="page-break"></div>
+
+    <!-- الفصل الثالث -->
+    <h1>الفصل الثالث: دليل التثبيت والتشغيل لأول مرة على بيئة Windows</h1>
+    <p>
+        يوصى باستخدام بيئة **Laragon** على أجهزة ويندوز لخفتها الفائقة وعدم استهلاكها لموارد الجهاز، بالإضافة لدعمها التلقائي للربط بالشبكة المحلية.
+    </p>
+
+    <h2>الخطوة 1: تثبيت حزم التشغيل</h2>
+    <ol>
+        <li>قم بتحميل وتثبيت <strong>Laragon Full</strong> في المسار الافتراضي <code>C:\laragon</code>.</li>
+        <li>قم بتثبيت <strong>Node.js LTS</strong> و <strong>Git for Windows</strong> بتثبيت افتراضي.</li>
+        <li>قم بتثبيت <strong>Composer</strong> واختر مسار ملف <code>php.exe</code> داخل مجلد Laragon.</li>
+    </ol>
+
+    <h2>الخطوة 2: التحقق من ملحقات PHP في Laragon</h2>
+    <p>
+        من واجهة Laragon، اضغط بزر الفأرة الأيمن -> اختر <strong>PHP</strong> -> اختر <strong>php.ini</strong>. ابحث عن السطور التالية وتأكد من عدم وجود علامة الفاصلة المنقوطة <code>;</code> في بدايتها:
+    </p>
+    <pre>extension=bcmath
+extension=curl
+extension=fileinfo
+extension=gd
+extension=mbstring
+extension=openssl
+extension=pdo_mysql
+extension=pdo_sqlite
+extension=sqlite3
+extension=zip</pre>
+    <p>احفظ الملف ثم اضغط على زر <strong>Stop</strong> ثم <strong>Start All</strong> في واجهة Laragon.</p>
+
+    <h2>الخطوة 3: وضع ملفات المشروع وإعداد البيئة</h2>
+    <p>
+        انسخ مجلد المشروع <code>Sanad5</code> ليكون داخل مسار الويب في Laragon: <code>C:\laragon\www\Sanad5</code>.
+    </p>
+    <p>
+        افتح شاشة الأوامر بالضغط على زر <strong>Terminal</strong> داخل Laragon، وتأكد من أنك داخل مجلد المشروع:
+    </p>
+    <pre>cd C:\laragon\www\Sanad5
+
+# 1. نسخ ملف الإعدادات البيئية
+copy .env.example .env
+
+# 2. تثبيت الحزم البرمجية بدون حزم التطوير
+composer install --no-dev --optimize-autoloader
+
+# 3. بناء وتجميع ملفات الواجهة والستايل
+npm install
+npm run build</pre>
+
+    <h2>الخطوة 4: بناء قاعدة البيانات وتفعيل الثوابت المعتمدة</h2>
+    <pre># 1. إنشاء قاعدة بيانات جديدة باسم sanad4
+mysql -u root -e "CREATE DATABASE IF NOT EXISTS sanad4 CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;"
+
+# 2. توليد مفتاح التشفير الفريد للنظام
+php artisan key:generate
+
+# 3. بناء الجداول والفهارس المحاسبية
+php artisan migrate --force
+
+# 4. استعادة كافة الإعدادات واللوائح والنسب المعتمدة بنسبة 100%
+php artisan fund:restore-settings
+
+# 5. ربط مجلد التخزين العام للمرفقات والتقارير
+php artisan storage:link
+
+# 6. ضغط الكاش لسرعة استجابة فائقة
+php artisan config:cache
+php artisan route:cache
+php artisan view:cache</pre>
+
+    <div class="note-box">
+        <strong>تهانينا!</strong> النظام يعمل الآن وجاهز للاستخدام. يمكنك فتح المتصفح والدخول على:
+        <code>http://localhost/Sanad5/public</code> أو <code>http://sanad5.test</code>.
+    </div>
+
+    <div class="page-break"></div>
+
+    <!-- الفصل الرابع -->
+    <h1>الفصل الرابع: دليل التثبيت على خوادم Linux (Ubuntu / Debian مع Nginx)</h1>
+    <p>
+        للخوادم المؤسسية المركزية المخصصة (Dedicated Server) أو السحابية (VPS)، يوصى بتوزيعة <strong>Ubuntu 22.04 LTS أو 24.04 LTS</strong> مع خادم الويب السريع <strong>Nginx</strong> ومحرك <strong>PHP 8.3-FPM</strong>.
+    </p>
+
+    <h2>الخطوة 1: تحديث الحزم وتثبيت المستودعات الرسمية</h2>
+    <pre>sudo apt update && sudo apt upgrade -y
+sudo apt install -y curl wget git unzip zip software-properties-common ufw nginx mysql-server
+
+# إضافة مستودع PHP 8.3 الرسمي المعتمد
+sudo add-apt-repository ppa:ondrej/php -y
+sudo apt update
+
+# تثبيت PHP 8.3-FPM وكافة الامتدادات المطلوبة
+sudo apt install -y php8.3-fpm php8.3-cli php8.3-mysql php8.3-bcmath \
+php8.3-mbstring php8.3-xml php8.3-curl php8.3-zip php8.3-gd php8.3-sqlite3 php8.3-intl
+
+# تثبيت Composer و Node.js v20
+curl -sS https://getcomposer.org/installer | php
+sudo mv composer.phar /usr/local/bin/composer
+curl -fsSL https://deb.nodesource.com/setup_20.x | sudo -E bash -
+sudo apt install -y nodejs</pre>
+
+    <h2>الخطوة 2: إعداد قاعدة البيانات وتأمين الصلاحيات</h2>
+    <pre>sudo mysql -e "CREATE DATABASE IF NOT EXISTS sanad4 CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;"
+sudo mysql -e "CREATE USER IF NOT EXISTS 'sanad_user'@'localhost' IDENTIFIED BY 'StrongPass@2026!';"
+sudo mysql -e "GRANT ALL PRIVILEGES ON sanad4.* TO 'sanad_user'@'localhost';"
+sudo mysql -e "FLUSH PRIVILEGES;"</pre>
+
+    <h2>الخطوة 3: نشر الكود وضبط الصلاحيات</h2>
+    <pre>sudo mkdir -p /var/www/sanad5
+sudo chown -R $USER:$USER /var/www/sanad5
+cd /var/www/sanad5
+
+# رفع الملفات وضبط ملف .env ببيانات قاعدة البيانات sanad_user
+cp .env.example .env
+nano .env
+
+# تثبيت وتشغيل الهجرات
+composer install --no-dev --optimize-autoloader
+npm install && npm run build
+php artisan key:generate
+php artisan migrate --force
+php artisan fund:restore-settings
+php artisan storage:link
+php artisan config:cache
+php artisan route:cache
+php artisan view:cache
+
+# منح ملكية المجلدات لمستخدم خادم الويب (www-data)
+sudo chown -R www-data:www-data /var/www/sanad5/storage /var/www/sanad5/bootstrap/cache
+sudo chmod -R 775 /var/www/sanad5/storage /var/www/sanad5/bootstrap/cache</pre>
+
+    <h2>الخطوة 4: تكوين ملف Nginx الافتراضي</h2>
+    <p>أنشئ الملف: <code>sudo nano /etc/nginx/sites-available/sanad5</code> وضع بداخله:</p>
+    <pre>server {
+    listen 80;
+    server_name sanad.roads.gov.eg 192.168.1.100;
+    root /var/www/sanad5/public;
+
+    add_header X-Frame-Options "SAMEORIGIN";
+    add_header X-Content-Type-Options "nosniff";
+    index index.php;
+    charset utf-8;
+
+    location / {
+        try_files $uri $uri/ /index.php?$query_string;
+    }
+
+    location ~ \.php$ {
+        fastcgi_pass unix:/var/run/php/php8.3-fpm.sock;
+        fastcgi_param SCRIPT_FILENAME $realpath_root$fastcgi_script_name;
+        include fastcgi_params;
+        fastcgi_hide_header X-Powered-By;
+    }
+
+    location ~ /\.(?!well-known).* {
+        deny all;
+    }
+}</pre>
+    <pre>sudo ln -s /etc/nginx/sites-available/sanad5 /etc/nginx/sites-enabled/
+sudo nginx -t
+sudo systemctl restart nginx</pre>
+
+    <div class="page-break"></div>
+
+    <!-- الفصل الخامس -->
+    <h1>الفصل الخامس: معمارية الخادم والعميل (التشغيل عبر الشبكة الداخلية LAN)</h1>
+    <p>
+        تتيح هذه المعمارية تخصيص جهاز في الإدارة ليكون <strong>خادماً مركزياً (Server Host)</strong>، بحيث يدخل جميع المحاسبين والمراجعين من أجهزتهم الشخصية عبر المتصفح فقط:
+    </p>
+
+    <h2>1. تثبيت عنوان IP ثابت للجهاز الخادم (Static IP)</h2>
+    <p>
+        لمنع تغير عنوان الخادم عند انقطاع الكهرباء أو إعادة تشغيل الراوتر:
+    </p>
+    <ul>
+        <li>افتح <code>Control Panel</code> -> <code>Network and Sharing Center</code> -> <code>Change adapter settings</code>.</li>
+        <li>اضغط بزر الفأرة الأيمن على كارت الشبكة واختر <code>Properties</code> -> ثم <code>TCP/IPv4</code>.</li>
+        <li>اختر <code>Use the following IP address</code> واضبط الآتي (مثال):
+            <ul>
+                <li><strong>IP address:</strong> <code>192.168.1.100</code></li>
+                <li><strong>Subnet mask:</strong> <code>255.255.255.0</code></li>
+                <li><strong>Default gateway:</strong> <code>192.168.1.1</code> (عنوان الراوتر)</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h2>2. فتح المنفذ في جدار حماية ويندوز (Windows Defender Firewall)</h2>
+    <p>لكي تسمح للأجهزة الأخرى بالاتصال بالخادم، يجب فتح المنفذ 80 و 443:</p>
+    <ol>
+        <li>افتح <strong>Windows Defender Firewall with Advanced Security</strong>.</li>
+        <li>من القائمة الجانبية اضغط <strong>Inbound Rules</strong> -> ثم من اليمين اضغط <strong>New Rule</strong>.</li>
+        <li>اختر <strong>Port</strong> ثم اضغط <strong>Next</strong>.</li>
+        <li>حدد <strong>TCP</strong> وفي خانة <strong>Specific local ports</strong> اكتب: <code>80, 443, 8000</code>.</li>
+        <li>اختر <strong>Allow the connection</strong> ثم اضغط <strong>Next</strong> حتى تصل لتسمية القاعدة: <code>Sanad Server Port</code> واضغط <strong>Finish</strong>.</li>
+    </ol>
+
+    <h2>3. دخول الموظفين من أجهزتهم</h2>
+    <p>
+        من أي جهاز كمبيوتر أو لابتوب متصل بنفس شبكة الراوتر أو السويتش:
+        يفتح المحاسب متصفح الويب ويكتب في شريط العنوان:
+    </p>
+    <div style="background-color: #edf2f7; padding: 12px; text-align: center; font-size: 14pt; font-weight: bold; font-family: monospace;">
+        http://192.168.1.100
+    </div>
+
+    <div class="note-box">
+        <strong>💡 ميزة إضافية (الدخول باسم رمزي بدلاً من الأرقام):</strong>
+        يمكن جعل الموظفين يدخلون بكتابة <code>http://sanad-server</code> مباشرة، وذلك بفتح ملف <code>C:\Windows\System32\drivers\etc\hosts</code> كمسؤول على أجهزة الموظفين وإضافة السطر التالي في نهايته:
+        <br><code>192.168.1.100 &nbsp;&nbsp;&nbsp; sanad-server</code>
+    </div>
+
+    <div class="page-break"></div>
+
+    <!-- الفصل السادس -->
+    <h1>الفصل السادس: التشغيل والربط عبر الإنترنت بين الفروع والمقرات (WAN & VPN)</h1>
+    <p>
+        لتمكين الموظفين في الفروع الخارجية أو أثناء العمل عن بُعد من الدخول على المنظومة بأمان:
+    </p>
+
+    <h2>الخيار الأول (الموصى به مؤسسياً والأعلى أماناً): شبكة مشفرة عبر Tailscale Mesh VPN</h2>
+    <p>
+        تعتبر تقنية <strong>Tailscale</strong> المعيار الأحدث والأكثر أماناً للمنظمات المالية؛ للأسباب التالية:
+    </p>
+    <ul>
+        <li><strong>لا تتطلب IP ثابت من شركة الاتصالات (No Static Public IP).</strong></li>
+        <li><strong>لا تتطلب فتح أي بورت في الراوتر (No Port Forwarding)،</strong> مما يحمي الخادم بنسبة 100% من هجمات الاختراق وبرمجيات الفدية.</li>
+        <li><strong>تشفير عسكري من طرف إلى طرف (End-to-End Encryption)</strong> مبني على بروتوكول WireGuard العالمي.</li>
+    </ul>
+
+    <h3>خطوات التشغيل في 3 دقائق:</h3>
+    <ol>
+        <li>سجّل حساباً مجانياً على موقع <strong><a href="https://tailscale.com">tailscale.com</a></strong>.</li>
+        <li>حمّل وثبت برنامج Tailscale على الجهاز الخادم، وقم بتسجيل الدخول. سيمنح الخادم عنوان IP خاصاً مشفراً (مثلاً: <code>100.85.90.100</code>).</li>
+        <li>حمّل برنامج Tailscale على أجهزة الموظفين في الفروع وسجل الدخول بنفس الحساب.</li>
+        <li>الآن يفتح الموظف المتصفح من أي مكان في العالم ويكتب: <code>http://100.85.90.100</code> وسيتصل بالبرنامج بأمان تام وبسرعة الشبكة المحلية!</li>
+    </ol>
+
+    <h2>الخيار الثاني: الاستضافة السحابية الكاملة مع شهادة SSL مجانية</h2>
+    <p>
+        إذا تم رفع النظام على خادم سحابي VPS (مثل DigitalOcean أو Hetzner):
+    </p>
+    <ul>
+        <li>اربط اسم النطاق الرسمي الخاص بالصندوق (مثلاً: <code>sanad.roads.gov.eg</code>) بعنوان IP الخادم عبر لوحة DNS.</li>
+        <li>قم بتوليد شهادة تشفير وتأمين مجانية <strong>SSL Let's Encrypt</strong> عبر الأمر:
+            <pre>sudo apt install -y certbot python3-certbot-nginx
+sudo certbot --nginx -d sanad.roads.gov.eg</pre>
+        </li>
+        <li>سيعمل النظام فوراً عبر الرابط الآمن: <code>https://sanad.roads.gov.eg</code> مع تشفير كامل لكافة المدخلات والمطالبات المالية.</li>
+    </ul>
+
+    <div class="page-break"></div>
+
+    <!-- الفصل السابع -->
+    <h1>الفصل السابع: الجدولة الدورية، النسخ الاحتياطي، والتعافي من الكوارث</h1>
+
+    <h2>1. تفعيل الجدولة الدورية للمهام (Laravel Scheduler)</h2>
+    <p>
+        يقوم النظام بمهام دورية (فحص مدد الإجازات بدون مرتب، تحديث موقف السداد، فحص مدد الاستحقاق):
+    </p>
+    <ul>
+        <li><strong>على Linux:</strong> افتح الكرون <code>sudo crontab -e -u www-data</code> وأضف:
+            <pre>* * * * * cd /var/www/sanad5 && php artisan schedule:run >> /dev/null 2>&1</pre>
+        </li>
+        <li><strong>على Windows:</strong> أنشئ مهمة مجدولة في <code>Task Scheduler</code> تشغل الأمر كل دقيقة:
+            <code>php C:\laragon\www\Sanad5\artisan schedule:run</code>
+        </li>
+    </ul>
+
+    <h2>2. استراتيجية النسخ الاحتياطي اليومي للبيانات</h2>
+    <ul>
+        <li><strong>النسخ اليدوي:</strong> من شاشة النظام -> لوحة الإعدادات -> النسخ الاحتياطي -> اضغط <strong>«إنشاء نسخة احتياطية الآن»</strong> ثم حمل الملف.</li>
+        <li><strong>النسخ الآلي عبر سطر الأوامر:</strong> يمكن جدولة أمر Dump يومي لحفظ قاعدة البيانات:
+            <pre>mysqldump -u root -p sanad4 > "D:\Sanad_Backups\sanad_backup_%date:~-4,4%_%date:~-7,2%_%date:~-10,2%.sql"</pre>
+        </li>
+    </ul>
+
+    <h2>3. أدوات الاسترجاع الذري الفوري للإعدادات واللوائح</h2>
+    <p>
+        إذا حدث أي خطأ بشري أو عطل في الإعدادات، تتوفر أدوات الطوارئ للاسترجاع الفوري لكافة اللوائح والنسب المعتمدة:
+    </p>
+    <ul>
+        <li><strong>من واجهة ويندوز:</strong> انقر نقراً مزدوجاً بالفأرة على ملف الباتش المرفق بمجلد المشروع:
+            <br><code>restore_sanad_settings.bat</code>
+        </li>
+        <li><strong>من سطر الأوامر:</strong>
+            <br><code>php artisan fund:restore-settings</code>
+        </li>
+        <li><strong>من المتصفح:</strong> ادخل على شاشة الإعدادات -> افتح قائمة <strong>«أدوات الحيطة والاسترجاع»</strong> -> اضغط <strong>«استعادة الإعدادات الأصلية»</strong>.</li>
+    </ul>
+
+    <div class="page-break"></div>
+
+    <!-- الفصل الثامن -->
+    <h1>الفصل الثامن: استعادة الحسابات وإدارة الطوارئ السيادية (Emergency Account Recovery & Master PIN)</h1>
+
+    <div class="note-box">
+        <strong>قاعدة أمان ثابتة:</strong> الأدوار والصلاحيات في نظام سند مُسندة في جداول ربط مستقلة (RBAC). إعادة تعيين كلمة المرور أو اسم المستخدم لا تؤثر نهائياً ولا تمس الصلاحيات الممنوحة للمستخدم، وتظل محفوظة بنسبة 100% فور استعادة الحساب.
+    </div>
+
+    <h2>1. إعادة تعيين كلمات مرور الموظفين (المحاسبين والمراجعين)</h2>
+    <p>
+        تتم هذه العملية من داخل واجهة البرنامج الرسومية (UI) عبر حساب المشرف العام:
+    </p>
+    <ul>
+        <li>انتقل من القائمة الجانبية إلى: <strong>الإعدادات العامة</strong> &larr; <strong>إدارة المستخدمين والصلاحيات</strong> (<code>/settings/users</code>).</li>
+        <li>يظهر جدول شامل بكافة الموظفين المسجلين، مع أسمائهم وحساباتهم وأدوارهم المعتمدة.</li>
+        <li>أمام اسم الموظف المطلوب، انقر على زر <strong>«كلمة المرور»</strong> (باللون الأصفر).</li>
+        <li>أدخل كلمة المرور الجديدة وقم بتأكيدها، ثم اضغط <strong>«تعيين كلمة المرور الجديدة»</strong>.</li>
+        <li>يستطيع الموظف فوراً تسجيل الدخول مع بقاء كافة صلاحياته وشاشاته السابقة تعمل بدقة 100%.</li>
+    </ul>
+
+    <h2>2. أداة استعادة حساب المشرف العام المحمية برمز الأمان الرئيسي (Master Security PIN)</h2>
+    <p>
+        في حال نسيان مدير النظام (Super Admin) لكلمة المرور أو قفل الحساب، تم تزويد النظام بآلية طوارئ سيرفرية سيادية تمنع أي شخص أو فني غير مصرح له من تغيير الحسابات إلا بحيازة <strong>رمز الأمان الرئيسي للصندوق</strong>:
+    </p>
+
+    <div class="warning-box">
+        <strong>تحذير أمني وتدقيق جنائي:</strong> أي محاولة لتشغيل أداة الطوارئ باستخدام رمز أمان خاطئ تُرفض فوراً، وتُسجل الواقعة أوتوماتيكياً في سجل التدقيق الجنائي المالي (Audit Logs) برمز حظر <code>403 Forbidden</code> كإنذار أمني.
+    </div>
+
+    <h3>خطوات استعادة حساب المشرف:</h3>
+    <ul>
+        <li><strong>الخيار السريع (ويندوز):</strong> تشغيل ملف الباتش المرفق بمجلد البرنامج:
+            <br><code>reset_admin_password.bat</code>
+        </li>
+        <li><strong>الخيار عبر سطر الأوامر (Linux / CLI):</strong>
+            <pre>php artisan sanad:reset-password --make-admin</pre>
+        </li>
+    </ul>
+
+    <h3>إجراءات المصادقة الأمنية:</h3>
+    <ol>
+        <li>سيطالب النظام أولاً بإدخال رمز الأمان الرئيسي:
+            <pre>هذه العملية محمية برمز الأمان السيادي الخاص بإدارة الصندوق.
+أدخل رمز الأمان الرئيسي للصندوق (Master Security PIN): [........]</pre>
+        </li>
+        <li><strong>الرمز الافتراضي:</strong> الرمز الافتراضي في ملف التكوين (<code>.env</code>) هو <code>5481994</code> (مستمد من تاريخ القرار الوزاري التأسيسي 548 لسنة 1994)، ويمكن للإدارة تغييره في أي وقت من ملف <code>.env</code> (المتغير <code>SANAD_EMERGENCY_PIN</code>).</li>
+        <li>عند التحقق بنجاح، يعرض النظام قائمة المستخدمين المسجلين، ويتيح اختيار الحساب وكتابة كلمة المرور الجديدة، ويقوم تلقائياً بتأكيد إسناد دور <strong>مدير النظام العام (Super Admin)</strong> للحساب.</li>
+        <li>يتم تسجيل وتوثيق عملية إعادة التعيين الناجحة بالكامل في جدول التدقيق الجنائي مع توثيق التوقيت وهوية الحساب.</li>
+    </ol>
+
+    <div class="page-break"></div>
+
+    <!-- الفصل التاسع -->
+    <h1>الفصل التاسع: حزمة التثبيت التنفيذية لنظام ويندوز (Windows Exe Package & Installer)</h1>
+
+    <div class="note-box">
+        <strong>حماية واستقلالية النظام:</strong> تم تجهيز نظام سند المالي بحزمة تثبيت مكتبية تنفيذية متكاملة (<code>Sanad5_Setup.exe</code>) تحمي شفرات وملفات النظام، وتوفر تجربة تشغيل بنقرة واحدة كبرنامج ويندوز أصلي دون الحاجة لكتابة أوامر برمجية.
+    </div>
+
+    <h2>1. ملف التثبيت المستقل (Sanad5_Setup.exe)</h2>
+    <ul>
+        <li><strong>مسار الملف:</strong> المجلد <code>dist/Sanad5_Setup.exe</code> (حجم الحزمة حوالي 44 ميجابايت).</li>
+        <li><strong>آلية التثبيت:</strong>
+            <ol>
+                <li>تشغيل ملف <code>Sanad5_Setup.exe</code> بنقرة مزدوجة ليفتح معالج التثبيت الرسمي.</li>
+                <li>يقوم المعالج تلقائياً بتثبيت النظام في المسار المعتمد <code>C:\Sanad5</code> (مع إمكانية اختيار أي مسار آخر).</li>
+                <li>يقوم تلقائياً بإنشاء أيقونة واختصار رسمي على <strong>سطح المكتب (Desktop)</strong> وفي <strong>قائمة ابدأ (Start Menu)</strong> باسم «نظام سند المالي».</li>
+                <li>يقوم بتشغيل المشغل التنفيذي <code>Sanad5.exe</code> فور انتهاء الفك.</li>
+            </ol>
+        </li>
+    </ul>
+
+    <h2>2. المشغل المكتبي لنظام سند (Sanad5.exe)</h2>
+    <p>
+        تطبيق مكتبي متطور (C# Native Executable) يعمل بهدوء في الخلفية:
+    </p>
+    <ul>
+        <li>يقوم بفحص محرك التشغيل والخادم الخلفي والتأكد من استجابته على المنفذ <code>8000</code>.</li>
+        <li>يستكشف عنوان الآي بي الداخلي للجهاز في الشبكة المحلية (Local LAN IP).</li>
+        <li>يفتح المتصفح الافتراضي تلقائياً على واجهة النظام: <code>http://localhost:8000</code>.</li>
+        <li>يستقر في شريط المهام بجوار الساعة (System Tray) مع قائمة أوامر متكاملة باللغة العربية:
+            <ul>
+                <li>🌐 <strong>فتح نظام سند المالي:</strong> لعرض الشاشة الرئيسية في المتصفح في أي وقت.</li>
+                <li>📋 <strong>نسخ رابط الشبكة للأجهزة الأخرى:</strong> نسخ رابط دخول الموظفين للشبكة الداخلية بنقرة واحدة.</li>
+                <li>🔐 <strong>استعادة كلمة المرور والطوارئ:</strong> فتح أداة الطوارئ السريعة.</li>
+                <li>🔄 <strong>إعادة تشغيل الخادم:</strong> إنعاش الخادم في حالة الاحتياج.</li>
+                <li>❌ <strong>إيقاف الخادم والخروج:</strong> إغلاق البرنامج والخادم الخلفي بشكل نظيف وآمن.</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h2>3. أداة التحديثات التراكمية المباشرة (SanadUpdater.exe)</h2>
+    <p>
+        عند صدور أي تحديثات أو تعديلات مستقبلية على النظام:
+    </p>
+    <ul>
+        <li>شغّل <code>SanadUpdater.exe</code> واختر ملف التحديث <code>update.zip</code>.</li>
+        <li>يقوم المحدث بإيقاف الخادم وتطبيق الملفات الجديدة مع <strong>الحفاظ الصارم والتام</strong> على قاعدة البيانات وملف الإعدادات (<code>.env</code>) والمستندات المرفوعة (<code>storage/</code>).</li>
+        <li>يطبق المحدث أوامر ترحيل الجداول الجديدة (<code>migrate --force</code>) وينعش الذاكرة المؤقتة ويعيد تشغيل النظام.</li>
+    </ul>
+
+    <h2>4. أداة إعادة بناء الحزمة بنقرة واحدة (build_sanad_exe.bat)</h2>
+    <p>
+        إذا أجرى المطور أي تعديلات ورغب في إعادة توليد حزمة تثبيت جديدة محدثة:
+        <br>يكفي النقر المزدوج على ملف: <code>build_sanad_exe.bat</code> في المجلد الرئيسي، وسيقوم بتجميع المشغلات وحزم ملفات الإنتاج وتوليد <code>Sanad5_Setup.exe</code> في ثوانٍ معدودة.
+    </p>
+
+    <div style="margin-top: 50px; text-align: center; border-top: 2pt solid #1a365d; padding-top: 20px;">
+        <strong>صندوق التأمين الخاص للعاملين بالهيئة العامة للطرق والكباري (قرار 548 لسنة 1994)</strong><br>
+        <span style="font-size: 10pt; color: #64748b;">جميع الحقوق محفوظة للمنظومة المالية والاكتوارية - نظام سند 5</span>
+    </div>
+
+</body>
+</html>

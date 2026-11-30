@@ -1,0 +1,699 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+    <title>سند بريميوم 2026 | المنظومة المالية والاكتوارية الفاخرة (Bento Grid Edition)</title>
+    
+    <!-- Google Fonts: Alexandria & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 RTL CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css">
+    <!-- Remix Icon / Lucide CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css">
+
+    <style>
+        :root {
+            --font-main: 'Alexandria', -apple-system, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+            --bg-body: #f1f5f9;
+            --card-bg: rgba(255, 255, 255, 0.92);
+            --card-border: #e2e8f0;
+            --text-main: #0f172a;
+            --text-sub: #64748b;
+            --accent-gold: #c29b38;
+            --accent-gold-light: rgba(194, 155, 56, 0.12);
+            --accent-blue: #0284c7;
+            --accent-emerald: #059669;
+            --sanad-deep-navy: #090e17;
+        }
+
+        [data-theme="dark"] {
+            --bg-body: #090d16;
+            --card-bg: rgba(15, 23, 42, 0.85);
+            --card-border: #1e293b;
+            --text-main: #f8fafc;
+            --text-sub: #94a3b8;
+            --accent-gold: #eab308;
+            --accent-gold-light: rgba(234, 179, 8, 0.15);
+            --accent-blue: #38bdf8;
+            --accent-emerald: #10b981;
+            --sanad-deep-navy: #020617;
+        }
+
+        body {
+            font-family: var(--font-main);
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            transition: background-color 0.3s ease, color 0.3s ease;
+            min-height: 100vh;
+            letter-spacing: -0.02em;
+        }
+
+        .font-num {
+            font-family: var(--font-mono);
+            direction: ltr;
+            display: inline-block;
+            font-feature-settings: "tnum";
+        }
+
+        /* Bento Grid Card Architecture */
+        .bento-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 20px;
+            backdrop-filter: blur(16px);
+            box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.05);
+            transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bento-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.09);
+            border-color: rgba(2, 132, 199, 0.3);
+        }
+
+        .gold-border {
+            border-color: rgba(194, 155, 56, 0.4) !important;
+            box-shadow: 0 0 25px rgba(194, 155, 56, 0.08);
+        }
+
+        /* Animated Pulse Orb */
+        .pulse-orb {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background-color: var(--accent-emerald);
+            box-shadow: 0 0 0 0 rgba(5, 150, 105, 0.7);
+            animation: pulse-green 2s infinite;
+        }
+
+        @keyframes pulse-green {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(5, 150, 105, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 8px rgba(5, 150, 105, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(5, 150, 105, 0); }
+        }
+
+        /* Official Forensic Digital Seal */
+        .official-seal-badge {
+            background: radial-gradient(circle, #fffdf8 0%, #fbf3e0 100%);
+            border: 2px dashed #c29b38;
+            border-radius: 50%;
+            width: 90px;
+            height: 90px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 15px rgba(194, 155, 56, 0.18);
+            position: relative;
+        }
+
+        [data-theme="dark"] .official-seal-badge {
+            background: radial-gradient(circle, #1a160c 0%, #0d0a04 100%);
+        }
+
+        /* Holographic Check Strip */
+        .hologram-strip {
+            background: linear-gradient(90deg, 
+                rgba(255,255,255,0) 0%, 
+                rgba(212,175,55,0.2) 25%, 
+                rgba(2,132,199,0.2) 50%, 
+                rgba(16,185,129,0.2) 75%, 
+                rgba(255,255,255,0) 100%);
+            background-size: 200% 100%;
+            animation: shimmer 4s infinite linear;
+            height: 6px;
+            border-radius: 3px;
+        }
+
+        @keyframes shimmer {
+            0% { background-position: 200% 0; }
+            100% { background-position: -200% 0; }
+        }
+
+        /* Floating Executive Dock */
+        .floating-dock {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(15, 23, 42, 0.9);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 40px;
+            padding: 8px 18px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+            z-index: 1050;
+        }
+
+        .dock-btn {
+            background: transparent;
+            border: none;
+            color: #e2e8f0;
+            padding: 8px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: all 0.2s;
+        }
+
+        .dock-btn:hover, .dock-btn.active {
+            background: rgba(255, 255, 255, 0.15);
+            color: #38bdf8;
+            transform: translateY(-2px);
+        }
+
+        /* Double-entry Balance Mirror */
+        .ledger-mirror-box {
+            background: linear-gradient(135deg, rgba(2, 132, 199, 0.04) 0%, rgba(5, 150, 105, 0.04) 100%);
+            border-radius: 16px;
+            border: 1px solid var(--card-border);
+        }
+
+        /* Switch Custom styling */
+        .form-check-input:checked {
+            background-color: var(--accent-gold);
+            border-color: var(--accent-gold);
+        }
+
+        /* Bento Ribbon Bar - 100% fits inside screen */
+        .bento-ribbon-bar {
+            background: var(--card-bg);
+            border-bottom: 1px solid var(--card-border);
+            padding: 4px 16px;
+            position: sticky;
+            top: 0;
+            z-index: 1040;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+            overflow: visible;
+        }
+        .bento-menu-btn {
+            background: transparent;
+            color: var(--text-main);
+            font-size: 12.5px;
+            font-weight: 600;
+            border: 1px solid transparent;
+            border-radius: 8px;
+            padding: 4px 7px;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            text-decoration: none;
+            transition: all 0.15s;
+            white-space: nowrap;
+        }
+        .bento-menu-btn i {
+            font-size: 14px;
+            color: var(--accent-gold);
+        }
+        .bento-menu-btn:hover, .bento-menu-btn:focus {
+            background: var(--accent-gold-light);
+            color: var(--text-main);
+        }
+        .bento-menu-btn.active {
+            background: var(--accent-gold-light);
+            color: var(--accent-gold);
+            border-color: rgba(194, 155, 56, 0.3);
+            font-weight: 700;
+        }
+        .bento-nav-dropdown {
+            background-color: var(--card-bg) !important;
+            border: 1px solid var(--card-border) !important;
+            border-radius: 12px !important;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12) !important;
+            padding: 6px 0 !important;
+            min-width: 240px;
+        }
+        .bento-nav-dropdown .dropdown-item {
+            padding: 8px 16px;
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--text-main);
+            display: flex;
+            align-items: center;
+            transition: all 0.15s;
+        }
+        .bento-nav-dropdown .dropdown-item:hover {
+            background-color: var(--accent-gold-light);
+            color: var(--accent-gold);
+            padding-right: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Upper Editorial Masthead -->
+    <div class="py-3 px-4 border-bottom" style="background: var(--card-bg); border-color: var(--card-border) !important;">
+        <div class="container-fluid d-flex justify-content-between align-items-center flex-wrap gap-3">
+            <div class="d-flex align-items-center gap-3">
+                <div class="p-2 rounded-4 text-white d-flex align-items-center justify-content-center shadow-sm" style="background: linear-gradient(135deg, #0f172a 0%, #0284c7 100%); width: 48px; height: 48px;">
+                    <i class="ri-scales-3-line fs-3 text-warning"></i>
+                </div>
+                <div>
+                    <div class="d-flex align-items-center gap-2">
+                        <h4 class="fw-bold m-0" style="letter-spacing: -0.03em;">سَـنَـدْ • المنظومة المؤسسية الاكتوارية الفاخرة</h4>
+                        <span class="badge rounded-pill text-bg-dark border border-secondary border-opacity-25 px-2 py-1 font-num" style="font-size: 11px;">EDITION 2026.3</span>
+                    </div>
+                    <small class="text-sub">صندوق التأمين الخاص للعاملين بالهيئة العامة للطرق والكباري — ترخيص وزاري قرار 548 لسنة 1994</small>
+                </div>
+            </div>
+
+            <div class="d-flex align-items-center gap-3">
+                <!-- Live Compliance Indicator -->
+                <div class="d-none d-md-flex align-items-center gap-2 px-3 py-1 rounded-pill border bg-light-subtle">
+                    <span class="pulse-orb"></span>
+                    <small class="fw-semibold">التدقيق الرقابي الجنائي:</small>
+                    <span class="badge bg-success-subtle text-success border border-success-subtle font-num">مُطابق 100% (قرار 691)</span>
+                </div>
+
+                <!-- Theme Switcher -->
+                <button class="btn btn-sm btn-outline-secondary rounded-pill px-3 d-flex align-items-center gap-2" onclick="toggleTheme()">
+                    <i class="ri-moon-clear-line" id="themeIcon"></i>
+                    <span id="themeText">الوضع الليلي</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tier 2: Luxury Bento Navigation Bar (All 9 items fit seamlessly inside the screen frame without horizontal scroll) -->
+    <header class="bento-ribbon-bar d-print-none">
+        <div class="container-fluid px-2">
+            <nav class="d-flex align-items-center flex-wrap gap-1 w-100" aria-label="أقسام المنظومة الفاخرة">
+                <a href="#tab-dashboard" class="bento-menu-btn active">
+                    <i class="ri-dashboard-line"></i>
+                    <span>الرئيسية</span>
+                </a>
+                
+                <div class="dropdown">
+                    <button class="bento-menu-btn dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        <i class="ri-government-line"></i>
+                        <span>الحوكمة والرقابة</span>
+                    </button>
+                    <ul class="dropdown-menu bento-nav-dropdown dropdown-menu-end shadow">
+                        <li><a class="dropdown-item" href="#"><i class="ri-group-line text-primary me-2"></i> أعضاء مجلس الإدارة</a></li>
+                        <li><a class="dropdown-item" href="#"><i class="ri-file-list-3-line text-secondary me-2"></i> محاضر الاجتماعات</a></li>
+                        <li><a class="dropdown-item" href="#"><i class="ri-money-dollar-circle-line text-warning me-2"></i> بدلات إدارة الصندوق</a></li>
+                    </ul>
+                </div>
+
+                <div class="dropdown">
+                    <button class="bento-menu-btn dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        <i class="ri-user-star-line"></i>
+                        <span>الأعضاء والاشتراكات</span>
+                    </button>
+                    <ul class="dropdown-menu bento-nav-dropdown dropdown-menu-end shadow">
+                        <li><a class="dropdown-item" href="http://127.0.0.1:8000/reports/subscriptions.member_statement?member_id=3422&year_from=1994&year_to=2026" target="_blank"><i class="ri-history-line text-success me-2"></i> كشف اشتراكات العضو (32 عاماً)</a></li>
+                        <li><a class="dropdown-item" href="#"><i class="ri-line-chart-line text-primary me-2"></i> مصفوفة تدرج الأجور</a></li>
+                        <li><a class="dropdown-item" href="#"><i class="ri-upload-cloud-line text-warning me-2"></i> استيراد السداد الشهري</a></li>
+                    </ul>
+                </div>
+
+                <div class="dropdown">
+                    <button class="bento-menu-btn dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        <i class="ri-calculator-line"></i>
+                        <span>المزايا التأمينية</span>
+                    </button>
+                    <ul class="dropdown-menu bento-nav-dropdown dropdown-menu-end shadow">
+                        <li><a class="dropdown-item" href="#box-calculation"><i class="ri-calculator-fill text-primary me-2"></i> حاسبة واستحقاق المزايا الاكتوارية</a></li>
+                        <li><a class="dropdown-item" href="#"><i class="ri-file-check-line text-success me-2"></i> مطالبات الصرف والاعتماد</a></li>
+                        <li><a class="dropdown-item" href="#"><i class="ri-exchange-dollar-line text-info me-2"></i> تسوية الفروق المالية والأثر الرجعي</a></li>
+                    </ul>
+                </div>
+
+                <div class="dropdown">
+                    <button class="bento-menu-btn dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        <i class="ri-hand-coin-line"></i>
+                        <span>السلف والقروض</span>
+                    </button>
+                    <ul class="dropdown-menu bento-nav-dropdown dropdown-menu-end shadow">
+                        <li><a class="dropdown-item" href="#"><i class="ri-coin-line text-warning me-2"></i> إدارة قروض وسلف الأعضاء</a></li>
+                        <li><a class="dropdown-item" href="#"><i class="ri-flashlight-line text-danger me-2"></i> التسوية المعجلة للقرض (المادة 12)</a></li>
+                    </ul>
+                </div>
+
+                <div class="dropdown">
+                    <button class="bento-menu-btn dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        <i class="ri-book-read-line"></i>
+                        <span>المالية واليومية</span>
+                    </button>
+                    <ul class="dropdown-menu bento-nav-dropdown dropdown-menu-end shadow">
+                        <li><a class="dropdown-item" href="http://127.0.0.1:8000/preview_sanad_modern_ui.html#tab-ledger"><i class="ri-file-list-2-line text-primary me-2"></i> اليومية العامة وسندات القيد</a></li>
+                        <li><a class="dropdown-item" href="#"><i class="ri-node-tree text-secondary me-2"></i> دليل وشجرة الحسابات</a></li>
+                        <li><a class="dropdown-item" href="#"><i class="ri-scales-line text-success me-2"></i> ميزان المراجعة بالمجاميع والأرصدة</a></li>
+                    </ul>
+                </div>
+
+                <div class="dropdown">
+                    <button class="bento-menu-btn dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        <i class="ri-bank-line"></i>
+                        <span>البنوك والشيكات</span>
+                    </button>
+                    <ul class="dropdown-menu bento-nav-dropdown dropdown-menu-end shadow">
+                        <li><a class="dropdown-item" href="#box-check"><i class="ri-bank-card-line text-primary me-2"></i> دفاتر الشيكات وحركات الصرف</a></li>
+                        <li><a class="dropdown-item" href="#"><i class="ri-check-double-line text-success me-2"></i> المطابقة والتسوية البنكية</a></li>
+                    </ul>
+                </div>
+
+                <div class="dropdown">
+                    <button class="bento-menu-btn dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        <i class="ri-printer-line"></i>
+                        <span>التقارير والمراجعة</span>
+                    </button>
+                    <ul class="dropdown-menu bento-nav-dropdown dropdown-menu-end shadow">
+                        <li><a class="dropdown-item" href="http://127.0.0.1:8000/reports/subscriptions.member_statement?member_id=3422&year_from=1994&year_to=2026" target="_blank"><i class="ri-qr-code-line text-success me-2"></i> كشف الحساب المعتمد QR</a></li>
+                        <li><a class="dropdown-item" href="#"><i class="ri-file-chart-line text-primary me-2"></i> تقرير الجهاز المركزي للمحاسبات</a></li>
+                    </ul>
+                </div>
+
+                <div class="dropdown">
+                    <button class="bento-menu-btn dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        <i class="ri-settings-4-line"></i>
+                        <span>الإعدادات واللائحة</span>
+                    </button>
+                    <ul class="dropdown-menu bento-nav-dropdown dropdown-menu-end shadow">
+                        <li><a class="dropdown-item" href="http://127.0.0.1:8000/settings" target="_blank"><i class="ri-book-open-line text-primary me-2"></i> اللائحة التنفيذية قرار 548</a></li>
+                        <li><a class="dropdown-item" href="http://127.0.0.1:8000/audit-logs" target="_blank"><i class="ri-shield-keyhole-line text-danger me-2"></i> سجل التدقيق الجنائي Audit Logs</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN BENTO CONTAINER -->
+    <div class="container-fluid px-4 py-4" style="max-width: 1600px;">
+
+        <!-- Hero Bento Grid -->
+        <div class="row g-3 mb-4">
+            
+            <!-- Bento Box 1: Interactive Member Profile & Live Simulation -->
+            <div class="col-xl-8 col-lg-7">
+                <div class="bento-card p-4 h-100">
+                    <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+                        <div>
+                            <div class="d-flex align-items-center gap-2">
+                                <span class="badge bg-primary text-white px-2 py-1 small rounded-pill">ملف عضو مستحق</span>
+                                <span class="text-sub small font-num">ID: #3422 • مؤسس الصندوق</span>
+                            </div>
+                            <h2 class="fw-bold mt-2 mb-1">باكينام علي جمال الدين طه محمد</h2>
+                            <p class="text-sub m-0 small">
+                                <i class="ri-building-line me-1"></i> الهيئة العامة للطرق والكباري • الإدارة العامة للتخطيط والبحوث
+                            </p>
+                        </div>
+                        <div class="official-seal-badge text-center">
+                            <i class="ri-shield-star-fill text-warning fs-3 mb-0"></i>
+                            <span style="font-size: 8.5px; font-weight: 800; color: #c29b38; line-height: 1;">معتمد رسمياً<br>قرار 548</span>
+                        </div>
+                    </div>
+
+                    <div class="hologram-strip mb-4"></div>
+
+                    <!-- Interactive Mode Switcher (The Magic Simulation) -->
+                    <div class="p-3 rounded-4 mb-4 border d-flex justify-content-between align-items-center flex-wrap gap-3" style="background: var(--accent-gold-light); border-color: rgba(194, 155, 56, 0.3) !important;">
+                        <div class="d-flex align-items-center gap-3">
+                            <i class="ri-magic-line text-warning fs-2"></i>
+                            <div>
+                                <strong class="text-dark d-block">محاكي السند والحسبة الاكتوارية التفاعلي (Interactive Simulation):</strong>
+                                <small class="text-muted">بدّل بين حالة الاستقالة/الخروج بالسن وحالة التقاعد النظامي لملاحظة تغير الحسبة فورياً.</small>
+                            </div>
+                        </div>
+                        <div class="btn-group rounded-pill p-1 bg-white border shadow-sm" role="group">
+                            <button type="button" class="btn btn-sm btn-warning rounded-pill fw-bold px-3 active" id="btnModeExitAge" onclick="simulateCalculation('exit_age')">
+                                <i class="ri-percent-line me-1"></i> خروج سن 57 (نسبة 79%)
+                            </button>
+                            <button type="button" class="btn btn-sm btn-light rounded-pill fw-bold px-3 text-dark" id="btnModeRetirement" onclick="simulateCalculation('retirement')">
+                                <i class="ri-award-line me-1"></i> بلوغ سن الستين (نسبة 100%)
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- The Grand Breakdown Grid -->
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="p-3 rounded-4 border bg-white bg-opacity-50 h-100">
+                                <span class="text-sub small fw-bold d-block mb-1">
+                                    <i class="ri-time-line text-primary me-1"></i> مدة الاشتراك الفعلي للصندوق (31.5 سنة):
+                                </span>
+                                <div class="d-flex justify-content-between align-items-baseline">
+                                    <span class="fs-4 fw-bold font-num text-primary">179,024.11</span>
+                                    <small class="text-sub fw-semibold">جنيهاً مصرياً</small>
+                                </div>
+                                <div class="small text-muted font-num mt-1">378 شهر × (1.5 ÷ 12) × 3,788.87 ج.م</div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="p-3 rounded-4 border bg-white bg-opacity-50 h-100">
+                                <span class="text-sub small fw-bold d-block mb-1">
+                                    <i class="ri-history-line text-purple me-1"></i> مدة الخدمة السابقة للمؤسسين (4.42 سنة):
+                                </span>
+                                <div class="d-flex justify-content-between align-items-baseline">
+                                    <span class="fs-4 fw-bold font-num text-info">3,346.84</span>
+                                    <small class="text-sub fw-semibold">جنيهاً مصرياً</small>
+                                </div>
+                                <div class="small text-muted font-num mt-1">53 شهر × (0.2 ÷ 12) × 3,788.87 ج.م</div>
+                            </div>
+                        </div>
+
+                        <!-- Grand Result Bar -->
+                        <div class="col-12">
+                            <div class="p-3 rounded-4 border gold-border" style="background: linear-gradient(135deg, rgba(255,255,255,0.9) 0%, rgba(254,249,235,0.9) 100%);">
+                                <div class="row align-items-center">
+                                    <div class="col-md-6 border-end-md">
+                                        <small class="text-sub d-block fw-bold">إجمالي استحقاق المدد الأساسية (المجموع قبل السن):</small>
+                                        <h3 class="m-0 font-num fw-bold text-dark mt-1">182,370.95 <small class="fs-6 text-muted">ج.م</small></h3>
+                                        <small class="text-muted">(179,024.11 + 3,346.84)</small>
+                                    </div>
+                                    <div class="col-md-6 ps-md-4 mt-3 mt-md-0">
+                                        <div class="d-flex justify-content-between align-items-center mb-1">
+                                            <small class="fw-bold text-dark" id="dispFactorTitle">معامل سن الخروج (سن 57 سنة):</small>
+                                            <span class="badge bg-warning text-dark font-num fs-6 px-2 py-1" id="dispFactorBadge">79% (تخفيض 21%)</span>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-baseline">
+                                            <span class="fs-2 fw-bold font-num text-success" id="dispFinalBenefit">144,073.05</span>
+                                            <span class="badge bg-success-subtle text-success fs-6 px-3 py-1 rounded-pill">صافي الاستحقاق القانوني</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step-by-Step Transparent Audit Accordion -->
+                    <div class="mt-4 p-3 rounded-4 bg-light border small">
+                        <div class="d-flex align-items-center justify-content-between mb-2">
+                            <strong class="text-dark d-flex align-items-center gap-1">
+                                <i class="ri-file-shield-2-line text-primary"></i> الشرح الاكتواري وسند الاعتماد الرقابي:
+                            </strong>
+                            <span class="badge bg-primary-subtle text-primary font-num">قرار الهيئة رقم 691 لسنة 2026</span>
+                        </div>
+                        <p class="text-sub m-0" id="dispLegalExplanation">
+                            وفق أحكام المادة 10 بند 3.6، ونظراً لخروج العضو في سن 57 سنة، تم تطبيق معامل تخفيض سن الخروج بنسبة 79% على إجمالي استحقاق المدد الأساسية (182,370.95 × 79% = 144,073.05 ج.م)، وهي تفوق حد الضمان الأدنى لرد الاشتراكات (80% = 44,726.31 ج.م) وبذلك يُصرف المبلغ الأكبر لصالح العضو.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Bento Box 2: Premium Bank Check & Realtime Disbursement -->
+            <div class="col-xl-4 col-lg-5">
+                <div class="bento-card p-4 h-100 d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h5 class="fw-bold m-0 d-flex align-items-center gap-2">
+                                <i class="ri-bank-card-line text-warning"></i> وثيقة الشيك البنكي المعتمد
+                            </h5>
+                            <span class="badge bg-dark text-white font-num">LIVE PREVIEW</span>
+                        </div>
+
+                        <!-- Check Graphical Realism -->
+                        <div class="p-3 rounded-4 border position-relative overflow-hidden mb-3" style="background: linear-gradient(135deg, #fffdfa 0%, #f6efe2 100%); border-color: #d4af37 !important;">
+                            <div class="d-flex justify-content-between align-items-center border-bottom pb-2 mb-2">
+                                <div>
+                                    <strong class="text-dark d-block" style="font-size: 13px;">بنك مصر • فرع قصر النيل</strong>
+                                    <small class="text-muted font-num" style="font-size: 10px;">حساب صندوق الطرق: 1020304050</small>
+                                </div>
+                                <div class="text-end">
+                                    <span class="badge bg-warning-subtle text-warning border border-warning font-num fw-bold">شيك #994821</span>
+                                    <div class="text-muted font-num" style="font-size: 10px;">2026/03/15</div>
+                                </div>
+                            </div>
+
+                            <div class="my-2">
+                                <small class="text-muted d-block" style="font-size: 11px;">ادفعوا لأمر السيد / السيدة المحترمة:</small>
+                                <strong class="text-dark fs-6">باكينام علي جمال الدين طه</strong>
+                            </div>
+
+                            <div class="p-2 bg-white rounded-3 border my-2 text-center shadow-sm">
+                                <small class="text-muted d-block" style="font-size: 10px;">المبلغ الصافي واجب الصرف بالقرش:</small>
+                                <h3 class="m-0 text-success font-num fw-bold" id="dispCheckAmount">144,073.05 ج.م</h3>
+                            </div>
+
+                            <div class="mb-2">
+                                <small class="text-muted d-block" style="font-size: 10px;">التفقيط المالي الرسمي الحاكم:</small>
+                                <span class="small fw-semibold text-dark d-block lh-sm" id="dispCheckTafqeet">
+                                    فقط مائة وأربعة وأربعون ألفاً وثلاثة وسبعون جنيهاً مصرياً وخمسة قروش لا غير.
+                                </span>
+                            </div>
+
+                            <div class="border-top pt-2 d-flex justify-content-between text-muted" style="font-size: 10px;">
+                                <span>توقيع أول: أمين الصندوق</span>
+                                <span>توقيع ثان: رئيس الصندوق</span>
+                            </div>
+                        </div>
+
+                        <!-- Forensic Double-Entry Mirror -->
+                        <div class="ledger-mirror-box p-3 mb-2">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="fw-bold small text-dark"><i class="ri-arrow-left-right-line text-primary me-1"></i> أطراف القيد المزدوج الآلي:</span>
+                                <span class="badge bg-success-subtle text-success font-num">DEBIT == CREDIT</span>
+                            </div>
+                            <div class="small font-num d-flex justify-content-between text-muted py-1 border-bottom">
+                                <span>مدين: حـ/ 5101 (مصروفات المزايا)</span>
+                                <strong class="text-dark" id="dispLedgerDebit">144,073.05 ج.م</strong>
+                            </div>
+                            <div class="small font-num d-flex justify-content-between text-muted py-1 border-bottom">
+                                <span>دائن: حـ/ 1103 (تسوية سلف)</span>
+                                <strong class="text-secondary">0.00 ج.م</strong>
+                            </div>
+                            <div class="small font-num d-flex justify-content-between text-muted py-1">
+                                <span>دائن: حـ/ 1101 (البنك - شيكات)</span>
+                                <strong class="text-success" id="dispLedgerCredit">144,073.05 ج.م</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="d-grid gap-2 mt-3">
+                        <button class="btn btn-primary rounded-pill py-2 fw-bold shadow-sm d-flex align-items-center justify-content-center gap-2" onclick="alert('تم ترحيل قيد اليومية وحجز الشيك بنجاح.')">
+                            <i class="ri-check-double-line fs-5"></i> اعتماد نهائي وترحيل القيد والشيك
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Lower Bento Strip: Quick System Telemetry -->
+        <div class="row g-3">
+            <div class="col-md-4">
+                <div class="bento-card p-3 d-flex align-items-center gap-3">
+                    <div class="p-3 rounded-4 bg-primary-subtle text-primary fs-3">
+                        <i class="ri-database-2-line"></i>
+                    </div>
+                    <div>
+                        <small class="text-sub d-block">نطاق سجلات الاشتراكات</small>
+                        <strong class="fs-5 text-dark font-num">32 عاماً متصلة (1994 - 2026)</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="bento-card p-3 d-flex align-items-center gap-3">
+                    <div class="p-3 rounded-4 bg-success-subtle text-success fs-3">
+                        <i class="ri-shield-check-line"></i>
+                    </div>
+                    <div>
+                        <small class="text-sub d-block">قاعدة الحذف المادي للمحاسبة</small>
+                        <strong class="fs-5 text-dark">حظر مطلق (Reversal Only)</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="bento-card p-3 d-flex align-items-center gap-3">
+                    <div class="p-3 rounded-4 bg-warning-subtle text-warning fs-3">
+                        <i class="ri-cpu-line"></i>
+                    </div>
+                    <div>
+                        <small class="text-sub d-block">دقة الحسابات والكسور</small>
+                        <strong class="fs-5 text-dark font-num">bcmath 4-Decimals Rounding</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Floating Quick Actions Dock -->
+    <div class="floating-dock">
+        <button class="dock-btn active" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+            <i class="ri-dashboard-3-line"></i> لوحة المراجعة
+        </button>
+        <button class="dock-btn" onclick="alert('تم فحص ميزان المراجعة وتأكيد توازن القيود 100%.')">
+            <i class="ri-scales-line"></i> ميزان المراجعة
+        </button>
+        <button class="dock-btn" onclick="window.print()">
+            <i class="ri-printer-line"></i> طباعة الوثيقة A4
+        </button>
+        <button class="dock-btn" onclick="toggleTheme()">
+            <i class="ri-sun-line"></i> الإضاءة
+        </button>
+    </div>
+
+    <script>
+        function toggleTheme() {
+            const current = document.documentElement.getAttribute('data-theme');
+            const target = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', target);
+            document.getElementById('themeIcon').className = target === 'dark' ? 'ri-sun-line' : 'ri-moon-clear-line';
+            document.getElementById('themeText').innerText = target === 'dark' ? 'الوضع النهاري' : 'الوضع الليلي';
+        }
+
+        function simulateCalculation(mode) {
+            const btnExit = document.getElementById('btnModeExitAge');
+            const btnRetire = document.getElementById('btnModeRetirement');
+            const factorTitle = document.getElementById('dispFactorTitle');
+            const factorBadge = document.getElementById('dispFactorBadge');
+            const finalBenefit = document.getElementById('dispFinalBenefit');
+            const checkAmount = document.getElementById('dispCheckAmount');
+            const checkTafqeet = document.getElementById('dispCheckTafqeet');
+            const ledgerDebit = document.getElementById('dispLedgerDebit');
+            const ledgerCredit = document.getElementById('dispLedgerCredit');
+            const legalText = document.getElementById('dispLegalExplanation');
+
+            if (mode === 'retirement') {
+                btnExit.className = 'btn btn-sm btn-light rounded-pill fw-bold px-3 text-dark';
+                btnRetire.className = 'btn btn-sm btn-success rounded-pill fw-bold px-3 text-white active';
+                
+                factorTitle.innerText = 'معامل سن التقاعد القانوني (سن 60 سنة):';
+                factorBadge.className = 'badge bg-success text-white font-num fs-6 px-2 py-1';
+                factorBadge.innerText = '100% (استحقاق كامل دون أي تخفيض)';
+
+                finalBenefit.innerText = '182,370.95';
+                checkAmount.innerText = '182,370.95 ج.م';
+                checkTafqeet.innerText = 'فقط مائة واثنان وثمانون ألفاً وثلاثمائة وسبعون جنيهاً مصرياً وخمسة وتسعون قرشاً لا غير.';
+                ledgerDebit.innerText = '182,370.95 ج.م';
+                ledgerCredit.innerText = '182,370.95 ج.م';
+
+                legalText.innerText = 'استناداً لأحكام المادة 10 بند 3.1 من القرار 548 لسنة 1994، يستحق العضو الميزة الأساسية كاملة بنسبة 100% دون أي تخفيض بسن الخروج لبلوغه سن التقاعد القانوني (60 سنة)، وهي ناتجة عن كامل سنوات الاشتراك الفعلي والخدمة السابقة.';
+            } else {
+                btnExit.className = 'btn btn-sm btn-warning rounded-pill fw-bold px-3 active';
+                btnRetire.className = 'btn btn-sm btn-light rounded-pill fw-bold px-3 text-dark';
+                
+                factorTitle.innerText = 'معامل سن الخروج (سن 57 سنة):';
+                factorBadge.className = 'badge bg-warning text-dark font-num fs-6 px-2 py-1';
+                factorBadge.innerText = '79% (تخفيض 21%)';
+
+                finalBenefit.innerText = '144,073.05';
+                checkAmount.innerText = '144,073.05 ج.م';
+                checkTafqeet.innerText = 'فقط مائة وأربعة وأربعون ألفاً وثلاثة وسبعون جنيهاً مصرياً وخمسة قروش لا غير.';
+                ledgerDebit.innerText = '144,073.05 ج.م';
+                ledgerCredit.innerText = '144,073.05 ج.م';
+
+                legalText.innerText = 'وفق أحكام المادة 10 بند 3.6، ونظراً لخروج العضو في سن 57 سنة، تم تطبيق معامل تخفيض سن الخروج بنسبة 79% على إجمالي استحقاق المدد الأساسية (182,370.95 × 79% = 144,073.05 ج.م)، وهي تفوق حد الضمان الأدنى لرد الاشتراكات (80% = 44,726.31 ج.م) وبذلك يُصرف المبلغ الأكبر لصالح العضو.';
+            }
+        }
+    </script>
+</body>
+</html>

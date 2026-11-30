@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'dashboard' => 'لوحة القيادة',
+    'members' => 'الأعضاء',
+    'subscriptions' => 'الاشتراكات الشهرية',
+    'subscription_types' => 'أنواع الاشتراكات والبنود',
+    'salaries_update' => 'تحديث الأجور',
+    'settings' => 'الإعدادات العامة',
+    'total_members' => 'إجمالي الأعضاء',
+    'paid_subscriptions' => 'الاشتراكات المسددة',
+    'unpaid_subscriptions' => 'الاشتراكات غير المسددة',
+    'dashboard_title' => 'لوحة القيادة والمؤشرات الإرشادية للصندوق',
+    'dashboard_subtitle' => 'نظرة شاملة ومحدثة على حركة الأعضاء والاشتراكات والتحصيلات المالية',
+    'active_types' => 'أنواع الاشتراكات الفعالة',
+    'open_members' => 'فتح إدارة الأعضاء',
+    'open_subscriptions' => 'فتح الاشتراكات الشهرية',
+    'open_types' => 'إدارة الأنواع والبنود',
+    'open_salaries' => 'إدارة تحديث الأجور',
+    'open_settings' => 'فتح الإعدادات العامة',
+    'members_title' => 'سجل أعضاء الصندوق',
+    'members_subtitle' => 'إدارة ومتابعة بيانات الأعضاء والأجور والاشتراكات الشهرية',
+    'add_new_member' => 'إضافة عضو جديد',
+    'import_excel_members' => 'استيراد الأعضاء من إكسيل',
+    'download_template_members' => 'تحميل نموذج إكسيل للأعضاء',
+    'batch_salary_management' => 'إدارة الأجور الجماعية',
+];

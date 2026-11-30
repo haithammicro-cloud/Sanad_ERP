@@ -1,0 +1,1326 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+    <meta http-equiv="X-UA-Compatible" content="ie=edge"/>
+    <title>سند تابلوه 2026 | اليومية العامة والقيد المزدوج - طابع العمليات المالية الحديثة</title>
+    
+    <!-- Google Fonts: Cairo (Arabic Primary) & JetBrains Mono (Financial Digits) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 RTL CSS (v5.3.3) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css">
+    <!-- Tabler Icons Webfont -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css">
+    
+    <style>
+        :root {
+            --font-cairo: 'Cairo', -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+            --bg-fintech: #f8fafc;
+            --card-surface: #ffffff;
+            --card-border: #e2e8f0;
+            --sanad-primary: #0284c7;
+            --sanad-primary-rgb: 2, 132, 199;
+            --sanad-emerald: #059669;
+            --sanad-amber: #d97706;
+            --sanad-dark: #0f172a;
+            --sanad-muted: #64748b;
+            --border-radius-fintech: 10px;
+        }
+
+        body {
+            font-family: var(--font-cairo);
+            background-color: var(--bg-fintech);
+            color: var(--sanad-dark);
+            letter-spacing: -0.01em;
+            min-height: 100vh;
+        }
+
+        .font-mono, .currency-val {
+            font-family: var(--font-mono);
+            font-feature-settings: "tnum";
+            direction: ltr;
+            display: inline-block;
+        }
+
+        /* Daylight Fintech Header (Clean White with Sovereign Blue Topline) */
+        .fintech-header-top {
+            background-color: #ffffff;
+            border-top: 3px solid var(--sanad-primary);
+            border-bottom: 1px solid var(--card-border);
+            padding: 10px 24px;
+        }
+
+        .fintech-brand-title {
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: var(--sanad-dark);
+            margin: 0;
+            line-height: 1.2;
+        }
+
+        .fintech-brand-sub {
+            font-size: 0.78rem;
+            color: var(--sanad-muted);
+            margin: 0;
+        }
+
+        /* Ribbon Navbar for Sanad 9 Domains (Dropdown Menus) */
+        .fintech-ribbon-bar {
+            background-color: #ffffff;
+            border-bottom: 1px solid var(--card-border);
+            padding: 4px 20px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+            position: sticky;
+            top: 0;
+            z-index: 1030;
+        }
+
+        .fintech-nav-btn {
+            background: transparent;
+            color: var(--sanad-dark) !important;
+            font-size: 13px;
+            font-weight: 600;
+            border: 1px solid transparent;
+            border-radius: 8px;
+            padding: 6px 11px;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            text-decoration: none;
+            transition: all 0.15s ease-in-out;
+            white-space: nowrap;
+        }
+
+        .fintech-nav-btn i {
+            font-size: 15px;
+            color: var(--sanad-primary);
+        }
+
+        .fintech-nav-btn:hover, .fintech-nav-btn:focus {
+            background-color: #f1f5f9;
+            color: var(--sanad-primary) !important;
+        }
+
+        .fintech-nav-btn.active {
+            background-color: rgba(2, 132, 199, 0.08);
+            color: var(--sanad-primary) !important;
+            border-color: rgba(2, 132, 199, 0.25);
+            font-weight: 700;
+        }
+
+        .dropdown-menu.fintech-dropdown {
+            border: 1px solid var(--card-border);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+            border-radius: var(--border-radius-fintech);
+            padding: 8px 0;
+            min-width: 250px;
+        }
+
+        .dropdown-menu.fintech-dropdown .dropdown-item {
+            padding: 8px 16px;
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--sanad-dark);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.15s;
+        }
+
+        .dropdown-menu.fintech-dropdown .dropdown-item:hover,
+        .dropdown-menu.fintech-dropdown .dropdown-item.active {
+            background-color: #f0fdf4;
+            color: var(--sanad-primary);
+            padding-right: 20px;
+        }
+
+        .dropdown-menu.fintech-dropdown .dropdown-item i {
+            font-size: 16px;
+        }
+
+        /* Clean Daylight Cards */
+        .fintech-card {
+            background-color: var(--card-surface);
+            border: 1px solid var(--card-border);
+            border-radius: var(--border-radius-fintech);
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+            transition: all 0.2s ease-in-out;
+        }
+
+        .fintech-card:hover {
+            box-shadow: 0 6px 16px -4px rgba(0, 0, 0, 0.08);
+            border-color: #cbd5e1;
+        }
+
+        .kpi-badge {
+            width: 46px;
+            height: 46px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            font-size: 22px;
+        }
+
+        .badge-blink {
+            animation: pulse-badge 1.8s infinite;
+        }
+
+        @keyframes pulse-badge {
+            0% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.4; transform: scale(1.15); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+
+        /* Ledger Table Lines */
+        .ledger-line-debit {
+            background-color: #f8fafc;
+            border-right: 3px solid var(--sanad-primary);
+        }
+
+        .ledger-line-credit {
+            background-color: #ffffff;
+            border-right: 3px solid var(--sanad-emerald);
+        }
+
+        /* Check Preview Styling */
+        .check-preview-box {
+            background: linear-gradient(135deg, #fdfbf7 0%, #f4ede1 100%);
+            border: 2px dashed #d4af37;
+            border-radius: 12px;
+            box-shadow: inset 0 0 15px rgba(212, 175, 55, 0.12);
+            position: relative;
+        }
+
+        .watermark {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(-15deg);
+            font-size: 4.5rem;
+            font-weight: 900;
+            color: rgba(15, 23, 42, 0.03);
+            pointer-events: none;
+            user-select: none;
+        }
+
+        /* Tab Panes */
+        .tab-content-pane {
+            display: none;
+        }
+
+        .tab-content-pane.active {
+            display: block;
+            animation: fadeIn 0.2s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(4px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. Daylight Top Executive Header -->
+    <header class="fintech-header-top d-print-none">
+        <div class="container-fluid d-flex justify-content-between align-items-center flex-wrap gap-2">
+            
+            <!-- Right: Logo & Fund Title -->
+            <div class="d-flex align-items-center gap-3">
+                <div class="bg-primary bg-opacity-10 text-primary p-2 rounded-3 d-flex align-items-center justify-content-center border border-primary border-opacity-25" style="width: 44px; height: 44px;">
+                    <i class="ti ti-shield-check" style="font-size: 26px;"></i>
+                </div>
+                <div>
+                    <h1 class="fintech-brand-title d-flex align-items-center gap-2">
+                        نظام سَنَد المالي والمحاسبي
+                        <span class="badge bg-success bg-opacity-10 text-success border border-success border-opacity-25 px-2 py-1 small" style="font-size: 11px;">قرار 548 لسنة 1994</span>
+                    </h1>
+                    <p class="fintech-brand-sub">صندوق التأمين الخاص للعاملين بالهيئة العامة للطرق والكباري • هوية سند تابلوه (العمليات اليومية)</p>
+                </div>
+            </div>
+
+            <!-- Center: Financial Balance & Regulatory Decree Badges -->
+            <div class="d-none d-lg-flex align-items-center bg-light px-3 py-1 rounded-pill border gap-2 small">
+                <span class="badge bg-success rounded-circle p-1 badge-blink"></span>
+                <span>ميزان اليومية:</span>
+                <strong class="text-success font-mono">متوازن 100% بالمليم</strong>
+                <span class="text-muted">|</span>
+                <span>الرقابة المالية:</span>
+                <strong class="text-primary font-mono">قرار 691 لسنة 2026</strong>
+            </div>
+
+            <!-- Left: User Profile & Actions -->
+            <div class="d-flex align-items-center gap-2">
+                <a href="http://127.0.0.1:8000/branding" class="btn btn-sm btn-outline-secondary rounded-pill px-3 py-1 d-inline-flex align-items-center gap-1 shadow-sm">
+                    <i class="ti ti-palette text-warning"></i>
+                    <span class="d-none d-md-inline">الهوية البصرية</span>
+                </a>
+                
+                <div class="dropdown">
+                    <button class="btn btn-sm btn-light border rounded-pill px-3 py-1 d-flex align-items-center gap-2 shadow-sm dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        <span class="avatar avatar-xs bg-primary text-white rounded-circle fw-bold px-1" style="font-size: 11px;">م.ع</span>
+                        <span class="small fw-bold text-dark">أ/ مدقق الحسابات المعتمد</span>
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-end shadow border-0">
+                        <li><a class="dropdown-item" href="#"><i class="ti ti-user me-2"></i> الملف الشخصي</a></li>
+                        <li><a class="dropdown-item" href="#"><i class="ti ti-shield-check me-2"></i> سجل الاعتمادات المالية</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item text-danger" href="#"><i class="ti ti-logout me-2"></i> تسجيل الخروج</a></li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- 2. Ribbon Navbar for the 9 Main Domains (DROPDOWN MENUS - تحكم سهل وسلس 100%) -->
+    <header class="fintech-ribbon-bar d-print-none">
+        <div class="container-fluid d-flex justify-content-between align-items-center">
+            <nav class="d-flex align-items-center flex-wrap gap-1 w-100" aria-label="أقسام المنظومة">
+                
+                <!-- 1. الرئيسية -->
+                <a href="#tab-dashboard" class="fintech-nav-btn" onclick="switchMainTab('dashboard')">
+                    <i class="ti ti-home"></i>
+                    <span>الرئيسية</span>
+                </a>
+
+                <!-- 2. الحوكمة والرقابة القانونية (Dropdown) -->
+                <div class="dropdown">
+                    <button class="fintech-nav-btn dropdown-toggle" type="button" data-bs-toggle="dropdown" id="btn-group-governance">
+                        <i class="ti ti-gavel"></i>
+                        <span>الحوكمة والرقابة</span>
+                    </button>
+                    <ul class="dropdown-menu fintech-dropdown dropdown-menu-end">
+                        <li><a class="dropdown-item" href="#" onclick="alert('سجل أعضاء مجلس الإدارة واللجان')"><i class="ti ti-users text-primary"></i> أعضاء مجلس الإدارة</a></li>
+                        <li><a class="dropdown-item" href="#" onclick="alert('محاضر اجتماعات مجلس الإدارة')"><i class="ti ti-notes text-secondary"></i> محاضر الاجتماعات</a></li>
+                        <li><a class="dropdown-item" href="#" onclick="alert('صرف بدلات الإدارة واللجان')"><i class="ti ti-coin text-warning"></i> بدلات إدارة الصندوق</a></li>
+                    </ul>
+                </div>
+
+                <!-- 3. الأعضاء والاشتراكات (Dropdown) -->
+                <div class="dropdown">
+                    <button class="fintech-nav-btn dropdown-toggle" type="button" data-bs-toggle="dropdown" id="btn-group-subscriptions">
+                        <i class="ti ti-user-check"></i>
+                        <span>الأعضاء والاشتراكات</span>
+                    </button>
+                    <ul class="dropdown-menu fintech-dropdown dropdown-menu-end">
+                        <li>
+                            <a class="dropdown-item" href="#tab-subscriptions" onclick="switchMainTab('subscriptions')">
+                                <i class="ti ti-history text-success"></i>
+                                <div>
+                                    <strong>كشف حساب اشتراكات العضو (32 عاماً)</strong>
+                                    <div class="small text-muted">سجل السداد التاريخي من 1994</div>
+                                </div>
+                            </a>
+                        </li>
+                        <li><a class="dropdown-item" href="#tab-subscriptions" onclick="switchMainTab('subscriptions')"><i class="ti ti-chart-line text-primary"></i> مصفوفة تدرج الأجور الوظيفية</a></li>
+                        <li><a class="dropdown-item" href="#tab-subscriptions" onclick="switchMainTab('subscriptions')"><i class="ti ti-file-upload text-warning"></i> استيراد السداد الشهري المجمع</a></li>
+                        <li><a class="dropdown-item" href="#tab-subscriptions" onclick="switchMainTab('subscriptions')"><i class="ti ti-calendar-off text-danger"></i> متأخرات الإجازات بدون مرتب</a></li>
+                    </ul>
+                </div>
+
+                <!-- 4. المزايا التأمينية والاكتوارية (Dropdown) -->
+                <div class="dropdown">
+                    <button class="fintech-nav-btn dropdown-toggle" type="button" data-bs-toggle="dropdown" id="btn-group-benefits">
+                        <i class="ti ti-calculator"></i>
+                        <span>المزايا التأمينية</span>
+                    </button>
+                    <ul class="dropdown-menu fintech-dropdown dropdown-menu-end">
+                        <li>
+                            <a class="dropdown-item" href="#tab-benefits" onclick="switchMainTab('benefits')">
+                                <i class="ti ti-calculator text-primary"></i>
+                                <div>
+                                    <strong>حاسبة واستحقاق المزايا التأمينية</strong>
+                                    <div class="small text-muted">احتساب فوري وفق قرار 691 لسنة 2026</div>
+                                </div>
+                            </a>
+                        </li>
+                        <li><a class="dropdown-item" href="#tab-benefits" onclick="switchMainTab('benefits')"><i class="ti ti-file-certificate text-success"></i> مطالبات الصرف والاعتماد</a></li>
+                        <li><a class="dropdown-item" href="#tab-benefits" onclick="switchMainTab('benefits')"><i class="ti ti-clock-dollar text-info"></i> تسوية الفروق المالية والأثر الرجعي</a></li>
+                        <li><a class="dropdown-item" href="#tab-benefits" onclick="switchMainTab('benefits')"><i class="ti ti-table text-purple"></i> جدول نسب سن الخروج (المادة 10)</a></li>
+                    </ul>
+                </div>
+
+                <!-- 5. السلف والقروض (Dropdown) -->
+                <div class="dropdown">
+                    <button class="fintech-nav-btn dropdown-toggle" type="button" data-bs-toggle="dropdown" id="btn-group-loans">
+                        <i class="ti ti-cash"></i>
+                        <span>السلف والقروض</span>
+                    </button>
+                    <ul class="dropdown-menu fintech-dropdown dropdown-menu-end">
+                        <li>
+                            <a class="dropdown-item" href="#tab-loans" onclick="switchMainTab('loans')">
+                                <i class="ti ti-coin text-warning"></i>
+                                <div>
+                                    <strong>إدارة قروض وسلف الأعضاء</strong>
+                                    <div class="small text-muted">جدول الأقساط ونسب الالتزام بالسداد</div>
+                                </div>
+                            </a>
+                        </li>
+                        <li><a class="dropdown-item" href="#tab-loans" onclick="switchMainTab('loans')"><i class="ti ti-bolt text-danger"></i> التسوية المعجلة للقرض (المادة 12)</a></li>
+                        <li><a class="dropdown-item" href="#tab-loans" onclick="switchMainTab('loans')"><i class="ti ti-calculator text-primary"></i> حاسبة القروض والقدرة الائتمانية</a></li>
+                    </ul>
+                </div>
+
+                <!-- 6. المالية واليومية (Dropdown) - THE CORE TAB -->
+                <div class="dropdown">
+                    <button class="fintech-nav-btn dropdown-toggle active" type="button" data-bs-toggle="dropdown" id="btn-group-ledger">
+                        <i class="ti ti-book-2"></i>
+                        <span>المالية واليومية</span>
+                    </button>
+                    <ul class="dropdown-menu fintech-dropdown dropdown-menu-end">
+                        <li>
+                            <a class="dropdown-item active" href="#tab-ledger" onclick="switchMainTab('ledger')">
+                                <i class="ti ti-receipt-2 text-primary"></i>
+                                <div>
+                                    <strong>اليومية العامة وسندات القيد</strong>
+                                    <div class="small text-muted">محرك القيد المزدوج والتدقيق الجنائي</div>
+                                </div>
+                            </a>
+                        </li>
+                        <li><a class="dropdown-item" href="#tab-ledger" onclick="switchMainTab('ledger')"><i class="ti ti-sitemap text-secondary"></i> دليل شجرة الحسابات (الأستاذ العام)</a></li>
+                        <li><a class="dropdown-item" href="#tab-ledger" onclick="switchMainTab('ledger')"><i class="ti ti-scale text-success"></i> ميزان المراجعة بالمجاميع والأرصدة</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="#tab-ledger" onclick="switchMainTab('ledger')"><i class="ti ti-lock text-warning"></i> الفترات المالية والإقفال الشهري</a></li>
+                    </ul>
+                </div>
+
+                <!-- 7. البنوك والشيكات (Dropdown) -->
+                <div class="dropdown">
+                    <button class="fintech-nav-btn dropdown-toggle" type="button" data-bs-toggle="dropdown" id="btn-group-checks">
+                        <i class="ti ti-building-bank"></i>
+                        <span>البنوك والشيكات</span>
+                    </button>
+                    <ul class="dropdown-menu fintech-dropdown dropdown-menu-end">
+                        <li>
+                            <a class="dropdown-item" href="#tab-checks" onclick="switchMainTab('checks')">
+                                <i class="ti ti-file-certificate text-primary"></i>
+                                <div>
+                                    <strong>دفاتر الشيكات وحركات الصرف</strong>
+                                    <div class="small text-muted">ترقيم تسلسلي مشدد وحظر القفز</div>
+                                </div>
+                            </a>
+                        </li>
+                        <li><a class="dropdown-item" href="#tab-checks" onclick="switchMainTab('checks')"><i class="ti ti-arrows-transfer-down text-info"></i> الشيكات المسحوبة وتحت الصرف</a></li>
+                        <li><a class="dropdown-item" href="#tab-checks" onclick="switchMainTab('checks')"><i class="ti ti-checkup-list text-success"></i> المطابقة البنكية الشهرية (Reconciliation)</a></li>
+                    </ul>
+                </div>
+
+                <!-- 8. التقارير والمراجعة (Dropdown) -->
+                <div class="dropdown">
+                    <button class="fintech-nav-btn dropdown-toggle" type="button" data-bs-toggle="dropdown" id="btn-group-reports">
+                        <i class="ti ti-printer"></i>
+                        <span>التقارير والمراجعة</span>
+                    </button>
+                    <ul class="dropdown-menu fintech-dropdown dropdown-menu-end">
+                        <li>
+                            <a class="dropdown-item" href="http://127.0.0.1:8000/reports/subscriptions.member_statement?member_id=3422&year_from=1994&year_to=2026" target="_blank">
+                                <i class="ti ti-qrcode text-success"></i>
+                                <div>
+                                    <strong>كشف حساب العضو المعتمد (QR Code)</strong>
+                                    <div class="small text-muted">وثيقة رسمية معتمدة للجهات الحكومية</div>
+                                </div>
+                            </a>
+                        </li>
+                        <li><a class="dropdown-item" href="#"><i class="ti ti-file-analytics text-primary"></i> تقرير الجهاز المركزي للمحاسبات</a></li>
+                        <li><a class="dropdown-item" href="#"><i class="ti ti-file-spreadsheet text-info"></i> القوائم المالية الختامية والميزانية</a></li>
+                    </ul>
+                </div>
+
+                <!-- 9. الإعدادات واللائحة (Dropdown) -->
+                <div class="dropdown">
+                    <button class="fintech-nav-btn dropdown-toggle" type="button" data-bs-toggle="dropdown" id="btn-group-settings">
+                        <i class="ti ti-settings"></i>
+                        <span>الإعدادات واللائحة</span>
+                    </button>
+                    <ul class="dropdown-menu fintech-dropdown dropdown-menu-end">
+                        <li><a class="dropdown-item" href="http://127.0.0.1:8000/settings" target="_blank"><i class="ti ti-book text-primary"></i> إدارة الصندوق واللائحة (قرار 548)</a></li>
+                        <li><a class="dropdown-item" href="http://127.0.0.1:8000/audit-logs" target="_blank"><i class="ti ti-shield text-danger"></i> سجل التدقيق الجنائي المالي (Audit Logs)</a></li>
+                        <li><a class="dropdown-item" href="http://127.0.0.1:8000/users" target="_blank"><i class="ti ti-user-shield text-dark"></i> المستخدمين وصلاحيات الاعتماد (Maker-Checker)</a></li>
+                    </ul>
+                </div>
+
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Page Content Wrapper -->
+    <div class="container-fluid px-3 px-md-4 py-3" style="max-width: 1560px;">
+        
+        <!-- Live Financial KPI Cards (Clean Daylight Cards) -->
+        <div class="row g-3 mb-3">
+            <div class="col-sm-6 col-xl-3">
+                <div class="fintech-card p-3">
+                    <div class="d-flex align-items-center justify-content-between">
+                        <div>
+                            <span class="text-muted small fw-bold d-block">إجمالي موجودات الصندوق</span>
+                            <h3 class="m-0 mt-1 fw-bold text-dark font-mono fs-4">148,920,410.50</h3>
+                            <small class="text-success d-flex align-items-center gap-1 mt-1 font-mono">
+                                <i class="ti ti-trending-up"></i> +4.2% نمو الأصول الاستثمارية
+                            </small>
+                        </div>
+                        <div class="kpi-badge bg-primary bg-opacity-10 text-primary">
+                            <i class="ti ti-building-bank"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-xl-3">
+                <div class="fintech-card p-3">
+                    <div class="d-flex align-items-center justify-content-between">
+                        <div>
+                            <span class="text-muted small fw-bold d-block">اشتراكات الشهر المحصلة</span>
+                            <h3 class="m-0 mt-1 fw-bold text-dark font-mono fs-4">1,845,300.00</h3>
+                            <small class="text-success d-flex align-items-center gap-1 mt-1 font-mono">
+                                <i class="ti ti-circle-check"></i> نسبة التحصيل 99.2%
+                            </small>
+                        </div>
+                        <div class="kpi-badge bg-success bg-opacity-10 text-success">
+                            <i class="ti ti-receipt-2"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-xl-3">
+                <div class="fintech-card p-3">
+                    <div class="d-flex align-items-center justify-content-between">
+                        <div>
+                            <span class="text-muted small fw-bold d-block">المزايا المنصرفة (2026)</span>
+                            <h3 class="m-0 mt-1 fw-bold text-primary font-mono fs-4">3,412,680.00</h3>
+                            <small class="text-muted d-flex align-items-center gap-1 mt-1">
+                                <i class="ti ti-users"></i> مسواة لـ 28 عضواً
+                            </small>
+                        </div>
+                        <div class="kpi-badge bg-info bg-opacity-10 text-info">
+                            <i class="ti ti-award"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-xl-3">
+                <div class="fintech-card p-3">
+                    <div class="d-flex align-items-center justify-content-between">
+                        <div>
+                            <span class="text-muted small fw-bold d-block">سلف وقروض قائمة</span>
+                            <h3 class="m-0 mt-1 fw-bold text-warning font-mono fs-4">9,240,150.00</h3>
+                            <small class="text-warning d-flex align-items-center gap-1 mt-1 font-mono">
+                                <i class="ti ti-clock-check"></i> التزام السداد 98.7%
+                            </small>
+                        </div>
+                        <div class="kpi-badge bg-warning bg-opacity-10 text-warning">
+                            <i class="ti ti-coin"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ======================================================== -->
+        <!-- PANE 1: THE GENERAL LEDGER (#tab-ledger)                 -->
+        <!-- محرك اليومية العامة والقيد المزدوج والتدقيق الجنائي      -->
+        <!-- ======================================================== -->
+        <div id="pane-ledger" class="tab-content-pane active">
+            
+            <!-- Executive Ledger Balance Ribbon -->
+            <div class="fintech-card p-3 p-md-4 mb-3 border-top border-3 border-primary">
+                <div class="row align-items-center gy-3">
+                    <div class="col-lg-3 border-start">
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="bg-success text-white rounded-3 p-3 d-flex align-items-center justify-content-center shadow-sm" style="width: 50px; height: 50px;">
+                                <i class="ti ti-scale fs-2"></i>
+                            </div>
+                            <div>
+                                <span class="text-muted small fw-bold d-block">حالة توازن اليومية العامة</span>
+                                <h4 class="m-0 text-success fw-bold d-flex align-items-center gap-1">
+                                    متوازن 100% بالمليم
+                                    <i class="ti ti-circle-check fs-5"></i>
+                                </h4>
+                                <small class="text-muted font-mono">الفارق الصافي: 0.00 ج.م</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-3 border-start">
+                        <span class="text-muted small fw-bold d-block">إجمالي مبالغ المدين (Total Debit)</span>
+                        <h3 class="m-0 mt-1 fw-bold text-primary font-mono fs-3">148,920,410.50 <small class="fs-6 text-muted">ج.م</small></h3>
+                        <small class="text-muted">مجموع حركات الأستاذ العام المدينة</small>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-3 border-start">
+                        <span class="text-muted small fw-bold d-block">إجمالي مبالغ الدائن (Total Credit)</span>
+                        <h3 class="m-0 mt-1 fw-bold text-success font-mono fs-3">148,920,410.50 <small class="fs-6 text-muted">ج.م</small></h3>
+                        <small class="text-muted">مجموع حركات الأستاذ العام الدائنة</small>
+                    </div>
+
+                    <div class="col-lg-3 text-lg-end">
+                        <div class="d-flex flex-column gap-2">
+                            <button class="btn btn-primary d-flex align-items-center justify-content-center gap-1 shadow-sm" onclick="alert('فتح نافذة سند قيد يومية جديد مع تطبيق ضوابط القيد المزدوج والأقفال التشاؤمية.')">
+                                <i class="ti ti-plus"></i> إنشاء قيد تسوية / يومية جديد
+                            </button>
+                            <div class="d-flex gap-1 justify-content-lg-end">
+                                <button class="btn btn-sm btn-outline-secondary" onclick="alert('تصدير كشف اليومية العامة إلى Excel بتنسيق التدقيق الجنائي.')">
+                                    <i class="ti ti-file-spreadsheet"></i> تصدير Excel
+                                </button>
+                                <button class="btn btn-sm btn-outline-secondary" onclick="window.print()">
+                                    <i class="ti ti-printer"></i> طباعة اليومية
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Forensic Policy Invariant Alert -->
+                <div class="bg-light rounded p-2 mt-3 d-flex flex-wrap justify-content-between align-items-center gap-2 small text-dark border">
+                    <div class="d-flex align-items-center gap-2">
+                        <i class="ti ti-shield-lock text-primary fs-4"></i>
+                        <span><strong>دستور المعمارية المالية (AGENTS.md):</strong> حظر الحذف المادي نهائياً • التصحيح بالقيد العكسي حصراً (Reversal Only) • حظر المقاصة المطلقة في تسويات القروض.</span>
+                    </div>
+                    <span class="badge bg-secondary bg-opacity-10 text-dark font-mono">فترة مارس 2026 (مفتوحة للترحيل)</span>
+                </div>
+            </div>
+
+            <!-- Filter & Search Toolbar -->
+            <div class="fintech-card p-3 mb-3">
+                <div class="row g-2 align-items-center">
+                    <div class="col-md-3">
+                        <div class="input-group input-group-sm">
+                            <span class="input-group-text bg-light"><i class="ti ti-search"></i></span>
+                            <input type="text" class="form-control" placeholder="رقم السند، رقم الشيك، كود الحساب...">
+                        </div>
+                    </div>
+                    <div class="col-md-2">
+                        <select class="form-select form-select-sm">
+                            <option value="">كافة أنواع السندات</option>
+                            <option value="benefit_payment" selected>صرف ميزة تأمينية (شيكات)</option>
+                            <option value="loan_settlement">تسوية قروض وسلف</option>
+                            <option value="subscription_collection">تحصيل اشتراكات شهرية</option>
+                            <option value="closing">إقفال وتسوية شهرية</option>
+                            <option value="reversal">قيود عكسية تصحيحية</option>
+                        </select>
+                    </div>
+                    <div class="col-md-2">
+                        <select class="form-select form-select-sm">
+                            <option value="2026-03" selected>فترة مارس 2026 (الحالية)</option>
+                            <option value="2026-02">فترة فبراير 2026 (مقفلة)</option>
+                            <option value="2026-01">فترة يناير 2026 (مقفلة)</option>
+                            <option value="2025-12">فترة ديسمبر 2025 (إقفال سنوي)</option>
+                        </select>
+                    </div>
+                    <div class="col-md-2">
+                        <select class="form-select form-select-sm">
+                            <option value="">كافة حالات الترحيل</option>
+                            <option value="posted" selected>مرحل ومعتمد (Posted)</option>
+                            <option value="draft">مسودة قيد مراجعة</option>
+                            <option value="reversed">قيد معكوس ومصحح</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3 text-end d-flex gap-2 justify-content-end">
+                        <button class="btn btn-sm btn-primary">
+                            <i class="ti ti-filter me-1"></i> تصفية القيود
+                        </button>
+                        <button class="btn btn-sm btn-outline-secondary">
+                            إعادة ضبط
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Double-Entry Journal Entries Table -->
+            <div class="fintech-card overflow-hidden mb-3">
+                <div class="table-responsive">
+                    <table class="table table-hover align-middle mb-0">
+                        <thead class="bg-light text-muted small fw-bold">
+                            <tr>
+                                <th style="width: 140px;">رقم وتاريخ السند</th>
+                                <th style="width: 270px;">بيان الحركة المحاسبية والوثيقة</th>
+                                <th>تفصيل أطراف القيد المزدوج (الأستاذ المساعد)</th>
+                                <th class="text-end" style="width: 135px;">مدين (ج.م)</th>
+                                <th class="text-end" style="width: 135px;">دائن (ج.م)</th>
+                                <th class="text-center" style="width: 135px;">المعتمد والحالة</th>
+                                <th class="text-center" style="width: 100px;">إجراءات</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            
+                            <!-- ENTRY 1: صرف شيك ميزة تأمينية للعضو 3422 (باكينام علي جمال الدين) -->
+                            <tr class="align-top">
+                                <td class="py-3">
+                                    <strong class="font-mono text-dark d-block">JV-2026-00389</strong>
+                                    <span class="text-muted font-mono small">2026/03/15</span>
+                                    <div class="mt-1">
+                                        <span class="badge bg-primary bg-opacity-10 text-primary border border-primary border-opacity-25">سند صرف شيك</span>
+                                    </div>
+                                </td>
+                                <td class="py-3">
+                                    <div class="fw-bold text-dark">صرف ميزة تأمينية - شيك رقم 994821</div>
+                                    <div class="small text-muted mt-1">
+                                        <span>العضو: <strong>باكينام علي جمال الدين</strong> (كود: <span class="font-mono">3422</span>)</span><br>
+                                        <span>السند: قرار 691 لسنة 2026 (سن الخروج 57 سنة - 79%)</span>
+                                    </div>
+                                </td>
+                                <td class="p-0">
+                                    <table class="table table-sm table-borderless m-0 fs-6">
+                                        <tr class="ledger-line-debit">
+                                            <td class="py-2 px-3">
+                                                <span class="badge bg-primary bg-opacity-10 text-primary font-mono me-1">5101</span>
+                                                <strong>مصروفات المزايا التأمينية للأعضاء</strong>
+                                                <div class="small text-muted">مكافأة نهاية الخدمة - سن الخروج 57 سنة</div>
+                                            </td>
+                                            <td class="text-end font-mono fw-bold text-primary py-2 px-3" style="width: 135px;">144,073.05</td>
+                                            <td class="text-end font-mono text-muted py-2 px-3" style="width: 135px;">-</td>
+                                        </tr>
+                                        <tr class="ledger-line-credit border-top">
+                                            <td class="py-2 px-3">
+                                                <span class="badge bg-success bg-opacity-10 text-success font-mono me-1">110101</span>
+                                                <strong>بنك مصر - حساب العمليات الجاري</strong>
+                                                <div class="small text-muted">شيك رقم 994821 مسحوب لأمر العضو</div>
+                                            </td>
+                                            <td class="text-end font-mono text-muted py-2 px-3" style="width: 135px;">-</td>
+                                            <td class="text-end font-mono fw-bold text-success py-2 px-3" style="width: 135px;">144,073.05</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td class="text-end font-mono fw-bold text-primary bg-light-subtle align-middle fs-5">
+                                    144,073.05
+                                </td>
+                                <td class="text-end font-mono fw-bold text-success bg-light-subtle align-middle fs-5">
+                                    144,073.05
+                                </td>
+                                <td class="text-center align-middle">
+                                    <span class="badge bg-success bg-opacity-10 text-success border border-success border-opacity-25 fw-bold d-block mb-1">
+                                        <i class="ti ti-check"></i> مرحل ومقفل
+                                    </span>
+                                    <small class="text-muted d-block font-mono" style="font-size: 11px;">Maker: م.أحمد<br>Checker: د.طارق</small>
+                                </td>
+                                <td class="text-center align-middle">
+                                    <div class="btn-group btn-group-sm">
+                                        <button class="btn btn-outline-secondary" title="معاينة السند" onclick="alert('معاينة سند القيد JV-2026-00389.')">
+                                            <i class="ti ti-eye"></i>
+                                        </button>
+                                        <button class="btn btn-outline-secondary" title="طباعة السند" onclick="window.print()">
+                                            <i class="ti ti-printer"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+
+                            <!-- ENTRY 2: قيد تسوية مركب (ميزة + تسوية قرض - حظر المقاصة المطلقة) -->
+                            <tr class="align-top border-top">
+                                <td class="py-3">
+                                    <strong class="font-mono text-dark d-block">JV-2026-00388</strong>
+                                    <span class="text-muted font-mono small">2026/03/14</span>
+                                    <div class="mt-1">
+                                        <span class="badge bg-purple bg-opacity-10 text-purple border border-purple border-opacity-25" style="color: #7c3aed !important;">تسوية مركبة</span>
+                                    </div>
+                                </td>
+                                <td class="py-3">
+                                    <div class="fw-bold text-dark">تسوية ميزة وقرض العضو - شيك رقم 994820</div>
+                                    <div class="small text-muted mt-1">
+                                        <span>العضو: <strong>محمود عبد المنعم إبراهيم</strong> (كود: <span class="font-mono">1104</span>)</span><br>
+                                        <span class="text-danger fw-semibold">تطبيق قاعدة حظر المقاصة المطلقة (المادة 8)</span>
+                                    </div>
+                                </td>
+                                <td class="p-0">
+                                    <table class="table table-sm table-borderless m-0 fs-6">
+                                        <!-- المدين: إجمالي الميزة المستحقة بالكامل دون إنقاص -->
+                                        <tr class="ledger-line-debit">
+                                            <td class="py-2 px-3">
+                                                <span class="badge bg-primary bg-opacity-10 text-primary font-mono me-1">5101</span>
+                                                <strong>مصروفات المزايا التأمينية (إجمالي الاستحقاق الكامل)</strong>
+                                                <div class="small text-muted">استحقاق 30 سنة اشتراك فعلي</div>
+                                            </td>
+                                            <td class="text-end font-mono fw-bold text-primary py-2 px-3" style="width: 135px;">182,370.95</td>
+                                            <td class="text-end font-mono text-muted py-2 px-3" style="width: 135px;">-</td>
+                                        </tr>
+                                        <!-- الدائن 1: تسوية رصيد القرض المتبقي -->
+                                        <tr class="ledger-line-credit border-top">
+                                            <td class="py-2 px-3">
+                                                <span class="badge bg-warning bg-opacity-10 text-warning font-mono me-1">1103</span>
+                                                <strong>سلف وقروض الأعضاء (تسوية مديونية القرض القائم)</strong>
+                                                <div class="small text-muted">تسوية نهائية لرصيد القرض رقم LN-2024-81</div>
+                                            </td>
+                                            <td class="text-end font-mono text-muted py-2 px-3" style="width: 135px;">-</td>
+                                            <td class="text-end font-mono fw-bold text-warning py-2 px-3" style="width: 135px;">38,297.90</td>
+                                        </tr>
+                                        <!-- الدائن 2: صرف الصافي بشيك بنكي -->
+                                        <tr class="ledger-line-credit border-top">
+                                            <td class="py-2 px-3">
+                                                <span class="badge bg-success bg-opacity-10 text-success font-mono me-1">110101</span>
+                                                <strong>بنك مصر - حساب العمليات الجاري</strong>
+                                                <div class="small text-muted">صافي المبلغ المنصرف بشيك رقم 994820</div>
+                                            </td>
+                                            <td class="text-end font-mono text-muted py-2 px-3" style="width: 135px;">-</td>
+                                            <td class="text-end font-mono fw-bold text-success py-2 px-3" style="width: 135px;">144,073.05</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td class="text-end font-mono fw-bold text-primary bg-light-subtle align-middle fs-5">
+                                    182,370.95
+                                </td>
+                                <td class="text-end font-mono fw-bold text-success bg-light-subtle align-middle fs-5">
+                                    182,370.95
+                                </td>
+                                <td class="text-center align-middle">
+                                    <span class="badge bg-success bg-opacity-10 text-success border border-success border-opacity-25 fw-bold d-block mb-1">
+                                        <i class="ti ti-check"></i> مرحل ومقفل
+                                    </span>
+                                    <small class="text-muted d-block font-mono" style="font-size: 11px;">Maker: م.أحمد<br>Checker: د.طارق</small>
+                                </td>
+                                <td class="text-center align-middle">
+                                    <div class="btn-group btn-group-sm">
+                                        <button class="btn btn-outline-secondary" title="معاينة السند" onclick="alert('معاينة سند القيد JV-2026-00388.')">
+                                            <i class="ti ti-eye"></i>
+                                        </button>
+                                        <button class="btn btn-outline-secondary" title="طباعة السند" onclick="window.print()">
+                                            <i class="ti ti-printer"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+
+                            <!-- ENTRY 3: قيد تحصيل الاشتراكات الشهرية المجمعة من الهيئة -->
+                            <tr class="align-top border-top">
+                                <td class="py-3">
+                                    <strong class="font-mono text-dark d-block">JV-2026-00387</strong>
+                                    <span class="text-muted font-mono small">2026/03/10</span>
+                                    <div class="mt-1">
+                                        <span class="badge bg-info bg-opacity-10 text-info border border-info border-opacity-25">تحصيل اشتراكات</span>
+                                    </div>
+                                </td>
+                                <td class="py-3">
+                                    <div class="fw-bold text-dark">إثبات تحصيل اشتراكات شهر فبراير 2026 المجمعة</div>
+                                    <div class="small text-muted mt-1">
+                                        <span>الجهة: <strong>الهيئة العامة للطرق والكباري</strong></span><br>
+                                        <span>تحويل بنكي سويفت وارد على البنك الأهلي المصري</span>
+                                    </div>
+                                </td>
+                                <td class="p-0">
+                                    <table class="table table-sm table-borderless m-0 fs-6">
+                                        <tr class="ledger-line-debit">
+                                            <td class="py-2 px-3">
+                                                <span class="badge bg-primary bg-opacity-10 text-primary font-mono me-1">110102</span>
+                                                <strong>البنك الأهلي المصري - حساب التحصيل</strong>
+                                                <div class="small text-muted">إيداع تحويل المرتبات المجمعة</div>
+                                            </td>
+                                            <td class="text-end font-mono fw-bold text-primary py-2 px-3" style="width: 135px;">1,845,300.00</td>
+                                            <td class="text-end font-mono text-muted py-2 px-3" style="width: 135px;">-</td>
+                                        </tr>
+                                        <tr class="ledger-line-credit border-top">
+                                            <td class="py-2 px-3">
+                                                <span class="badge bg-success bg-opacity-10 text-success font-mono me-1">410101</span>
+                                                <strong>إيرادات اشتراكات الأعضاء (حصة العضو 2%)</strong>
+                                                <div class="small text-muted">الاستقطاع المباشر من الأجر الوظيفي للأعضاء</div>
+                                            </td>
+                                            <td class="text-end font-mono text-muted py-2 px-3" style="width: 135px;">-</td>
+                                            <td class="text-end font-mono fw-bold text-success py-2 px-3" style="width: 135px;">307,550.00</td>
+                                        </tr>
+                                        <tr class="ledger-line-credit border-top">
+                                            <td class="py-2 px-3">
+                                                <span class="badge bg-success bg-opacity-10 text-success font-mono me-1">410102</span>
+                                                <strong>مساهمة الهيئة المشغلة (حصة الهيئة 10%)</strong>
+                                                <div class="small text-muted">مساهمة الهيئة العامة للطرق والكباري بنص اللائحة</div>
+                                            </td>
+                                            <td class="text-end font-mono text-muted py-2 px-3" style="width: 135px;">-</td>
+                                            <td class="text-end font-mono fw-bold text-success py-2 px-3" style="width: 135px;">1,537,750.00</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td class="text-end font-mono fw-bold text-primary bg-light-subtle align-middle fs-5">
+                                    1,845,300.00
+                                </td>
+                                <td class="text-end font-mono fw-bold text-success bg-light-subtle align-middle fs-5">
+                                    1,845,300.00
+                                </td>
+                                <td class="text-center align-middle">
+                                    <span class="badge bg-success bg-opacity-10 text-success border border-success border-opacity-25 fw-bold d-block mb-1">
+                                        <i class="ti ti-check"></i> مرحل ومقفل
+                                    </span>
+                                    <small class="text-muted d-block font-mono" style="font-size: 11px;">Maker: م.هيثم<br>Checker: د.طارق</small>
+                                </td>
+                                <td class="text-center align-middle">
+                                    <div class="btn-group btn-group-sm">
+                                        <button class="btn btn-outline-secondary" title="معاينة السند" onclick="alert('معاينة سند القيد JV-2026-00387.')">
+                                            <i class="ti ti-eye"></i>
+                                        </button>
+                                        <button class="btn btn-outline-secondary" title="طباعة السند" onclick="window.print()">
+                                            <i class="ti ti-printer"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+
+                            <!-- ENTRY 4: قيد تصحيحي عكسي رسمي (Reversal Entry) مع حظر الحذف المادي -->
+                            <tr class="align-top border-top bg-light-subtle">
+                                <td class="py-3">
+                                    <strong class="font-mono text-danger d-block">JV-2026-00386</strong>
+                                    <span class="text-muted font-mono small">2026/03/05</span>
+                                    <div class="mt-1">
+                                        <span class="badge bg-danger bg-opacity-10 text-danger border border-danger border-opacity-25">قيد عكسي رسمي</span>
+                                    </div>
+                                </td>
+                                <td class="py-3">
+                                    <div class="fw-bold text-danger">قيد عكسي لتصحيح خطأ رقم حساب الشيك</div>
+                                    <div class="small text-muted mt-1">
+                                        <span>عكس القيد الأصلي: <strong class="font-mono">JV-2026-00382</strong></span><br>
+                                        <span class="text-dark">سبب العكس: إلغاء شيك تالف وإعادة إصداره من دفتر جديد</span>
+                                    </div>
+                                </td>
+                                <td class="p-0">
+                                    <table class="table table-sm table-borderless m-0 fs-6">
+                                        <tr class="ledger-line-debit">
+                                            <td class="py-2 px-3">
+                                                <span class="badge bg-primary bg-opacity-10 text-primary font-mono me-1">110101</span>
+                                                <strong>بنك مصر - حساب العمليات الجاري (رد قيد الشيك الملغى)</strong>
+                                                <div class="small text-muted">إعادة الرصيد للبنك لحين إعادة الإصدار</div>
+                                            </td>
+                                            <td class="text-end font-mono fw-bold text-primary py-2 px-3" style="width: 135px;">25,400.00</td>
+                                            <td class="text-end font-mono text-muted py-2 px-3" style="width: 135px;">-</td>
+                                        </tr>
+                                        <tr class="ledger-line-credit border-top">
+                                            <td class="py-2 px-3">
+                                                <span class="badge bg-success bg-opacity-10 text-success font-mono me-1">5101</span>
+                                                <strong>مصروفات المزايا التأمينية (عكس المصروف مؤقتاً)</strong>
+                                                <div class="small text-muted">عكس طرف المدين طبقاً لمعايير التدقيق الجنائي</div>
+                                            </td>
+                                            <td class="text-end font-mono text-muted py-2 px-3" style="width: 135px;">-</td>
+                                            <td class="text-end font-mono fw-bold text-success py-2 px-3" style="width: 135px;">25,400.00</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td class="text-end font-mono fw-bold text-primary bg-light-subtle align-middle fs-5">
+                                    25,400.00
+                                </td>
+                                <td class="text-end font-mono fw-bold text-success bg-light-subtle align-middle fs-5">
+                                    25,400.00
+                                </td>
+                                <td class="text-center align-middle">
+                                    <span class="badge bg-danger text-white fw-bold d-block mb-1">
+                                        <i class="ti ti-rotate"></i> قيد عكسي معتمد
+                                    </span>
+                                    <small class="text-muted d-block font-mono" style="font-size: 11px;">Maker: م.هيثم<br>Checker: د.طارق</small>
+                                </td>
+                                <td class="text-center align-middle">
+                                    <div class="btn-group btn-group-sm">
+                                        <button class="btn btn-outline-secondary" title="معاينة السند" onclick="alert('معاينة سند القيد العكسي JV-2026-00386.')">
+                                            <i class="ti ti-eye"></i>
+                                        </button>
+                                        <button class="btn btn-outline-secondary" title="طباعة السند" onclick="window.print()">
+                                            <i class="ti ti-printer"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Footer Summary & Pagination -->
+                <div class="p-3 bg-light border-top d-flex justify-content-between align-items-center">
+                    <span class="text-muted small">عرض <strong>4</strong> من أصل <strong>3,418</strong> قيد مسجل في اليومية العامة</span>
+                    <ul class="pagination pagination-sm m-0">
+                        <li class="page-item disabled"><a class="page-link" href="#">السابق</a></li>
+                        <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                        <li class="page-item"><a class="page-link" href="#">2</a></li>
+                        <li class="page-item"><a class="page-link" href="#">3</a></li>
+                        <li class="page-item"><a class="page-link" href="#">التالي</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Live Chart of Accounts & Balances Inspector -->
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <div class="fintech-card p-3">
+                        <h6 class="fw-bold text-dark border-bottom pb-2 mb-2 d-flex justify-content-between align-items-center">
+                            <span><i class="ti ti-building-bank text-primary me-1"></i> أرصدة حسابات الأصول والنقدية (1)</span>
+                            <span class="badge bg-primary bg-opacity-10 text-primary font-mono">148,920,410.50 ج.م</span>
+                        </h6>
+                        <ul class="list-unstyled small m-0">
+                            <li class="d-flex justify-content-between py-2 border-bottom">
+                                <span><strong class="font-mono text-muted me-1">110101</strong> بنك مصر - جاري العمليات:</span>
+                                <strong class="font-mono text-dark">48,120,400.00 ج.م</strong>
+                            </li>
+                            <li class="d-flex justify-content-between py-2 border-bottom">
+                                <span><strong class="font-mono text-muted me-1">110201</strong> استثمارات أذون الخزانة وسندات حكومية:</span>
+                                <strong class="font-mono text-dark">91,559,860.50 ج.م</strong>
+                            </li>
+                            <li class="d-flex justify-content-between py-2">
+                                <span><strong class="font-mono text-muted me-1">110301</strong> سلف وقروض الأعضاء القائمة:</span>
+                                <strong class="font-mono text-dark">9,240,150.00 ج.م</strong>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="fintech-card p-3">
+                        <h6 class="fw-bold text-dark border-bottom pb-2 mb-2 d-flex justify-content-between align-items-center">
+                            <span><i class="ti ti-shield-check text-success me-1"></i> الالتزامات واحتياطيات الأعضاء الاكتوارية (2)</span>
+                            <span class="badge bg-success bg-opacity-10 text-success font-mono">148,920,410.50 ج.م</span>
+                        </h6>
+                        <ul class="list-unstyled small m-0">
+                            <li class="d-flex justify-content-between py-2 border-bottom">
+                                <span><strong class="font-mono text-muted me-1">210101</strong> احتياطي المزايا التأمينية الاكتواري:</span>
+                                <strong class="font-mono text-dark">145,210,000.00 ج.م</strong>
+                            </li>
+                            <li class="d-flex justify-content-between py-2 border-bottom">
+                                <span><strong class="font-mono text-muted me-1">210201</strong> أمانات أعضاء وفروق مستحقة:</span>
+                                <strong class="font-mono text-dark">2,710,410.50 ج.م</strong>
+                            </li>
+                            <li class="d-flex justify-content-between py-2">
+                                <span><strong class="font-mono text-muted me-1">210301</strong> شيكات تحت الصرف:</span>
+                                <strong class="font-mono text-dark">1,000,000.00 ج.م</strong>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ======================================================== -->
+        <!-- PANE 2: BENEFIT CALCULATION & AUDIT VIEW (#tab-benefits) -->
+        <!-- ======================================================== -->
+        <div id="pane-benefits" class="tab-content-pane">
+            <div class="row g-3">
+                <div class="col-lg-8">
+                    <div class="fintech-card p-4 mb-3">
+                        
+                        <!-- Member Profile Card -->
+                        <div class="p-3 bg-light rounded border mb-4 d-flex flex-wrap justify-content-between align-items-center gap-3">
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="bg-primary text-white rounded-circle fw-bold fs-4 d-flex align-items-center justify-content-center" style="width: 48px; height: 48px;">
+                                    ب.ع
+                                </div>
+                                <div>
+                                    <h4 class="m-0 fw-bold text-dark">باكينام علي جمال الدين طه محمد</h4>
+                                    <div class="small text-muted mt-1">
+                                        <span>كود العضو: <strong class="text-dark font-mono">3422</strong></span>
+                                        <span class="mx-2">•</span>
+                                        <span>الجهة: <strong class="text-dark">الهيئة العامة للطرق والكباري</strong></span>
+                                        <span class="mx-2">•</span>
+                                        <span class="badge bg-success bg-opacity-10 text-success border border-success border-opacity-25">عضو مؤسس</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-end">
+                                <span class="badge bg-primary text-white px-3 py-2 fw-semibold">
+                                    <i class="ti ti-file-certificate me-1"></i> دراسة 2026 سارية (قرار 691)
+                                </span>
+                                <div class="text-muted small mt-1 font-mono">تاريخ الاعتماد: 2026/03/09</div>
+                            </div>
+                        </div>
+
+                        <!-- Mathematical Transparency Breakdown -->
+                        <h5 class="fw-bold text-dark mb-3 d-flex align-items-center gap-2">
+                            <i class="ti ti-calculator text-primary fs-3"></i>
+                            تفصيل حساب مدد الخدمة والعملية الرياضية الشفافة (قرار 691)
+                        </h5>
+
+                        <div class="table-responsive border rounded bg-white mb-4">
+                            <table class="table table-hover align-middle m-0">
+                                <thead class="bg-light text-muted small fw-bold">
+                                    <tr>
+                                        <th>نوع المدة والمعامل اللائحي</th>
+                                        <th>طول المدة</th>
+                                        <th>الأجر الوظيفي المعتمد</th>
+                                        <th>معادلة الاحتساب الحرفية</th>
+                                        <th class="text-end">المبلغ المستحق</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <span class="badge bg-primary bg-opacity-10 text-primary me-1">فعلي</span>
+                                            <strong>الاشتراك الفعلي بالصندوق</strong>
+                                            <div class="small text-muted">معامل 1.5 شهر عن كل سنة اشتراك</div>
+                                        </td>
+                                        <td>
+                                            <strong>31 سنة و5 أشهر</strong>
+                                            <div class="small text-muted font-mono">(378 شهراً)</div>
+                                        </td>
+                                        <td class="font-mono text-dark fw-bold">3,788.87 ج.م</td>
+                                        <td class="small font-mono text-secondary">378 × (1.5 ÷ 12) × 3,788.87</td>
+                                        <td class="text-end font-mono fw-bold text-primary fs-5">179,024.11 ج.م</td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <span class="badge bg-purple bg-opacity-10 text-purple me-1" style="color: #7c3aed !important;">مؤسسين</span>
+                                            <strong>الخدمة السابقة بالهيئة</strong>
+                                            <div class="small text-muted">معامل 0.2 شهر عن كل سنة خدمة سابقة</div>
+                                        </td>
+                                        <td>
+                                            <strong>4 سنوات و4 أشهر</strong>
+                                            <div class="small text-muted font-mono">(53 شهراً)</div>
+                                        </td>
+                                        <td class="font-mono text-dark fw-bold">3,788.87 ج.م</td>
+                                        <td class="small font-mono text-secondary">53 × (0.2 ÷ 12) × 3,788.87</td>
+                                        <td class="text-end font-mono fw-bold text-primary fs-5">3,346.84 ج.م</td>
+                                    </tr>
+                                    <!-- The Intermediate Sum -->
+                                    <tr class="bg-light fw-bold">
+                                        <td colspan="4" class="text-dark">
+                                            <i class="ti ti-equal text-primary me-1"></i> إجمالي استحقاق المدد الأساسية الكاملة (مجموع المدد 100%):
+                                        </td>
+                                        <td class="text-end font-mono text-dark fs-4">182,370.95 ج.م</td>
+                                    </tr>
+                                    <!-- Exit Age Reduction Factor -->
+                                    <tr class="table-warning border-warning">
+                                        <td colspan="3">
+                                            <div class="d-flex align-items-center gap-2">
+                                                <i class="ti ti-alert-triangle text-warning fs-3"></i>
+                                                <div>
+                                                    <strong class="text-dark">تطبيق نسبة سن الخروج (جدول المادة 10 بند 3.6):</strong>
+                                                    <div class="small text-muted">سن العضو وقت الخروج: <strong>57 سنة</strong> (تخفيض 21% لعدم بلوغ سن الستين)</div>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td class="font-mono text-center text-dark fw-bold">
+                                            <span class="badge bg-warning text-dark px-2 py-1 fs-6">معامل السن: 79% (0.79)</span>
+                                        </td>
+                                        <td class="text-end font-mono fw-bold text-danger fs-5">
+                                            182,370.95 × 79%
+                                        </td>
+                                    </tr>
+                                    <!-- Final Entitlement Row -->
+                                    <tr class="bg-primary bg-opacity-10 text-primary fw-bold">
+                                        <td colspan="4" class="fs-5">
+                                            <i class="ti ti-check-circle text-primary me-1"></i> إجمالي استحقاق الميزة المعتمد بعد معامل السن (قبل الاستقطاعات):
+                                        </td>
+                                        <td class="text-end font-mono fs-3 text-primary">144,073.05 ج.م</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Forensic Explanation Box -->
+                        <div class="card border border-info bg-light p-3 rounded mb-3">
+                            <h6 class="fw-bold text-primary mb-2 d-flex align-items-center gap-2">
+                                <i class="ti ti-file-text"></i> سند ومراحل الحساب الاكتواري والشرح التفصيلي للعملية الحسابية
+                            </h6>
+                            <p class="small text-dark m-0 lh-base">
+                                استناداً لأحكام <strong>المادة (10) من القرار 548 لسنة 1994</strong> وتعديلاته بقرار الرقابة المالية <strong>رقم 691 لسنة 2026 (المعتمد في 2026/03/09)</strong>، تحسب الميزة بمعدل شهر ونصف عن كل سنة اشتراك فعلي، و0.2 شهر عن كل سنة مدة سابقة، وتضرب النتيجة في نسبة سن الخروج المقابلة لسن العضو (57 سنة = 79%)، مع مقارنتها بحد الضمان الأدنى لرد الاشتراكات (80% = 44,726.31 ج.م) وصرف القيمة الأكبر لصالح العضو دون غبن.
+                            </p>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="d-flex justify-content-between align-items-center pt-2">
+                            <button class="btn btn-outline-secondary" onclick="switchMainTab('ledger')">
+                                <i class="ti ti-arrow-right me-1"></i> الانتقال لقيود اليومية العامة
+                            </button>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-outline-primary" onclick="alert('تم تجميد لقطة الحساب (Snapshot) بنجاح.')">
+                                    <i class="ti ti-device-floppy me-1"></i> تجميد لقطة الحساب
+                                </button>
+                                <button class="btn btn-success" onclick="alert('تم ترحيل المطالبة إلى مرحلة إصدار الشيك واعتماد الصرف.')">
+                                    <i class="ti ti-check me-1"></i> اعتماد والانتقال لإصدار الشيك
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Right Column: Check & Deduction Preview -->
+                <div class="col-lg-4">
+                    <!-- Bank Check Live Preview -->
+                    <div class="fintech-card check-preview-box p-3 mb-3">
+                        <div class="watermark">SANAD</div>
+                        <div class="d-flex justify-content-between align-items-center border-bottom pb-2 mb-3">
+                            <div class="d-flex align-items-center gap-2">
+                                <i class="ti ti-building-bank fs-2 text-warning"></i>
+                                <div>
+                                    <strong class="d-block text-dark small">بنك مصر - فرع قصر النيل</strong>
+                                    <span class="text-muted font-mono" style="font-size: 11px;">A/C: 10203040506070</span>
+                                </div>
+                            </div>
+                            <div class="text-end">
+                                <span class="badge bg-secondary text-white font-mono">شيك رقم: 994821</span>
+                                <div class="text-muted font-mono small mt-1">التاريخ: 2026/03/15</div>
+                            </div>
+                        </div>
+
+                        <div class="mb-2">
+                            <small class="text-muted d-block" style="font-size: 11px;">ادفعوا لأمر السيد / السيدة:</small>
+                            <strong class="text-dark fs-6">باكينام علي جمال الدين طه محمد</strong>
+                        </div>
+
+                        <div class="p-2 bg-white rounded border my-2 text-center">
+                            <small class="text-muted d-block" style="font-size: 11px;">مبلغ وقدره بالأرقام:</small>
+                            <h3 class="m-0 text-success font-mono fw-bold">144,073.05 ج.م</h3>
+                        </div>
+
+                        <div class="mb-3">
+                            <small class="text-muted d-block" style="font-size: 11px;">فقط وقدره بالكلمات والقرش:</small>
+                            <span class="small fw-bold text-dark lh-sm d-block">
+                                فقط مائة وأربعة وأربعون ألفاً وثلاثة وسبعون جنيهاً مصرياً وخمسة قروش لا غير.
+                            </span>
+                        </div>
+
+                        <div class="border-top pt-2 d-flex justify-content-between align-items-center text-muted" style="font-size: 11px;">
+                            <span>توقيع أول: أمين الصندوق</span>
+                            <span>توقيع ثانٍ: رئيس مجلس الإدارة</span>
+                        </div>
+                    </div>
+
+                    <!-- Deductions Snapshot -->
+                    <div class="fintech-card p-3 mb-3">
+                        <h6 class="fw-bold text-dark border-bottom pb-2 mb-2 d-flex justify-content-between align-items-center">
+                            <span><i class="ti ti-file-invoice text-danger me-1"></i> الاستقطاعات والمديونيات</span>
+                            <span class="badge bg-success bg-opacity-10 text-success">ذمة مالية بريئة</span>
+                        </h6>
+                        <ul class="list-unstyled small m-0">
+                            <li class="d-flex justify-content-between py-1 border-bottom">
+                                <span class="text-muted">أصل القرض المتبقي:</span>
+                                <strong class="font-mono text-dark">0.00 ج.م</strong>
+                            </li>
+                            <li class="d-flex justify-content-between py-1 border-bottom">
+                                <span class="text-muted">متأخرات إجازات بدون مرتب:</span>
+                                <strong class="font-mono text-dark">0.00 ج.م</strong>
+                            </li>
+                            <li class="d-flex justify-content-between py-1">
+                                <span class="text-muted">مصاريف ودمغات إدارية:</span>
+                                <strong class="font-mono text-dark">0.00 ج.م</strong>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Regulatory Compliance Badge -->
+                    <div class="fintech-card bg-primary bg-opacity-10 border border-primary border-opacity-25 p-3 rounded text-center">
+                        <i class="ti ti-certificate fs-1 text-primary mb-1"></i>
+                        <h6 class="fw-bold text-primary m-0">مطابقة تدقيق الرقابة المالية</h6>
+                        <small class="text-dark d-block mt-1">القرار رقم 691 لسنة 2026 (المعتمد في 2026/03/09)</small>
+                        <span class="badge bg-white text-primary mt-2 shadow-sm border">تطبيق معيار الـ Double-Entry</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ======================================================== -->
+        <!-- PANE 3: SUBSCRIPTIONS & MATRIX VIEW (#tab-subscriptions) -->
+        <!-- ======================================================== -->
+        <div id="pane-subscriptions" class="tab-content-pane">
+            <div class="fintech-card p-4 mb-3">
+                <div class="d-flex justify-content-between align-items-center border-bottom pb-3 mb-3">
+                    <div>
+                        <h4 class="fw-bold text-dark m-0 d-flex align-items-center gap-2">
+                            <i class="ti ti-history text-primary"></i>
+                            كشف اشتراكات العضو التاريخية (32 عاماً متصلة)
+                        </h4>
+                        <small class="text-muted">من يونيو 1994 وحتى تاريخه بموجب قرار التأسيس 548 لسنة 1994</small>
+                    </div>
+                    <a href="http://127.0.0.1:8000/reports/subscriptions.member_statement?member_id=3422&year_from=1994&year_to=2026" target="_blank" class="btn btn-outline-primary btn-sm">
+                        <i class="ti ti-file-text me-1"></i> فتح التقرير المعتمد (QR)
+                    </a>
+                </div>
+                <div class="alert alert-info py-2 small border">
+                    <i class="ti ti-info-circle me-1"></i> يتم استخراج هذه البيانات عبر محرك المصفوفة التاريخية المتصل بقاعدة بيانات تضم أكثر من 32 عاماً من الاشتراكات الشهرية وتدرج الأجور.
+                </div>
+            </div>
+        </div>
+
+        <!-- ======================================================== -->
+        <!-- PANE 4: LOANS & INSTALLMENTS VIEW (#tab-loans)          -->
+        <!-- ======================================================== -->
+        <div id="pane-loans" class="tab-content-pane">
+            <div class="fintech-card p-4 mb-3">
+                <div class="d-flex justify-content-between align-items-center border-bottom pb-3 mb-3">
+                    <div>
+                        <h4 class="fw-bold text-dark m-0 d-flex align-items-center gap-2">
+                            <i class="ti ti-cash text-primary"></i>
+                            إدارة قروض وسلف الأعضاء والتسوية المعجلة
+                        </h4>
+                        <small class="text-muted">جدول الأقساط الشهرية ونسب الالتزام بالسداد</small>
+                    </div>
+                </div>
+                <div class="alert alert-warning py-2 small border">
+                    <i class="ti ti-alert-triangle me-1"></i> تخضع تسوية القروض لقاعدة حظر المقاصة المطلقة في القيد المزدوج طبقاً لدستور المعمارية المالية للصندوق.
+                </div>
+            </div>
+        </div>
+
+        <!-- ======================================================== -->
+        <!-- PANE 5: CHECKS & LIQUIDITY VIEW (#tab-checks)           -->
+        <!-- ======================================================== -->
+        <div id="pane-checks" class="tab-content-pane">
+            <div class="fintech-card p-4 mb-3">
+                <div class="d-flex justify-content-between align-items-center border-bottom pb-3 mb-3">
+                    <div>
+                        <h4 class="fw-bold text-dark m-0 d-flex align-items-center gap-2">
+                            <i class="ti ti-building-bank text-primary"></i>
+                            دفاتر الشيكات وحركات الصرف والمطابقة البنكية
+                        </h4>
+                        <small class="text-muted">إدارة الحسابات الجارية وحركات الشيكات الصادرة والمسحوبة</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Bootstrap 5 Bundle JS (Includes Popper for Dropdowns) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function switchMainTab(tab) {
+            console.log('Switched to: ' + tab);
+
+            // 1. Hide all panes
+            const panes = document.querySelectorAll('.tab-content-pane');
+            panes.forEach(p => p.classList.remove('active'));
+
+            // 2. Show selected pane
+            const target = document.getElementById('pane-' + tab);
+            if (target) {
+                target.classList.add('active');
+            } else {
+                const fallback = document.getElementById('pane-ledger');
+                if (fallback) fallback.classList.add('active');
+            }
+
+            // 3. Highlight corresponding dropdown button in the ribbon
+            const buttons = document.querySelectorAll('.fintech-nav-btn');
+            buttons.forEach(btn => btn.classList.remove('active'));
+
+            const activeBtn = document.getElementById('btn-group-' + tab);
+            if (activeBtn) {
+                activeBtn.classList.add('active');
+            }
+
+            // 4. Update URL Hash without reload
+            if (window.location.hash !== '#tab-' + tab) {
+                history.pushState(null, null, '#tab-' + tab);
+            }
+        }
+
+        // Auto-route on Hash change or initial load
+        function handleHashRoute() {
+            const hash = window.location.hash || '#tab-ledger';
+            if (hash.includes('tab-benefits')) {
+                switchMainTab('benefits');
+            } else if (hash.includes('tab-subscriptions')) {
+                switchMainTab('subscriptions');
+            } else if (hash.includes('tab-loans')) {
+                switchMainTab('loans');
+            } else if (hash.includes('tab-checks')) {
+                switchMainTab('checks');
+            } else {
+                switchMainTab('ledger');
+            }
+        }
+
+        window.addEventListener('hashchange', handleHashRoute);
+        window.addEventListener('DOMContentLoaded', handleHashRoute);
+        handleHashRoute();
+    </script>
+</body>
+</html>

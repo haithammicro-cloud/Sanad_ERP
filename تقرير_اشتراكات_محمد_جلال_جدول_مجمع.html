@@ -1,0 +1,1742 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تقرير مخصص: سجل الاشتراكات الشهرية - محمد جلال محمد العدلي - 2026/11/05</title>
+
+    <!-- الأصول المحلية المستقلة 100% دون أي اتصال خارجي -->
+    <link rel="stylesheet" href="http://localhost:8000/fonts/fonts.css">
+    <link rel="stylesheet" href="http://localhost:8000/vendor/bootstrap/css/bootstrap.rtl.min.css">
+    <link rel="stylesheet" href="http://localhost:8000/vendor/fontawesome/css/all.min.css">
+
+    <style>
+        /* ========================================================
+           قالب الطباعة الموحد — صندوق التأمين الخاص (قرار 548 لسنة 1994)
+           معايير الطباعة: A4 رسمي، تباين عالي، اقتصادي الحبر، محلي 100%
+           ======================================================== */
+        :root {
+            --bs-body-font-family: 'Cairo', 'Tajawal', 'Segoe UI', Tahoma, sans-serif;
+        }
+
+        body {
+            font-family: var(--bs-body-font-family);
+            direction: rtl;
+            text-align: right;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        @page {
+            size: A4 portrait;
+            margin: 12mm 10mm 15mm 10mm;
+        }
+
+        @media print {
+            body {
+                background-color: #ffffff !important;
+                color: #000000 !important;
+                font-size: 11pt;
+                margin: 0;
+                padding: 0;
+            }
+
+            .d-print-none,
+            .no-print,
+            .print-toolbar {
+                display: none !important;
+            }
+
+            .print-container {
+                width: 100% !important;
+                max-width: 100% !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                box-shadow: none !important;
+                border: none !important;
+                background: transparent !important;
+            }
+
+            .table {
+                width: 100% !important;
+                border-collapse: collapse !important;
+                color: #000000 !important;
+            }
+
+            .table-bordered th,
+            .table-bordered td {
+                border: 1px solid #222222 !important;
+            }
+
+            .table thead th {
+                background-color: #f1f5f9 !important;
+                color: #000000 !important;
+                border-bottom: 2px solid #000000 !important;
+                font-weight: 700 !important;
+            }
+
+            .page-break {
+                page-break-after: always;
+            }
+
+            .avoid-break {
+                page-break-inside: avoid;
+            }
+        }
+
+        @media screen {
+            body {
+                background-color: #f1f5f9;
+                color: #1e293b;
+                padding: 24px 0 40px;
+            }
+
+            .print-toolbar {
+                max-width: 210mm;
+                margin: 0 auto 16px auto;
+                padding: 0 4px;
+            }
+
+            .print-container {
+                max-width: 210mm;
+                margin: 0 auto;
+                background: #ffffff;
+                padding: 16mm 14mm;
+                box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+                border-radius: 6px;
+                border: 1px solid #e2e8f0;
+                position: relative;
+            }
+        }
+
+        <style>
+    @page {
+        size: A4 portrait !important;
+        margin: 8mm 8mm 8mm 8mm !important;
+    }
+    @media screen {
+        .print-container, .print-toolbar {
+            max-width: 210mm;
+        }
+    }
+    .bismillah {
+        font-size: 11pt;
+        font-weight: bold;
+        text-align: center;
+        margin-bottom: 4px;
+        color: #334155;
+    }
+    .official-header {
+        border-bottom: 1.5px solid #94a3b8;
+        padding-bottom: 6px;
+        margin-bottom: 8px;
+    }
+    /* بطاقة بيانات وهوية العضو متناسقة وأنيقة وموفرة للحبر بالكامل */
+    .member-identity-card {
+        border: 1px solid #cbd5e1;
+        background-color: #f8fafc;
+        padding: 6px 12px;
+        margin-bottom: 8px;
+        border-radius: 4px;
+    }
+    .member-name-large {
+        font-size: 13pt !important;
+        font-weight: 700 !important;
+        color: #0f172a !important;
+        letter-spacing: -0.2px;
+    }
+    .member-nid-large {
+        font-size: 11pt !important;
+        font-weight: 700 !important;
+        font-family: 'Courier New', Courier, monospace !important;
+        border: 1px solid #94a3b8;
+        padding: 1px 6px;
+        border-radius: 3px;
+        background-color: #ffffff;
+        display: inline-block;
+        color: #0f172a;
+    }
+    .member-dept-large {
+        font-size: 11pt !important;
+        font-weight: 700 !important;
+        color: #0f766e !important;
+    }
+    .kpi-metric-box {
+        border: 1px solid #cbd5e1;
+        background-color: #ffffff;
+        border-radius: 3px;
+        padding: 4px 6px;
+        text-align: center;
+    }
+    /* ترويسات وجداول موفرة للحبر (رمادي فاتح بدون أي تظليل أسود) */
+    .ink-header th, .table-ink th {
+        background-color: #f1f5f9 !important;
+        color: #0f172a !important;
+        font-weight: 700 !important;
+        border: 1px solid #94a3b8 !important;
+        font-size: 10.5px !important;
+    }
+    .ink-subtotal td, .subtotal-row td {
+        background-color: #f8fafc !important;
+        font-weight: 700 !important;
+        border-top: 1.5px solid #94a3b8 !important;
+        border-bottom: 1.5px solid #94a3b8 !important;
+        color: #0f172a !important;
+    }
+    .year-header-banner, .year-banner-header {
+        background-color: #f1f5f9 !important;
+        color: #1e293b !important;
+        font-weight: 700 !important;
+        font-size: 10.5pt !important;
+        border: 1px solid #cbd5e1 !important;
+        padding: 4px 10px;
+        border-radius: 3px;
+    }
+    .badge-ink {
+        border: 1px solid #94a3b8;
+        background-color: #ffffff;
+        color: #0f172a;
+        padding: 1px 5px;
+        border-radius: 3px;
+        font-size: 8.5pt;
+        font-weight: 600;
+        display: inline-block;
+    }
+    .table-bordered th, .table-bordered td {
+        border: 1px solid #cbd5e1 !important;
+    }
+    .avoid-break {
+        page-break-inside: avoid;
+    }
+    .page-break {
+        page-break-after: always !important;
+        break-after: page !important;
+    }
+    @media print {
+        .year-print-page {
+            page-break-inside: avoid;
+        }
+    }
+</style>
+    </style>
+</head>
+<body>
+
+    <!-- شريط أدوات الشاشة (يختفي في الطباعة) -->
+    <div class="print-toolbar d-print-none d-flex justify-content-between align-items-center">
+        <div>
+            <a href="http://localhost:8000/reports" class="btn btn-sm btn-outline-secondary fw-bold">
+                <i class="fas fa-arrow-right me-1"></i> عودة
+            </a>
+        </div>
+        <div class="d-flex align-items-center gap-2">
+                        <button onclick="window.print()" class="btn btn-sm btn-primary fw-bold px-3 shadow-sm">
+                <i class="fas fa-print me-1"></i> طباعة المستند (A4)
+            </button>
+        </div>
+    </div>
+
+    <!-- الحاوية الورقية للتقرير -->
+    <main class="print-container">
+                
+    <!-- شريط أدوات الطباعة وتبديل أنماط التصميم (لا يظهر في الطباعة) -->
+    <div class="print-toolbar d-print-none mb-3">
+        <div class="card shadow-sm border bg-white p-2">
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <div class="d-flex align-items-center gap-2">
+                    <button onclick="window.print()" class="btn btn-dark fw-bold px-4">
+                        <i class="fas fa-print me-1"></i> طباعة فورية (A4 بالعرض)
+                    </button>
+                    <a href="http://localhost:8000/reports/custom-builder?module=subscriptions" class="btn btn-outline-secondary">
+                        <i class="fas fa-arrow-right me-1"></i> العودة للمركز
+                    </a>
+                </div>
+
+                                <!-- أزرار التبديل السريع بين التصاميم الـ 4 -->
+                <div class="d-flex align-items-center gap-1">
+                    <span class="small fw-bold text-muted me-1">نمط التصميم:</span>
+                    <a href="http://localhost:8000/?layout=matrix" 
+                       class="btn btn-sm btn-outline-primary">
+                        🌟 1. مصفوفي تحليلي (سنوي موفر للحبر)
+                    </a>
+                    <a href="http://localhost:8000/?layout=annual" 
+                       class="btn btn-sm btn-outline-primary">
+                        📊 2. فحص سنوي اكتواري
+                    </a>
+                    <a href="http://localhost:8000/?layout=chronological" 
+                       class="btn btn-sm btn-outline-primary">
+                        📑 3. سجل زمني مبوب
+                    </a>
+                    <a href="http://localhost:8000/?layout=table" 
+                       class="btn btn-sm btn-primary fw-bold">
+                        📋 4. جدول مالي مجمع
+                    </a>
+                </div>
+                            </div>
+        </div>
+    </div>
+
+
+
+    
+    <!-- ترويسة البسملة -->
+    <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+
+    <!-- الترويسة المؤسسية الرسمية -->
+    <div class="official-header">
+        <div class="row align-items-center">
+            <div class="col-8">
+                <div class="fw-bold fs-6">جمهورية مصر العربية — الهيئة العامة للرقابة المالية</div>
+                <div class="fw-bold fs-5">صندوق التأمين الخاص للعاملين بالهيئة العامة للطرق والكباري</div>
+                <div class="small text-muted">مسجل بالهيئة تحت رقم (548) لسنة 1994 | إدارة التقارير والأنظمة الإلكترونية</div>
+            </div>
+            <div class="col-4 text-start">
+                <div class="border p-2 text-center bg-light" style="border-color: #cbd5e1 !important;">
+                    <div class="small fw-bold">
+                                                    كشف حساب اشتراكات عضو (تقرير إحصائي مخصص)
+                                            </div>
+                    <div class="small text-muted">تاريخ الطباعة: <strong>2026/11/05 03:26</strong></div>
+                    <div class="small text-muted">
+                        النمط: 
+                        <strong>
+                             جدول مالي مجمع                         </strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        <!-- بطاقة هوية وبيانات العضو البارزة المتناسقة -->
+    <div class="member-identity-card avoid-break">
+        <div class="row align-items-center pb-2 mb-2 border-bottom" style="border-color: #cbd5e1 !important;">
+            <div class="col-5">
+                <small class="text-muted d-block">اسم العضو بالكامل:</small>
+                <div class="member-name-large">محمد جلال محمد العدلي</div>
+            </div>
+            <div class="col-4 text-center">
+                <small class="text-muted d-block">الرقم القومي (14 رقم):</small>
+                <div class="member-nid-large">28004080103531</div>
+            </div>
+            <div class="col-3 text-start">
+                <small class="text-muted d-block">جهة العمل / الإدارة:</small>
+                <div class="member-dept-large">المركبات</div>
+            </div>
+        </div>
+
+        <div class="row g-2 pt-1 small text-dark">
+            <div class="col-3">
+                <span class="text-muted">رقم العضوية:</span>
+                <strong>1893</strong>
+                                            </div>
+            <div class="col-3">
+                <span class="text-muted">رقم الموظف:</span>
+                <strong>1485</strong>
+            </div>
+            <div class="col-3">
+                <span class="text-muted">المسمى الوظيفي:</span>
+                <strong>مهندس ميكانيكا</strong>
+            </div>
+            <div class="col-3">
+                <span class="text-muted">الأجر الأساسي الساري:</span>
+                <strong class="font-monospace">0.00 ج.م</strong>
+            </div>
+            <div class="col-3">
+                <span class="text-muted">تاريخ التعيين:</span>
+                <strong>2014-03-12</strong>
+            </div>
+            <div class="col-3">
+                <span class="text-muted">تاريخ الاشتراك:</span>
+                <strong>2014-06-01</strong>
+            </div>
+            <div class="col-3">
+                <span class="text-muted">مدة الاشتراك:</span>
+                <strong class="text-primary">12 سنة و 5 شهر</strong>
+            </div>
+            <div class="col-3">
+                <span class="text-muted">تاريخ بلوغ المعاش المقدر:</span>
+                <strong>2040-04-08</strong>
+            </div>
+        </div>
+    </div>
+    
+    
+            <div class="table-responsive">
+            <table class="table table-bordered table-sm text-center align-middle ink-table" style="font-size: 11px;">
+                <thead class="ink-header">
+                    <tr>
+                        <th style="width: 35px;">#</th>
+                                                                            <th class="">اسم العضو</th>
+                                                    <th class="">الرقم القومي</th>
+                                                    <th class="">جهة العمل</th>
+                                                    <th class="">شهر / سنة</th>
+                                                    <th class="text-end">قيمة الاشتراك</th>
+                                                    <th class="">حالة السداد</th>
+                                            </tr>
+                </thead>
+                <tbody>
+                                            <tr>
+                            <td>1</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    9/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    172.99
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>2</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    9/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    1,576.60
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>3</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    9/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    540.00
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>4</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    8/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    172.99
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>5</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    8/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    1,976.60
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>6</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    8/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    795.00
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>7</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    7/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    172.99
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>8</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    7/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    226.60
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>9</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    7/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    150.00
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>10</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    6/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    172.99
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>11</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    6/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    630.64
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>12</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    6/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    131.32
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>13</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    5/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    172.99
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>14</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    5/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    226.60
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>15</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    5/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    960.00
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>16</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    5/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    51.32
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>17</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    4/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    172.99
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>18</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    4/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    1,651.60
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>19</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    3/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    156.50
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>20</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    3/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    226.60
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>21</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    3/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    1,500.00
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>22</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    3/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    90.00
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>23</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    2/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    156.50
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>24</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    2/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    226.60
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>25</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    2/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    145.00
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>26</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    1/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    156.50
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>27</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    1/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    226.60
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>28</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    1/2026
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    280.00
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>29</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    12/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    156.50
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>30</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    12/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    1,976.60
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>31</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    12/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    150.00
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>32</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    11/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    156.50
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>33</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    11/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    2,051.60
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>34</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    11/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    227.50
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>35</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    10/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    156.50
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>36</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    10/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    1,576.60
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>37</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    10/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    220.00
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>38</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    9/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    156.50
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>39</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    9/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    1,576.60
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>40</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    9/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    210.00
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>41</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    8/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    156.50
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>42</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    8/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    1,578.20
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>43</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    8/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    260.00
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>44</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    7/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    156.50
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>45</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    7/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    378.20
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>46</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    6/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    156.50
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>47</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    6/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    1,378.20
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>48</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    5/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    156.50
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>49</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    5/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    3,153.20
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>50</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    5/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    105.00
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>51</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    4/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    156.50
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>52</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    4/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    1,678.20
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>53</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    3/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    156.50
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>54</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    3/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    1,703.20
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>55</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    3/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    70.00
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>56</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    2/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    156.50
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>57</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    2/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    553.20
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>58</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    2/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    1,000.00
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>59</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    1/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    156.50
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                            <tr>
+                            <td>60</td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    محمد جلال محمد العدلي
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    28004080103531
+                                </td>
+                                                                                            <td class=" fw-bold" style="font-size: 12px !important;">
+                                    المركبات
+                                </td>
+                                                                                            <td class=" " style="">
+                                    1/2025
+                                </td>
+                                                                                            <td class="text-end font-monospace fw-bold " style="">
+                                    228.20
+                                </td>
+                                                                                            <td class=" " style="">
+                                    مسدد
+                                </td>
+                                                    </tr>
+                                    </tbody>
+                                <tfoot class="ink-subtotal">
+                    <tr>
+                        <th class="text-center">الإجمالي</th>
+                                                                                    <th></th>
+                                                                                                                <th></th>
+                                                                                                                <th></th>
+                                                                                                                <th></th>
+                                                                                                                <th class="text-end font-monospace">35,071.02</th>
+                                                                                                                <th></th>
+                                                                        </tr>
+                </tfoot>
+                            </table>
+        </div>
+    
+    <!-- توقيعات الاعتماد الرسمية الحتمية للتدقيق المالي -->
+    <div class="mt-4 pt-2 avoid-break">
+        <div class="print-signatures-block mt-3 pt-2 border-top" style="page-break-inside: avoid;">
+    <div class="d-flex flex-nowrap justify-content-between align-items-start text-center w-100" style="gap: 8px; flex-wrap: nowrap !important;">
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="المراجع">
+                    المراجع
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="المحاسب / ()">
+                    المحاسب / ()
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="المدير التنفيذي">
+                    المدير التنفيذي
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="المحاسب / احمد بدوي عباس">
+                    المحاسب / احمد بدوي عباس
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="مدير الصندوق">
+                    مدير الصندوق
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="الاستاذة / نادية محمد عبدالعزيز">
+                    الاستاذة / نادية محمد عبدالعزيز
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="رئيس مجلس إدارة الصندوق">
+                    رئيس مجلس إدارة الصندوق
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="المهندس / محمد جلال محمد العدلي">
+                    المهندس / محمد جلال محمد العدلي
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+            </div>
+</div>
+
+<style>
+@media print {
+    .print-signatures-block {
+        page-break-inside: avoid !important;
+        margin-top: 15px !important;
+        padding-top: 8px !important;
+        width: 100% !important;
+    }
+    .print-signatures-block .d-flex {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        justify-content: space-between !important;
+        width: 100% !important;
+    }
+    .print-signatures-block .signature-col {
+        flex: 1 1 0 !important;
+        min-width: 0 !important;
+        padding: 0 4px !important;
+    }
+    .print-signatures-block .signature-role {
+        font-size: 8.5pt !important;
+        white-space: nowrap !important;
+    }
+    .print-signatures-block .signature-name {
+        font-size: 8pt !important;
+        white-space: nowrap !important;
+    }
+    .print-signatures-block .signature-line {
+        font-size: 7pt !important;
+    }
+}
+</style>
+    </div>
+
+
+            </main>
+
+    </body>
+</html>

@@ -1,0 +1,101 @@
+/* Local Offline Fonts for Sanad System */
+
+@font-face {
+    font-family: 'Cairo';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('./Cairo/static/Cairo-Regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Cairo';
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url('./Cairo/static/Cairo-Medium.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Cairo';
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url('./Cairo/static/Cairo-SemiBold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Cairo';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('./Cairo/static/Cairo-Bold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Cairo';
+    font-style: normal;
+    font-weight: 800;
+    font-display: swap;
+    src: url('./Cairo/static/Cairo-ExtraBold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Amiri';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('./Amiri/Amiri-Regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Amiri';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('./Amiri/Amiri-Bold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'NotoKufiArabic';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('./Noto_Kufi_Arabic/static/NotoKufiArabic-Regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'NotoKufiArabic';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('./Noto_Kufi_Arabic/static/NotoKufiArabic-Bold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Tajawal';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('./Tajawal/tajawal-v9-arabic-regular.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Tajawal';
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url('./Tajawal/tajawal-v9-arabic-regular.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Tajawal';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('./Tajawal/tajawal-v9-arabic-regular.woff2') format('woff2');
+}
+
+:root {
+    --font-arabic-stack: 'Tajawal', 'Cairo', 'Amiri', 'NotoKufiArabic', 'Segoe UI', Tahoma, Arial, sans-serif;
+}

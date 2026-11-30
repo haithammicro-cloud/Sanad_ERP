@@ -1,0 +1,35 @@
+<?php
+
+return [
+    'new_request' => 'New Loan Request',
+    'member_info' => 'Member Info',
+    'eligibility_data' => 'Loan Eligibility Data',
+    'total_paid' => 'Total Paid Subscriptions',
+    'max_allowed' => 'Max Allowed Amount (75%)',
+    'interest_rate' => 'Applied Annual Interest Rate',
+    'max_duration' => 'Max Repayment Duration',
+    'months' => 'Months',
+    'loan_details' => 'Enter Loan Details',
+    'requested_amount' => 'Requested Amount (EGP) *',
+    'duration_months' => 'Duration in Months *',
+    'request_date' => 'Request Date *',
+    'calculate_save' => 'Calculate Installments & Save',
+    'cancel' => 'Cancel',
+
+    // Approvals Screen
+    'approvals_memo' => 'Loan Approvals Memo',
+    'approvals_desc' => 'Loan requests pending approval by the authorized entity.',
+    'pending_list' => 'Pending Requests List (Pending)',
+    'emp_id' => 'Emp ID',
+    'member_name' => 'Member Name',
+    'amount' => 'Requested Amount',
+    'total_with_interest' => 'Total w/ Interest',
+    'normal_installment' => 'Normal Installment',
+    'first_installment' => 'First Installment',
+    'actions' => 'Actions',
+    'approve' => 'Approve',
+    'reject' => 'Reject',
+    'no_pending' => 'No pending loan requests at the moment.',
+    'confirm_approve' => 'Are you sure you want to approve this loan?',
+    'confirm_reject' => 'Are you sure you want to reject and delete this request?',
+];

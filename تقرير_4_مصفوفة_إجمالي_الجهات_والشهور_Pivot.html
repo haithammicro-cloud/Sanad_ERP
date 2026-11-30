@@ -1,0 +1,2090 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تقرير مخصص: سجل الاشتراكات الشهرية - 2026/11/05</title>
+
+    <!-- الأصول المحلية المستقلة 100% دون أي اتصال خارجي -->
+    <link rel="stylesheet" href="http://localhost:8000/fonts/fonts.css">
+    <link rel="stylesheet" href="http://localhost:8000/vendor/bootstrap/css/bootstrap.rtl.min.css">
+    <link rel="stylesheet" href="http://localhost:8000/vendor/fontawesome/css/all.min.css">
+
+    <style>
+        /* ========================================================
+           قالب الطباعة الموحد — صندوق التأمين الخاص (قرار 548 لسنة 1994)
+           معايير الطباعة: A4 رسمي، تباين عالي، اقتصادي الحبر، محلي 100%
+           ======================================================== */
+        :root {
+            --bs-body-font-family: 'Cairo', 'Tajawal', 'Segoe UI', Tahoma, sans-serif;
+        }
+
+        body {
+            font-family: var(--bs-body-font-family);
+            direction: rtl;
+            text-align: right;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        @page {
+            size: A4 landscape;
+            margin: 12mm 10mm 15mm 10mm;
+        }
+
+        @media print {
+            body {
+                background-color: #ffffff !important;
+                color: #000000 !important;
+                font-size: 11pt;
+                margin: 0;
+                padding: 0;
+            }
+
+            .d-print-none,
+            .no-print,
+            .print-toolbar {
+                display: none !important;
+            }
+
+            .print-container {
+                width: 100% !important;
+                max-width: 100% !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                box-shadow: none !important;
+                border: none !important;
+                background: transparent !important;
+            }
+
+            .table {
+                width: 100% !important;
+                border-collapse: collapse !important;
+                color: #000000 !important;
+            }
+
+            .table-bordered th,
+            .table-bordered td {
+                border: 1px solid #222222 !important;
+            }
+
+            .table thead th {
+                background-color: #f1f5f9 !important;
+                color: #000000 !important;
+                border-bottom: 2px solid #000000 !important;
+                font-weight: 700 !important;
+            }
+
+            .page-break {
+                page-break-after: always;
+            }
+
+            .avoid-break {
+                page-break-inside: avoid;
+            }
+        }
+
+                @media screen {
+            body {
+                background-color: #f1f5f9;
+                color: #1e293b;
+                padding: 20px 0 40px;
+            }
+
+            .print-toolbar {
+                max-width: 297mm;
+                margin: 0 auto 16px auto;
+                padding: 0 4px;
+            }
+
+            .print-container {
+                max-width: 297mm;
+                margin: 0 auto;
+                background: #ffffff;
+                padding: 10mm 12mm;
+                box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+                border-radius: 6px;
+                border: 1px solid #e2e8f0;
+                position: relative;
+            }
+        }
+
+        <style>
+    @page {
+        size: A4 landscape !important;
+        margin: 7mm 8mm 7mm 8mm !important;
+    }
+    @media screen {
+        .print-container, .print-toolbar {
+            max-width: 297mm;
+        }
+    }
+    .bismillah {
+        font-size: 10pt;
+        font-weight: bold;
+        text-align: center;
+        margin-bottom: 3px;
+        color: #334155;
+    }
+    .official-header {
+        border-bottom: 1.5px solid #94a3b8;
+        padding-bottom: 4px;
+        margin-bottom: 6px;
+    }
+    /* بطاقة بيانات وهوية العضو متناسقة وأنيقة وموفرة للحبر */
+    .member-identity-card {
+        border: 1px solid #cbd5e1;
+        background-color: #f8fafc;
+        padding: 5px 10px;
+        margin-bottom: 6px;
+        border-radius: 4px;
+    }
+    .member-name-large {
+        font-size: 11.5pt !important;
+        font-weight: 700 !important;
+        color: #0f172a !important;
+        letter-spacing: -0.2px;
+    }
+    .member-nid-large {
+        font-size: 10pt !important;
+        font-weight: 700 !important;
+        font-family: 'Courier New', Courier, monospace !important;
+        border: 1px solid #94a3b8;
+        padding: 1px 6px;
+        border-radius: 3px;
+        background-color: #ffffff;
+        display: inline-block;
+        color: #0f172a;
+    }
+    .member-dept-large {
+        font-size: 10pt !important;
+        font-weight: 700 !important;
+        color: #0f766e !important;
+    }
+    /* ترويسات وجداول موفرة للحبر (رمادي فاتح بدون أي تظليل أسود مصمت) */
+    .ink-header th, .table-ink th {
+        background-color: #f1f5f9 !important;
+        color: #0f172a !important;
+        font-weight: 700 !important;
+        border: 1px solid #94a3b8 !important;
+        font-size: 9pt !important;
+        vertical-align: middle;
+        padding: 3px 4px !important;
+    }
+    .ink-subtotal td, .subtotal-row td, .table-ink tfoot th, .table-ink tfoot td {
+        background-color: #f8fafc !important;
+        font-weight: 700 !important;
+        border-top: 1.5px solid #94a3b8 !important;
+        border-bottom: 1.5px solid #94a3b8 !important;
+        color: #0f172a !important;
+        font-size: 9pt !important;
+        padding: 3px 4px !important;
+    }
+    .table-ink tbody td {
+        font-size: 8.5pt !important;
+        padding: 2.5px 4px !important;
+        border: 1px solid #cbd5e1 !important;
+    }
+    .year-header-banner {
+        background-color: #f1f5f9 !important;
+        color: #1e293b !important;
+        font-weight: 700 !important;
+        font-size: 9.5pt !important;
+        border: 1px solid #cbd5e1 !important;
+        padding: 3px 8px;
+        border-radius: 3px;
+    }
+    .badge-ink {
+        border: 1px solid #94a3b8;
+        background-color: #ffffff;
+        color: #0f172a;
+        padding: 1px 5px;
+        border-radius: 3px;
+        font-size: 8pt;
+        font-weight: 600;
+        display: inline-block;
+    }
+    .table-bordered th, .table-bordered td {
+        border: 1px solid #cbd5e1 !important;
+        padding: 3px 4px !important;
+    }
+    .avoid-break {
+        page-break-inside: avoid;
+    }
+    .page-break {
+        page-break-after: always !important;
+        break-after: page !important;
+    }
+    @media print {
+        body {
+            background-color: #ffffff !important;
+            color: #000000 !important;
+            font-size: 8.5pt !important;
+        }
+        .year-print-page {
+            page-break-inside: avoid;
+        }
+    }
+</style>
+    </style>
+</head>
+<body>
+
+    <!-- شريط أدوات الشاشة (يختفي في الطباعة) -->
+    <div class="print-toolbar d-print-none d-flex justify-content-between align-items-center">
+        <div>
+            <a href="http://localhost:8000/reports" class="btn btn-sm btn-outline-secondary fw-bold">
+                <i class="fas fa-arrow-right me-1"></i> عودة
+            </a>
+        </div>
+        <div class="d-flex align-items-center gap-2">
+                        <button onclick="window.print()" class="btn btn-sm btn-primary fw-bold px-3 shadow-sm">
+                <i class="fas fa-print me-1"></i> طباعة المستند (A4)
+            </button>
+        </div>
+    </div>
+
+    <!-- الحاوية الورقية للتقرير -->
+    <main class="print-container">
+                
+    <!-- شريط أدوات الطباعة وتبديل أنماط التصميم (لا يظهر في الطباعة) -->
+    <div class="print-toolbar d-print-none mb-3">
+        <div class="card shadow-sm border bg-white p-2">
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <div class="d-flex align-items-center gap-2">
+                    <button onclick="window.print()" class="btn btn-dark fw-bold px-3">
+                        <i class="fas fa-print me-1"></i> طباعة فورية (A4 بالعرض)
+                    </button>
+                    <a href="http://localhost:8000/reports/custom-builder?module=subscriptions" class="btn btn-outline-secondary">
+                        <i class="fas fa-arrow-right me-1"></i> العودة للمركز
+                    </a>
+                </div>
+
+                                <div class="d-flex align-items-center gap-2 flex-wrap">
+                    <!-- التبديل بين تقارير إجمالية أو تفصيلية -->
+                    <div class="btn-group btn-group-sm" role="group">
+                        <a href="http://localhost:8000/?report_type=summary&amp;layout=summary_monthly" 
+                           class="btn btn-primary fw-bold">
+                            📊 تقارير إجمالية للصندوق
+                        </a>
+                        <a href="http://localhost:8000/?report_type=detailed&amp;layout=matrix" 
+                           class="btn btn-outline-success">
+                            👤 كشف حساب تفصيلي للعضو
+                        </a>
+                    </div>
+
+                                        <!-- أنماط التقارير الإجمالية الثلاثة (صور 2، 4، 3) -->
+                    <div class="d-flex align-items-center gap-1">
+                        <a href="http://localhost:8000/?report_type=summary&amp;layout=summary_monthly" 
+                           class="btn btn-sm btn-outline-secondary" title="كشف إجمالي شهري لبنود الاشتراكات">
+                            📊 1. إجمالي الصندوق الشهري بالبنود (صورة 2)
+                        </a>
+                        <a href="http://localhost:8000/?report_type=summary&amp;layout=summary_pivot" 
+                           class="btn btn-sm btn-dark fw-bold" title="مصفوفة الشهور والجهات">
+                            🏢 2. مصفوفة إجمالي الجهات والشهور (صورة 4)
+                        </a>
+                        <a href="http://localhost:8000/?report_type=summary&amp;layout=summary_breakdown" 
+                           class="btn btn-sm btn-outline-secondary" title="بيان إجمالي الشهور والجهات مفصل بالبنود">
+                            📑 3. إجمالي الشهور والجهات مفصل بالبنود (صورة 3)
+                        </a>
+                    </div>
+                                    </div>
+                            </div>
+        </div>
+    </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    
+                                            <div class="year-print-page page-break mb-4">
+                <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+                <div class="official-header">
+                    <div class="row align-items-center">
+                        <div class="col-8">
+                            <div class="fw-bold" style="font-size: 11pt;">جمهورية مصر العربية — الهيئة العامة للرقابة المالية</div>
+                            <div class="fw-bold text-dark" style="font-size: 12pt;">صندوق التأمين الخاص للعاملين بالهيئة العامة للطرق والكباري</div>
+                            <div class="small text-muted" style="font-size: 8.5pt;">مسجل بالهيئة تحت رقم (548) لسنة 1994 | مصفوفة الجهات والإدارات الشهرية (Pivot)</div>
+                        </div>
+                        <div class="col-4 text-start">
+                            <div class="border p-1 text-center bg-light" style="border-color: #cbd5e1 !important; border-radius: 3px;">
+                                <div class="small fw-bold">مصفوفة إجمالي الاشتراكات حسب الجهات والشهور</div>
+                                <div class="small text-muted" style="font-size: 8.5pt;">السنة المالية: <strong class="text-dark">2026</strong></div>
+                                <div class="small text-muted" style="font-size: 8pt;">تاريخ الطباعة: 2026/11/05 12:45</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="year-header-banner mb-2 d-flex justify-content-between align-items-center">
+                    <div>
+                        🏢 مصفوفة إجمالي الاشتراكات حسب الجهات والشهور لسنة ( <strong>2026</strong> )
+                    </div>
+                    <div class="small">
+                        إجمالي اشتراكات كافة الجهات: <strong class="font-monospace fs-6">6,565,339.47 ج.م</strong>
+                    </div>
+                </div>
+
+                <table class="table table-bordered table-sm text-center align-middle mb-2 table-ink" style="font-size: 10px;">
+                    <thead class="ink-header">
+                        <tr>
+                            <th style="width: 85px;">Row Labels (التاريخ)</th>
+                                                            <th class="text-end">الابنية التعليمية</th>
+                                                            <th class="text-end">الادارة العامة</th>
+                                                            <th class="text-end">الطرق السريعة</th>
+                                                            <th class="text-end">الموارد المائية و الري</th>
+                                                            <th class="text-end">النقل البري</th>
+                                                            <th class="text-end">الهيئة القومية للانفاق</th>
+                                                            <th class="text-end">مديرية الطرق و النقل بالاسكندرية</th>
+                                                            <th class="text-end">مديرية الطرق و النقل بالشرقية</th>
+                                                            <th class="text-end">مناطق</th>
+                                                            <th class="text-end">وزارة النقل</th>
+                                                        <th style="width: 100px;" class="text-end bg-light">Grand Total (الإجمالي)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/01/2026</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        445,742.49
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        146,873.61
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        331.61
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        18,117.40
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        750.46
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        84,769.63
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        11,390.55
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    707,975.75
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/02/2026</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        289,203.89
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        102,586.86
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        331.61
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        17,257.52
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        750.46
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        45,952.12
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        9,083.05
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    465,165.51
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/03/2026</td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        175.00
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        556,949.04
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        104,443.11
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        331.61
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        24,097.52
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        1,005.46
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        87,941.40
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        13,170.05
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    788,113.19
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/04/2026</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        537,365.20
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        158,976.57
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        1,034.03
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        18,594.51
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        750.46
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        72,634.44
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        15,123.45
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    804,478.66
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/05/2026</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        499,789.01
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        152,608.33
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        403.19
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        18,594.51
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        1,178.35
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        72,300.46
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        11,835.40
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    756,709.25
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/06/2026</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        444,267.43
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        108,872.10
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        403.19
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        18,956.87
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        806.90
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        58,060.97
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        10,685.46
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    642,052.92
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/07/2026</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        324,094.93
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        126,244.12
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        403.19
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        26,763.53
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        806.90
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        49,691.10
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        9,929.34
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    537,933.11
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/08/2026</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        657,770.36
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        172,999.51
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        82,922.11
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        9,429.65
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    923,121.63
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/09/2026</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        665,340.94
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        180,926.46
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        84,219.44
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        9,302.61
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    939,789.45
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/10/2026</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    -
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/11/2026</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    -
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/12/2026</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    -
+                                </td>
+                            </tr>
+                                            </tbody>
+                    <tfoot class="ink-subtotal">
+                        <tr class="fw-bold fs-6">
+                            <td class="text-center">Grand Total:</td>
+                                                                                            <td class="text-end font-monospace">175.00</td>
+                                                                                            <td class="text-end font-monospace">4,420,523.29</td>
+                                                                                            <td class="text-end font-monospace">1,254,530.67</td>
+                                                                                            <td class="text-end font-monospace">3,238.43</td>
+                                                                                            <td class="text-end font-monospace">142,381.86</td>
+                                                                                            <td class="text-end font-monospace">-</td>
+                                                                                            <td class="text-end font-monospace">-</td>
+                                                                                            <td class="text-end font-monospace">6,048.99</td>
+                                                                                            <td class="text-end font-monospace">638,491.67</td>
+                                                                                            <td class="text-end font-monospace">99,949.56</td>
+                                                        <td class="text-end font-monospace text-primary fs-6">6,565,339.47</td>
+                        </tr>
+                    </tfoot>
+                </table>
+
+                <div class="mt-2 pt-1 avoid-break">
+                    <div class="print-signatures-block mt-3 pt-2 border-top" style="page-break-inside: avoid;">
+    <div class="d-flex flex-nowrap justify-content-between align-items-start text-center w-100" style="gap: 8px; flex-wrap: nowrap !important;">
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="المحاسب المالي">
+                    المحاسب المالي
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="محاسب / احمد عبدالجواد">
+                    محاسب / احمد عبدالجواد
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="المدير التنفيذي للصندوق">
+                    المدير التنفيذي للصندوق
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="محاسب / احمد بدوي عباس">
+                    محاسب / احمد بدوي عباس
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="أمين الصندوق">
+                    أمين الصندوق
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="أستاذة / احمد بدوي عباس طاحون">
+                    أستاذة / احمد بدوي عباس طاحون
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="رئيس مجلس الإدارة">
+                    رئيس مجلس الإدارة
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="مهندس / محمد جلال محمد العدلي">
+                    مهندس / محمد جلال محمد العدلي
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="مراقب الحسابات الخارجي">
+                    مراقب الحسابات الخارجي
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="محاسب / محمود">
+                    محاسب / محمود
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+            </div>
+</div>
+
+<style>
+@media print {
+    .print-signatures-block {
+        page-break-inside: avoid !important;
+        margin-top: 15px !important;
+        padding-top: 8px !important;
+        width: 100% !important;
+    }
+    .print-signatures-block .d-flex {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        justify-content: space-between !important;
+        width: 100% !important;
+    }
+    .print-signatures-block .signature-col {
+        flex: 1 1 0 !important;
+        min-width: 0 !important;
+        padding: 0 4px !important;
+    }
+    .print-signatures-block .signature-role {
+        font-size: 8.5pt !important;
+        white-space: nowrap !important;
+    }
+    .print-signatures-block .signature-name {
+        font-size: 8pt !important;
+        white-space: nowrap !important;
+    }
+    .print-signatures-block .signature-line {
+        font-size: 7pt !important;
+    }
+}
+</style>
+                </div>
+            </div>
+                                <div class="year-print-page page-break mb-4">
+                <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+                <div class="official-header">
+                    <div class="row align-items-center">
+                        <div class="col-8">
+                            <div class="fw-bold" style="font-size: 11pt;">جمهورية مصر العربية — الهيئة العامة للرقابة المالية</div>
+                            <div class="fw-bold text-dark" style="font-size: 12pt;">صندوق التأمين الخاص للعاملين بالهيئة العامة للطرق والكباري</div>
+                            <div class="small text-muted" style="font-size: 8.5pt;">مسجل بالهيئة تحت رقم (548) لسنة 1994 | مصفوفة الجهات والإدارات الشهرية (Pivot)</div>
+                        </div>
+                        <div class="col-4 text-start">
+                            <div class="border p-1 text-center bg-light" style="border-color: #cbd5e1 !important; border-radius: 3px;">
+                                <div class="small fw-bold">مصفوفة إجمالي الاشتراكات حسب الجهات والشهور</div>
+                                <div class="small text-muted" style="font-size: 8.5pt;">السنة المالية: <strong class="text-dark">2025</strong></div>
+                                <div class="small text-muted" style="font-size: 8pt;">تاريخ الطباعة: 2026/11/05 12:45</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="year-header-banner mb-2 d-flex justify-content-between align-items-center">
+                    <div>
+                        🏢 مصفوفة إجمالي الاشتراكات حسب الجهات والشهور لسنة ( <strong>2025</strong> )
+                    </div>
+                    <div class="small">
+                        إجمالي اشتراكات كافة الجهات: <strong class="font-monospace fs-6">8,496,004.36 ج.م</strong>
+                    </div>
+                </div>
+
+                <table class="table table-bordered table-sm text-center align-middle mb-2 table-ink" style="font-size: 10px;">
+                    <thead class="ink-header">
+                        <tr>
+                            <th style="width: 85px;">Row Labels (التاريخ)</th>
+                                                            <th class="text-end">الابنية التعليمية</th>
+                                                            <th class="text-end">الادارة العامة</th>
+                                                            <th class="text-end">الطرق السريعة</th>
+                                                            <th class="text-end">الموارد المائية و الري</th>
+                                                            <th class="text-end">النقل البري</th>
+                                                            <th class="text-end">الهيئة القومية للانفاق</th>
+                                                            <th class="text-end">مديرية الطرق و النقل بالاسكندرية</th>
+                                                            <th class="text-end">مديرية الطرق و النقل بالشرقية</th>
+                                                            <th class="text-end">مناطق</th>
+                                                            <th class="text-end">وزارة النقل</th>
+                                                        <th style="width: 100px;" class="text-end bg-light">Grand Total (الإجمالي)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/01/2025</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        320,059.84
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        104,241.47
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        267.34
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        20,684.32
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        83,306.58
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        10,611.68
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    539,171.23
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/02/2025</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        434,733.42
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        120,629.39
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        331.61
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        18,724.32
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        52,413.28
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        9,533.67
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    636,365.69
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/03/2025</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        505,400.20
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        125,415.00
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        331.61
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        18,724.32
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        63,943.08
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        10,390.30
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    724,204.51
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/04/2025</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        507,553.84
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        130,640.07
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        331.61
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        18,951.18
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        750.46
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        64,632.67
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        11,225.05
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    734,084.88
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/05/2025</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        543,125.78
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        132,098.25
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        331.61
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        750.46
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        73,735.71
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        11,319.55
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    761,361.36
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/06/2025</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        472,714.61
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        133,121.93
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        331.61
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        18,952.46
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        750.46
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        62,719.95
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        10,440.05
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    699,031.07
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/07/2025</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        307,561.19
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        104,260.00
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        331.61
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        18,952.46
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        11,261.00
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        750.46
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        48,420.88
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        10,103.05
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    501,640.65
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/08/2025</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        508,102.23
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        150,064.95
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        331.61
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        18,407.91
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        750.46
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        79,995.47
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        11,510.05
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    769,162.68
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/09/2025</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        523,872.81
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        145,118.66
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        331.61
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        18,407.91
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        750.46
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        80,991.84
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        11,535.05
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    781,008.34
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/10/2025</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        519,668.55
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        146,514.74
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        18,407.91
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        750.46
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        73,131.98
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        10,405.05
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    768,878.69
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/11/2025</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        550,924.33
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        140,373.60
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        331.61
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        18,407.91
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        750.46
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        71,768.03
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        12,670.05
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    795,225.99
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/12/2025</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        560,099.34
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        144,533.90
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        750.46
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        74,283.27
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        6,202.30
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    785,869.27
+                                </td>
+                            </tr>
+                                            </tbody>
+                    <tfoot class="ink-subtotal">
+                        <tr class="fw-bold fs-6">
+                            <td class="text-center">Grand Total:</td>
+                                                                                            <td class="text-end font-monospace">-</td>
+                                                                                            <td class="text-end font-monospace">5,753,816.14</td>
+                                                                                            <td class="text-end font-monospace">1,577,011.96</td>
+                                                                                            <td class="text-end font-monospace">3,251.83</td>
+                                                                                            <td class="text-end font-monospace">188,620.70</td>
+                                                                                            <td class="text-end font-monospace">-</td>
+                                                                                            <td class="text-end font-monospace">11,261.00</td>
+                                                                                            <td class="text-end font-monospace">6,754.14</td>
+                                                                                            <td class="text-end font-monospace">829,342.74</td>
+                                                                                            <td class="text-end font-monospace">125,945.85</td>
+                                                        <td class="text-end font-monospace text-primary fs-6">8,496,004.36</td>
+                        </tr>
+                    </tfoot>
+                </table>
+
+                <div class="mt-2 pt-1 avoid-break">
+                    <div class="print-signatures-block mt-3 pt-2 border-top" style="page-break-inside: avoid;">
+    <div class="d-flex flex-nowrap justify-content-between align-items-start text-center w-100" style="gap: 8px; flex-wrap: nowrap !important;">
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="المحاسب المالي">
+                    المحاسب المالي
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="محاسب / احمد عبدالجواد">
+                    محاسب / احمد عبدالجواد
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="المدير التنفيذي للصندوق">
+                    المدير التنفيذي للصندوق
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="محاسب / احمد بدوي عباس">
+                    محاسب / احمد بدوي عباس
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="أمين الصندوق">
+                    أمين الصندوق
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="أستاذة / احمد بدوي عباس طاحون">
+                    أستاذة / احمد بدوي عباس طاحون
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="رئيس مجلس الإدارة">
+                    رئيس مجلس الإدارة
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="مهندس / محمد جلال محمد العدلي">
+                    مهندس / محمد جلال محمد العدلي
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="مراقب الحسابات الخارجي">
+                    مراقب الحسابات الخارجي
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="محاسب / محمود">
+                    محاسب / محمود
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+            </div>
+</div>
+
+<style>
+@media print {
+    .print-signatures-block {
+        page-break-inside: avoid !important;
+        margin-top: 15px !important;
+        padding-top: 8px !important;
+        width: 100% !important;
+    }
+    .print-signatures-block .d-flex {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        justify-content: space-between !important;
+        width: 100% !important;
+    }
+    .print-signatures-block .signature-col {
+        flex: 1 1 0 !important;
+        min-width: 0 !important;
+        padding: 0 4px !important;
+    }
+    .print-signatures-block .signature-role {
+        font-size: 8.5pt !important;
+        white-space: nowrap !important;
+    }
+    .print-signatures-block .signature-name {
+        font-size: 8pt !important;
+        white-space: nowrap !important;
+    }
+    .print-signatures-block .signature-line {
+        font-size: 7pt !important;
+    }
+}
+</style>
+                </div>
+            </div>
+                                <div class="year-print-page  mb-4">
+                <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+                <div class="official-header">
+                    <div class="row align-items-center">
+                        <div class="col-8">
+                            <div class="fw-bold" style="font-size: 11pt;">جمهورية مصر العربية — الهيئة العامة للرقابة المالية</div>
+                            <div class="fw-bold text-dark" style="font-size: 12pt;">صندوق التأمين الخاص للعاملين بالهيئة العامة للطرق والكباري</div>
+                            <div class="small text-muted" style="font-size: 8.5pt;">مسجل بالهيئة تحت رقم (548) لسنة 1994 | مصفوفة الجهات والإدارات الشهرية (Pivot)</div>
+                        </div>
+                        <div class="col-4 text-start">
+                            <div class="border p-1 text-center bg-light" style="border-color: #cbd5e1 !important; border-radius: 3px;">
+                                <div class="small fw-bold">مصفوفة إجمالي الاشتراكات حسب الجهات والشهور</div>
+                                <div class="small text-muted" style="font-size: 8.5pt;">السنة المالية: <strong class="text-dark">2024</strong></div>
+                                <div class="small text-muted" style="font-size: 8pt;">تاريخ الطباعة: 2026/11/05 12:45</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="year-header-banner mb-2 d-flex justify-content-between align-items-center">
+                    <div>
+                        🏢 مصفوفة إجمالي الاشتراكات حسب الجهات والشهور لسنة ( <strong>2024</strong> )
+                    </div>
+                    <div class="small">
+                        إجمالي اشتراكات كافة الجهات: <strong class="font-monospace fs-6">5,570,335.79 ج.م</strong>
+                    </div>
+                </div>
+
+                <table class="table table-bordered table-sm text-center align-middle mb-2 table-ink" style="font-size: 10px;">
+                    <thead class="ink-header">
+                        <tr>
+                            <th style="width: 85px;">Row Labels (التاريخ)</th>
+                                                            <th class="text-end">الابنية التعليمية</th>
+                                                            <th class="text-end">الادارة العامة</th>
+                                                            <th class="text-end">الطرق السريعة</th>
+                                                            <th class="text-end">الموارد المائية و الري</th>
+                                                            <th class="text-end">النقل البري</th>
+                                                            <th class="text-end">الهيئة القومية للانفاق</th>
+                                                            <th class="text-end">مديرية الطرق و النقل بالاسكندرية</th>
+                                                            <th class="text-end">مديرية الطرق و النقل بالشرقية</th>
+                                                            <th class="text-end">مناطق</th>
+                                                            <th class="text-end">وزارة النقل</th>
+                                                        <th style="width: 100px;" class="text-end bg-light">Grand Total (الإجمالي)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/01/2024</td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        116.97
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        353,545.07
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        100,362.19
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        300.26
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        16,475.81
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        79,313.17
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        8,611.85
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    558,725.32
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/02/2024</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        351,306.12
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        97,906.84
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        297.00
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        16,327.61
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        60,399.35
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        8,709.19
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    534,946.11
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/03/2024</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        218,558.70
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        101,388.29
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        107.26
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        16,327.61
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        31,503.45
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        6,652.49
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    374,537.80
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/04/2024</td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        116.97
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        224,132.30
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        107,703.39
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        107.26
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        16,327.61
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        45,682.76
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        6,651.98
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    400,722.27
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/05/2024</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        210,485.90
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        99,976.66
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        107.20
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        16,327.61
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        29,399.11
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        7,401.64
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    363,698.12
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/06/2024</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        429,832.78
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        119,581.38
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        397.06
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        21,742.61
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        7,710.15
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        61,242.90
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        7,994.52
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    648,501.40
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/07/2024</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        258,808.14
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        97,695.92
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        239.06
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        16,327.61
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        45,663.89
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        7,391.52
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    426,126.14
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/08/2024</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        258,406.28
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        97,505.41
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        242.06
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        16,327.61
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        403.20
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        47,449.48
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        7,391.52
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    427,725.56
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/09/2024</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        401,208.44
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        111,723.02
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        339.06
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        16,327.61
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        403.20
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        59,012.20
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        7,973.52
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    596,987.05
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/10/2024</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        205,284.43
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        98,877.53
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        123.83
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        23,668.11
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        27,639.57
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        8,545.06
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    364,138.53
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/11/2024</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        289,720.09
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        99,553.14
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        228.63
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        18,178.95
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        52,510.95
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        8,086.14
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    468,277.90
+                                </td>
+                            </tr>
+                                                                                <tr>
+                                <td class="fw-bold font-monospace">01/12/2024</td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        246,745.72
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        100,990.65
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        123.83
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        18,178.95
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        32,962.58
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        6,947.86
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold bg-light fs-6">
+                                    405,949.59
+                                </td>
+                            </tr>
+                                            </tbody>
+                    <tfoot class="ink-subtotal">
+                        <tr class="fw-bold fs-6">
+                            <td class="text-center">Grand Total:</td>
+                                                                                            <td class="text-end font-monospace">233.94</td>
+                                                                                            <td class="text-end font-monospace">3,448,033.97</td>
+                                                                                            <td class="text-end font-monospace">1,233,264.42</td>
+                                                                                            <td class="text-end font-monospace">2,612.51</td>
+                                                                                            <td class="text-end font-monospace">212,537.70</td>
+                                                                                            <td class="text-end font-monospace">806.40</td>
+                                                                                            <td class="text-end font-monospace">-</td>
+                                                                                            <td class="text-end font-monospace">7,710.15</td>
+                                                                                            <td class="text-end font-monospace">572,779.41</td>
+                                                                                            <td class="text-end font-monospace">92,357.29</td>
+                                                        <td class="text-end font-monospace text-primary fs-6">5,570,335.79</td>
+                        </tr>
+                    </tfoot>
+                </table>
+
+                <div class="mt-2 pt-1 avoid-break">
+                    <div class="print-signatures-block mt-3 pt-2 border-top" style="page-break-inside: avoid;">
+    <div class="d-flex flex-nowrap justify-content-between align-items-start text-center w-100" style="gap: 8px; flex-wrap: nowrap !important;">
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="المحاسب المالي">
+                    المحاسب المالي
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="محاسب / احمد عبدالجواد">
+                    محاسب / احمد عبدالجواد
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="المدير التنفيذي للصندوق">
+                    المدير التنفيذي للصندوق
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="محاسب / احمد بدوي عباس">
+                    محاسب / احمد بدوي عباس
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="أمين الصندوق">
+                    أمين الصندوق
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="أستاذة / احمد بدوي عباس طاحون">
+                    أستاذة / احمد بدوي عباس طاحون
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="رئيس مجلس الإدارة">
+                    رئيس مجلس الإدارة
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="مهندس / محمد جلال محمد العدلي">
+                    مهندس / محمد جلال محمد العدلي
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="مراقب الحسابات الخارجي">
+                    مراقب الحسابات الخارجي
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="محاسب / محمود">
+                    محاسب / محمود
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+            </div>
+</div>
+
+<style>
+@media print {
+    .print-signatures-block {
+        page-break-inside: avoid !important;
+        margin-top: 15px !important;
+        padding-top: 8px !important;
+        width: 100% !important;
+    }
+    .print-signatures-block .d-flex {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        justify-content: space-between !important;
+        width: 100% !important;
+    }
+    .print-signatures-block .signature-col {
+        flex: 1 1 0 !important;
+        min-width: 0 !important;
+        padding: 0 4px !important;
+    }
+    .print-signatures-block .signature-role {
+        font-size: 8.5pt !important;
+        white-space: nowrap !important;
+    }
+    .print-signatures-block .signature-name {
+        font-size: 8pt !important;
+        white-space: nowrap !important;
+    }
+    .print-signatures-block .signature-line {
+        font-size: 7pt !important;
+    }
+}
+</style>
+                </div>
+            </div>
+        
+    
+    
+
+
+            </main>
+
+    </body>
+</html>

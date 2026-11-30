@@ -1,0 +1,2058 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تقرير مخصص: سجل الاشتراكات الشهرية - محمد جلال محمد العدلي - 2026/11/05</title>
+
+    <!-- الأصول المحلية المستقلة 100% دون أي اتصال خارجي -->
+    <link rel="stylesheet" href="http://localhost:8000/fonts/fonts.css">
+    <link rel="stylesheet" href="http://localhost:8000/vendor/bootstrap/css/bootstrap.rtl.min.css">
+    <link rel="stylesheet" href="http://localhost:8000/vendor/fontawesome/css/all.min.css">
+
+    <style>
+        /* ========================================================
+           قالب الطباعة الموحد — صندوق التأمين الخاص (قرار 548 لسنة 1994)
+           معايير الطباعة: A4 رسمي، تباين عالي، اقتصادي الحبر، محلي 100%
+           ======================================================== */
+        :root {
+            --bs-body-font-family: 'Cairo', 'Tajawal', 'Segoe UI', Tahoma, sans-serif;
+        }
+
+        body {
+            font-family: var(--bs-body-font-family);
+            direction: rtl;
+            text-align: right;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        @page {
+            size: A4 landscape;
+            margin: 12mm 10mm 15mm 10mm;
+        }
+
+        @media print {
+            body {
+                background-color: #ffffff !important;
+                color: #000000 !important;
+                font-size: 11pt;
+                margin: 0;
+                padding: 0;
+            }
+
+            .d-print-none,
+            .no-print,
+            .print-toolbar {
+                display: none !important;
+            }
+
+            .print-container {
+                width: 100% !important;
+                max-width: 100% !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                box-shadow: none !important;
+                border: none !important;
+                background: transparent !important;
+            }
+
+            .table {
+                width: 100% !important;
+                border-collapse: collapse !important;
+                color: #000000 !important;
+            }
+
+            .table-bordered th,
+            .table-bordered td {
+                border: 1px solid #222222 !important;
+            }
+
+            .table thead th {
+                background-color: #f1f5f9 !important;
+                color: #000000 !important;
+                border-bottom: 2px solid #000000 !important;
+                font-weight: 700 !important;
+            }
+
+            .page-break {
+                page-break-after: always;
+            }
+
+            .avoid-break {
+                page-break-inside: avoid;
+            }
+        }
+
+                @media screen {
+            body {
+                background-color: #f1f5f9;
+                color: #1e293b;
+                padding: 20px 0 40px;
+            }
+
+            .print-toolbar {
+                max-width: 297mm;
+                margin: 0 auto 16px auto;
+                padding: 0 4px;
+            }
+
+            .print-container {
+                max-width: 297mm;
+                margin: 0 auto;
+                background: #ffffff;
+                padding: 10mm 12mm;
+                box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+                border-radius: 6px;
+                border: 1px solid #e2e8f0;
+                position: relative;
+            }
+        }
+
+        <style>
+    @page {
+        size: A4 landscape !important;
+        margin: 7mm 8mm 7mm 8mm !important;
+    }
+    @media screen {
+        .print-container, .print-toolbar {
+            max-width: 297mm;
+        }
+    }
+    .bismillah {
+        font-size: 10pt;
+        font-weight: bold;
+        text-align: center;
+        margin-bottom: 3px;
+        color: #334155;
+    }
+    .official-header {
+        border-bottom: 1.5px solid #94a3b8;
+        padding-bottom: 4px;
+        margin-bottom: 6px;
+    }
+    /* بطاقة بيانات وهوية العضو متناسقة وأنيقة وموفرة للحبر */
+    .member-identity-card {
+        border: 1px solid #cbd5e1;
+        background-color: #f8fafc;
+        padding: 5px 10px;
+        margin-bottom: 6px;
+        border-radius: 4px;
+    }
+    .member-name-large {
+        font-size: 11.5pt !important;
+        font-weight: 700 !important;
+        color: #0f172a !important;
+        letter-spacing: -0.2px;
+    }
+    .member-nid-large {
+        font-size: 10pt !important;
+        font-weight: 700 !important;
+        font-family: 'Courier New', Courier, monospace !important;
+        border: 1px solid #94a3b8;
+        padding: 1px 6px;
+        border-radius: 3px;
+        background-color: #ffffff;
+        display: inline-block;
+        color: #0f172a;
+    }
+    .member-dept-large {
+        font-size: 10pt !important;
+        font-weight: 700 !important;
+        color: #0f766e !important;
+    }
+    /* ترويسات وجداول موفرة للحبر (رمادي فاتح بدون أي تظليل أسود مصمت) */
+    .ink-header th, .table-ink th {
+        background-color: #f1f5f9 !important;
+        color: #0f172a !important;
+        font-weight: 700 !important;
+        border: 1px solid #94a3b8 !important;
+        font-size: 9pt !important;
+        vertical-align: middle;
+        padding: 3px 4px !important;
+    }
+    .ink-subtotal td, .subtotal-row td, .table-ink tfoot th, .table-ink tfoot td {
+        background-color: #f8fafc !important;
+        font-weight: 700 !important;
+        border-top: 1.5px solid #94a3b8 !important;
+        border-bottom: 1.5px solid #94a3b8 !important;
+        color: #0f172a !important;
+        font-size: 9pt !important;
+        padding: 3px 4px !important;
+    }
+    .table-ink tbody td {
+        font-size: 8.5pt !important;
+        padding: 2.5px 4px !important;
+        border: 1px solid #cbd5e1 !important;
+    }
+    .year-header-banner {
+        background-color: #f1f5f9 !important;
+        color: #1e293b !important;
+        font-weight: 700 !important;
+        font-size: 9.5pt !important;
+        border: 1px solid #cbd5e1 !important;
+        padding: 3px 8px;
+        border-radius: 3px;
+    }
+    .badge-ink {
+        border: 1px solid #94a3b8;
+        background-color: #ffffff;
+        color: #0f172a;
+        padding: 1px 5px;
+        border-radius: 3px;
+        font-size: 8pt;
+        font-weight: 600;
+        display: inline-block;
+    }
+    .table-bordered th, .table-bordered td {
+        border: 1px solid #cbd5e1 !important;
+        padding: 3px 4px !important;
+    }
+    .avoid-break {
+        page-break-inside: avoid;
+    }
+    .page-break {
+        page-break-after: always !important;
+        break-after: page !important;
+    }
+    @media print {
+        body {
+            background-color: #ffffff !important;
+            color: #000000 !important;
+            font-size: 8.5pt !important;
+        }
+        .year-print-page {
+            page-break-inside: avoid;
+        }
+    }
+</style>
+    </style>
+</head>
+<body>
+
+    <!-- شريط أدوات الشاشة (يختفي في الطباعة) -->
+    <div class="print-toolbar d-print-none d-flex justify-content-between align-items-center">
+        <div>
+            <a href="http://localhost:8000/reports" class="btn btn-sm btn-outline-secondary fw-bold">
+                <i class="fas fa-arrow-right me-1"></i> عودة
+            </a>
+        </div>
+        <div class="d-flex align-items-center gap-2">
+                        <button onclick="window.print()" class="btn btn-sm btn-primary fw-bold px-3 shadow-sm">
+                <i class="fas fa-print me-1"></i> طباعة المستند (A4)
+            </button>
+        </div>
+    </div>
+
+    <!-- الحاوية الورقية للتقرير -->
+    <main class="print-container">
+                
+    <!-- شريط أدوات الطباعة وتبديل أنماط التصميم (لا يظهر في الطباعة) -->
+    <div class="print-toolbar d-print-none mb-3">
+        <div class="card shadow-sm border bg-white p-2">
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <div class="d-flex align-items-center gap-2">
+                    <button onclick="window.print()" class="btn btn-dark fw-bold px-3">
+                        <i class="fas fa-print me-1"></i> طباعة فورية (A4 بالعرض)
+                    </button>
+                    <a href="http://localhost:8000/reports/custom-builder?module=subscriptions" class="btn btn-outline-secondary">
+                        <i class="fas fa-arrow-right me-1"></i> العودة للمركز
+                    </a>
+                </div>
+
+                                <div class="d-flex align-items-center gap-2 flex-wrap">
+                    <!-- التبديل بين تقارير إجمالية أو تفصيلية -->
+                    <div class="btn-group btn-group-sm" role="group">
+                        <a href="http://localhost:8000/?report_type=summary&amp;layout=summary_monthly" 
+                           class="btn btn-outline-primary">
+                            📊 تقارير إجمالية للصندوق
+                        </a>
+                        <a href="http://localhost:8000/?report_type=detailed&amp;layout=matrix&amp;search=%D9%85%D8%AD%D9%85%D8%AF%20%D8%AC%D9%84%D8%A7%D9%84%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%B9%D8%AF%D9%84%D9%8A" 
+                           class="btn btn-success fw-bold">
+                            👤 كشف حساب تفصيلي للعضو
+                        </a>
+                    </div>
+
+                                        <!-- أنماط التقارير التفصيلية للعضو (صور 5، 1، وغيرها) -->
+                    <div class="d-flex align-items-center gap-1">
+                        <a href="http://localhost:8000/?report_type=detailed&amp;layout=matrix" 
+                           class="btn btn-sm btn-dark fw-bold" title="جدول تفصيلي مصفوفي أفقي بالبنود">
+                            🌟 1. تفصيلي بالبنود (صورة 5)
+                        </a>
+                        <a href="http://localhost:8000/?report_type=detailed&amp;layout=condensed" 
+                           class="btn btn-sm btn-outline-secondary" title="ملخص مالي شهري للعضو">
+                            📄 2. ملخص مالي (صورة 1)
+                        </a>
+                        <a href="http://localhost:8000/?report_type=detailed&amp;layout=annual" 
+                           class="btn btn-sm btn-outline-secondary" title="فحص سنوي اكتواري لـ 32 عاماً">
+                            📊 3. فحص سنوي اكتواري
+                        </a>
+                        <a href="http://localhost:8000/?report_type=detailed&amp;layout=chronological" 
+                           class="btn btn-sm btn-outline-secondary" title="سجل زمني مبوب">
+                            📑 4. سجل زمني
+                        </a>
+                    </div>
+                                    </div>
+                            </div>
+        </div>
+    </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    
+    
+    
+                                <div class="year-print-page page-break mb-4">
+                
+                <!-- 1. ترويسة البسملة -->
+                <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+
+                <!-- 2. الترويسة المؤسسية الرسمية -->
+                <div class="official-header">
+                    <div class="row align-items-center">
+                        <div class="col-8">
+                            <div class="fw-bold" style="font-size: 11pt;">جمهورية مصر العربية — الهيئة العامة للرقابة المالية</div>
+                            <div class="fw-bold text-dark" style="font-size: 12pt;">صندوق التأمين الخاص للعاملين بالهيئة العامة للطرق والكباري</div>
+                            <div class="small text-muted" style="font-size: 8.5pt;">مسجل بالهيئة تحت رقم (548) لسنة 1994 | كشف حساب تفصيلي بالبنود (قرار 548)</div>
+                        </div>
+                        <div class="col-4 text-start">
+                            <div class="border p-1 text-center bg-light" style="border-color: #cbd5e1 !important; border-radius: 3px;">
+                                <div class="small fw-bold">كشف استقطاعات العضو التفصيلي بالبنود</div>
+                                <div class="small text-muted" style="font-size: 8.5pt;">سنة الكشف: <strong class="text-dark">2026</strong> (صفحة 1 من 3)</div>
+                                <div class="small text-muted" style="font-size: 8pt;">تاريخ الطباعة: 2026/11/05 12:45</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. بطاقة بيانات وهوية العضو البارزة المتناسقة الموفرة للحبر -->
+                <div class="member-identity-card avoid-break">
+                    <div class="row align-items-center pb-1 mb-1 border-bottom" style="border-color: #cbd5e1 !important;">
+                        <div class="col-5">
+                            <small class="text-muted d-block" style="font-size: 8pt;">اسم العضو بالكامل:</small>
+                            <div class="member-name-large">محمد جلال محمد العدلي</div>
+                        </div>
+                        <div class="col-4 text-center">
+                            <small class="text-muted d-block" style="font-size: 8pt;">الرقم القومي (14 رقم):</small>
+                            <div class="member-nid-large">28004080103531</div>
+                        </div>
+                        <div class="col-3 text-start">
+                            <small class="text-muted d-block" style="font-size: 8pt;">جهة العمل / الإدارة:</small>
+                            <div class="member-dept-large">المركبات</div>
+                        </div>
+                    </div>
+
+                    <div class="row g-1 pt-1 text-dark" style="font-size: 8.5pt;">
+                        <div class="col-3">
+                            <span class="text-muted">رقم العضوية:</span>
+                            <strong>1893</strong>
+                                                                                </div>
+                        <div class="col-3">
+                            <span class="text-muted">رقم الموظف:</span>
+                            <strong>1485</strong>
+                        </div>
+                        <div class="col-3">
+                            <span class="text-muted">المسمى الوظيفي:</span>
+                            <strong>مهندس ميكانيكا</strong>
+                        </div>
+                        <div class="col-3">
+                            <span class="text-muted">الأجر الأساسي الساري:</span>
+                            <strong class="font-monospace">0.00 ج.م</strong>
+                        </div>
+                        <div class="col-3">
+                            <span class="text-muted">تاريخ التعيين:</span>
+                            <strong>2014-03-12</strong>
+                        </div>
+                        <div class="col-3">
+                            <span class="text-muted">تاريخ الاشتراك:</span>
+                            <strong>2014-06-01</strong>
+                        </div>
+                        <div class="col-3">
+                            <span class="text-muted">مدة الاشتراك:</span>
+                            <strong class="text-primary">12 سنة و 5 شهر</strong>
+                        </div>
+                        <div class="col-3">
+                            <span class="text-muted">تاريخ بلوغ المعاش المقدر:</span>
+                            <strong>2040-04-08</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. شريط عنوان السنة -->
+                <div class="year-header-banner mb-2 d-flex justify-content-between align-items-center">
+                    <div>
+                        🌟 جدول الاستقطاعات الشهرية التحليلي والمصفوفي — لسنة ( <strong>2026</strong> )
+                    </div>
+                    <div class="small">
+                        عدد شهور السداد المسجلة بالسنة: <strong>9 شهراً</strong>
+                    </div>
+                </div>
+
+                <!-- 5. جدول استقطاعات السنة (أعمدة البنود، ترويسة رمادية فاتحة موفرة للحبر) -->
+                <table class="table table-bordered table-sm text-center align-middle mb-2 table-ink" style="font-size: 10px;">
+                    <thead class="ink-header">
+                        <tr>
+                            <th style="width: 25px;">#</th>
+                            <th style="width: 75px;">الشهر</th>
+                            <th style="width: 55px;">الحالة</th>
+                                                            <th class="text-end">ثابت الوظيفي</th>
+                                                            <th class="text-end">الدفعة</th>
+                                                            <th class="text-end">السهر</th>
+                                                            <th class="text-end">متغير 1</th>
+                                                            <th class="text-end">متغير 2</th>
+                                                            <th class="text-end">متغير 3</th>
+                                                            <th class="text-end">متغير 4</th>
+                                                        <th style="width: 75px;" class="text-end">اجمالي الثابت</th>
+                            <th style="width: 75px;" class="text-end">اجمالي المتغير</th>
+                            <th style="width: 85px;" class="text-end">اجمالي الاشتراكات</th>
+                            <th style="width: 70px;">رقم السند</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                                                    <tr>
+                                <td>1</td>
+                                <td class="fw-bold">يناير (01)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        156.50
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        226.60
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        280.00
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">156.50</td>
+                                <td class="text-end font-monospace fw-bold">506.60</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">663.10</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>2</td>
+                                <td class="fw-bold">فبراير (02)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        156.50
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        226.60
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        145.00
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">156.50</td>
+                                <td class="text-end font-monospace fw-bold">371.60</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">528.10</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>3</td>
+                                <td class="fw-bold">مارس (03)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        156.50
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        226.60
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        1,500.00
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        90.00
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">156.50</td>
+                                <td class="text-end font-monospace fw-bold">1,816.60</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">1,973.10</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>4</td>
+                                <td class="fw-bold">أبريل (04)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        172.99
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        1,651.60
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">172.99</td>
+                                <td class="text-end font-monospace fw-bold">1,651.60</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">1,824.59</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>5</td>
+                                <td class="fw-bold">مايو (05)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        172.99
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        226.60
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        960.00
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        51.32
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">172.99</td>
+                                <td class="text-end font-monospace fw-bold">1,237.92</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">1,410.91</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>6</td>
+                                <td class="fw-bold">يونيو (06)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        172.99
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        630.64
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        131.32
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">172.99</td>
+                                <td class="text-end font-monospace fw-bold">761.96</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">934.95</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>7</td>
+                                <td class="fw-bold">يوليو (07)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        172.99
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        226.60
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        150.00
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">172.99</td>
+                                <td class="text-end font-monospace fw-bold">376.60</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">549.59</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>8</td>
+                                <td class="fw-bold">أغسطس (08)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        172.99
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        1,976.60
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        795.00
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">172.99</td>
+                                <td class="text-end font-monospace fw-bold">2,771.60</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">2,944.59</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>9</td>
+                                <td class="fw-bold">سبتمبر (09)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        172.99
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        1,576.60
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        540.00
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">172.99</td>
+                                <td class="text-end font-monospace fw-bold">2,116.60</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">2,289.59</td>
+                                <td class="small">---</td>
+                            </tr>
+                                            </tbody>
+                    <tfoot class="ink-subtotal">
+                        <tr class="fw-bold">
+                            <td colspan="3" class="text-center">إجمالي استقطاعات سنة ( 2026 ):</td>
+                                                                                            <td class="text-end font-monospace">1,507.44</td>
+                                                                                            <td class="text-end font-monospace">6,968.44</td>
+                                                                                            <td class="text-end font-monospace">-</td>
+                                                                                            <td class="text-end font-monospace">3,541.32</td>
+                                                                                            <td class="text-end font-monospace">90.00</td>
+                                                                                            <td class="text-end font-monospace">960.00</td>
+                                                                                            <td class="text-end font-monospace">51.32</td>
+                                                        <td class="text-end font-monospace">1,507.44</td>
+                            <td class="text-end font-monospace">11,611.08</td>
+                            <td class="text-end font-monospace text-primary fs-6">13,118.52</td>
+                            <td class="small">مكتمل</td>
+                        </tr>
+                    </tfoot>
+                </table>
+
+                
+                <!-- 6. تذييل الصفحة وتوقيعات الاعتماد الرسمية المتكررة في كل صفحة -->
+                <div class="mt-2 pt-1 avoid-break">
+                    <div class="print-signatures-block mt-3 pt-2 border-top" style="page-break-inside: avoid;">
+    <div class="d-flex flex-nowrap justify-content-between align-items-start text-center w-100" style="gap: 8px; flex-wrap: nowrap !important;">
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="المحاسب المالي">
+                    المحاسب المالي
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="محاسب / احمد عبدالجواد">
+                    محاسب / احمد عبدالجواد
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="المدير التنفيذي للصندوق">
+                    المدير التنفيذي للصندوق
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="محاسب / احمد بدوي عباس">
+                    محاسب / احمد بدوي عباس
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="أمين الصندوق">
+                    أمين الصندوق
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="أستاذة / احمد بدوي عباس طاحون">
+                    أستاذة / احمد بدوي عباس طاحون
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="رئيس مجلس الإدارة">
+                    رئيس مجلس الإدارة
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="مهندس / محمد جلال محمد العدلي">
+                    مهندس / محمد جلال محمد العدلي
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="مراقب الحسابات الخارجي">
+                    مراقب الحسابات الخارجي
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="محاسب / محمود">
+                    محاسب / محمود
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+            </div>
+</div>
+
+<style>
+@media print {
+    .print-signatures-block {
+        page-break-inside: avoid !important;
+        margin-top: 15px !important;
+        padding-top: 8px !important;
+        width: 100% !important;
+    }
+    .print-signatures-block .d-flex {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        justify-content: space-between !important;
+        width: 100% !important;
+    }
+    .print-signatures-block .signature-col {
+        flex: 1 1 0 !important;
+        min-width: 0 !important;
+        padding: 0 4px !important;
+    }
+    .print-signatures-block .signature-role {
+        font-size: 8.5pt !important;
+        white-space: nowrap !important;
+    }
+    .print-signatures-block .signature-name {
+        font-size: 8pt !important;
+        white-space: nowrap !important;
+    }
+    .print-signatures-block .signature-line {
+        font-size: 7pt !important;
+    }
+}
+</style>
+                </div>
+            </div>
+                                <div class="year-print-page page-break mb-4">
+                
+                <!-- 1. ترويسة البسملة -->
+                <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+
+                <!-- 2. الترويسة المؤسسية الرسمية -->
+                <div class="official-header">
+                    <div class="row align-items-center">
+                        <div class="col-8">
+                            <div class="fw-bold" style="font-size: 11pt;">جمهورية مصر العربية — الهيئة العامة للرقابة المالية</div>
+                            <div class="fw-bold text-dark" style="font-size: 12pt;">صندوق التأمين الخاص للعاملين بالهيئة العامة للطرق والكباري</div>
+                            <div class="small text-muted" style="font-size: 8.5pt;">مسجل بالهيئة تحت رقم (548) لسنة 1994 | كشف حساب تفصيلي بالبنود (قرار 548)</div>
+                        </div>
+                        <div class="col-4 text-start">
+                            <div class="border p-1 text-center bg-light" style="border-color: #cbd5e1 !important; border-radius: 3px;">
+                                <div class="small fw-bold">كشف استقطاعات العضو التفصيلي بالبنود</div>
+                                <div class="small text-muted" style="font-size: 8.5pt;">سنة الكشف: <strong class="text-dark">2025</strong> (صفحة 2 من 3)</div>
+                                <div class="small text-muted" style="font-size: 8pt;">تاريخ الطباعة: 2026/11/05 12:45</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. بطاقة بيانات وهوية العضو البارزة المتناسقة الموفرة للحبر -->
+                <div class="member-identity-card avoid-break">
+                    <div class="row align-items-center pb-1 mb-1 border-bottom" style="border-color: #cbd5e1 !important;">
+                        <div class="col-5">
+                            <small class="text-muted d-block" style="font-size: 8pt;">اسم العضو بالكامل:</small>
+                            <div class="member-name-large">محمد جلال محمد العدلي</div>
+                        </div>
+                        <div class="col-4 text-center">
+                            <small class="text-muted d-block" style="font-size: 8pt;">الرقم القومي (14 رقم):</small>
+                            <div class="member-nid-large">28004080103531</div>
+                        </div>
+                        <div class="col-3 text-start">
+                            <small class="text-muted d-block" style="font-size: 8pt;">جهة العمل / الإدارة:</small>
+                            <div class="member-dept-large">المركبات</div>
+                        </div>
+                    </div>
+
+                    <div class="row g-1 pt-1 text-dark" style="font-size: 8.5pt;">
+                        <div class="col-3">
+                            <span class="text-muted">رقم العضوية:</span>
+                            <strong>1893</strong>
+                                                                                </div>
+                        <div class="col-3">
+                            <span class="text-muted">رقم الموظف:</span>
+                            <strong>1485</strong>
+                        </div>
+                        <div class="col-3">
+                            <span class="text-muted">المسمى الوظيفي:</span>
+                            <strong>مهندس ميكانيكا</strong>
+                        </div>
+                        <div class="col-3">
+                            <span class="text-muted">الأجر الأساسي الساري:</span>
+                            <strong class="font-monospace">0.00 ج.م</strong>
+                        </div>
+                        <div class="col-3">
+                            <span class="text-muted">تاريخ التعيين:</span>
+                            <strong>2014-03-12</strong>
+                        </div>
+                        <div class="col-3">
+                            <span class="text-muted">تاريخ الاشتراك:</span>
+                            <strong>2014-06-01</strong>
+                        </div>
+                        <div class="col-3">
+                            <span class="text-muted">مدة الاشتراك:</span>
+                            <strong class="text-primary">12 سنة و 5 شهر</strong>
+                        </div>
+                        <div class="col-3">
+                            <span class="text-muted">تاريخ بلوغ المعاش المقدر:</span>
+                            <strong>2040-04-08</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. شريط عنوان السنة -->
+                <div class="year-header-banner mb-2 d-flex justify-content-between align-items-center">
+                    <div>
+                        🌟 جدول الاستقطاعات الشهرية التحليلي والمصفوفي — لسنة ( <strong>2025</strong> )
+                    </div>
+                    <div class="small">
+                        عدد شهور السداد المسجلة بالسنة: <strong>12 شهراً</strong>
+                    </div>
+                </div>
+
+                <!-- 5. جدول استقطاعات السنة (أعمدة البنود، ترويسة رمادية فاتحة موفرة للحبر) -->
+                <table class="table table-bordered table-sm text-center align-middle mb-2 table-ink" style="font-size: 10px;">
+                    <thead class="ink-header">
+                        <tr>
+                            <th style="width: 25px;">#</th>
+                            <th style="width: 75px;">الشهر</th>
+                            <th style="width: 55px;">الحالة</th>
+                                                            <th class="text-end">ثابت الوظيفي</th>
+                                                            <th class="text-end">الدفعة</th>
+                                                            <th class="text-end">السهر</th>
+                                                            <th class="text-end">متغير 1</th>
+                                                            <th class="text-end">متغير 2</th>
+                                                            <th class="text-end">متغير 3</th>
+                                                            <th class="text-end">متغير 4</th>
+                                                        <th style="width: 75px;" class="text-end">اجمالي الثابت</th>
+                            <th style="width: 75px;" class="text-end">اجمالي المتغير</th>
+                            <th style="width: 85px;" class="text-end">اجمالي الاشتراكات</th>
+                            <th style="width: 70px;">رقم السند</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                                                    <tr>
+                                <td>1</td>
+                                <td class="fw-bold">يناير (01)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        156.50
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        228.20
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">156.50</td>
+                                <td class="text-end font-monospace fw-bold">228.20</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">384.70</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>2</td>
+                                <td class="fw-bold">فبراير (02)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        156.50
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        553.20
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        1,000.00
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">156.50</td>
+                                <td class="text-end font-monospace fw-bold">1,553.20</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">1,709.70</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>3</td>
+                                <td class="fw-bold">مارس (03)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        156.50
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        1,703.20
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        70.00
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">156.50</td>
+                                <td class="text-end font-monospace fw-bold">1,773.20</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">1,929.70</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>4</td>
+                                <td class="fw-bold">أبريل (04)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        156.50
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        1,678.20
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">156.50</td>
+                                <td class="text-end font-monospace fw-bold">1,678.20</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">1,834.70</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>5</td>
+                                <td class="fw-bold">مايو (05)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        156.50
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        3,153.20
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        105.00
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">156.50</td>
+                                <td class="text-end font-monospace fw-bold">3,258.20</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">3,414.70</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>6</td>
+                                <td class="fw-bold">يونيو (06)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        156.50
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        1,378.20
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">156.50</td>
+                                <td class="text-end font-monospace fw-bold">1,378.20</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">1,534.70</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>7</td>
+                                <td class="fw-bold">يوليو (07)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        156.50
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        378.20
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">156.50</td>
+                                <td class="text-end font-monospace fw-bold">378.20</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">534.70</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>8</td>
+                                <td class="fw-bold">أغسطس (08)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        156.50
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        1,578.20
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        260.00
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">156.50</td>
+                                <td class="text-end font-monospace fw-bold">1,838.20</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">1,994.70</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>9</td>
+                                <td class="fw-bold">سبتمبر (09)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        156.50
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        1,576.60
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        210.00
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">156.50</td>
+                                <td class="text-end font-monospace fw-bold">1,786.60</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">1,943.10</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>10</td>
+                                <td class="fw-bold">أكتوبر (10)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        156.50
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        1,576.60
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        220.00
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">156.50</td>
+                                <td class="text-end font-monospace fw-bold">1,796.60</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">1,953.10</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>11</td>
+                                <td class="fw-bold">نوفمبر (11)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        156.50
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        2,051.60
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        227.50
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">156.50</td>
+                                <td class="text-end font-monospace fw-bold">2,279.10</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">2,435.60</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>12</td>
+                                <td class="fw-bold">ديسمبر (12)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        156.50
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        1,976.60
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        150.00
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">156.50</td>
+                                <td class="text-end font-monospace fw-bold">2,126.60</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">2,283.10</td>
+                                <td class="small">---</td>
+                            </tr>
+                                            </tbody>
+                    <tfoot class="ink-subtotal">
+                        <tr class="fw-bold">
+                            <td colspan="3" class="text-center">إجمالي استقطاعات سنة ( 2025 ):</td>
+                                                                                            <td class="text-end font-monospace">1,878.00</td>
+                                                                                            <td class="text-end font-monospace">17,832.00</td>
+                                                                                            <td class="text-end font-monospace">1,000.00</td>
+                                                                                            <td class="text-end font-monospace">1,242.50</td>
+                                                                                            <td class="text-end font-monospace">-</td>
+                                                                                            <td class="text-end font-monospace">-</td>
+                                                                                            <td class="text-end font-monospace">-</td>
+                                                        <td class="text-end font-monospace">1,878.00</td>
+                            <td class="text-end font-monospace">20,074.50</td>
+                            <td class="text-end font-monospace text-primary fs-6">21,952.50</td>
+                            <td class="small">مكتمل</td>
+                        </tr>
+                    </tfoot>
+                </table>
+
+                
+                <!-- 6. تذييل الصفحة وتوقيعات الاعتماد الرسمية المتكررة في كل صفحة -->
+                <div class="mt-2 pt-1 avoid-break">
+                    <div class="print-signatures-block mt-3 pt-2 border-top" style="page-break-inside: avoid;">
+    <div class="d-flex flex-nowrap justify-content-between align-items-start text-center w-100" style="gap: 8px; flex-wrap: nowrap !important;">
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="المحاسب المالي">
+                    المحاسب المالي
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="محاسب / احمد عبدالجواد">
+                    محاسب / احمد عبدالجواد
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="المدير التنفيذي للصندوق">
+                    المدير التنفيذي للصندوق
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="محاسب / احمد بدوي عباس">
+                    محاسب / احمد بدوي عباس
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="أمين الصندوق">
+                    أمين الصندوق
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="أستاذة / احمد بدوي عباس طاحون">
+                    أستاذة / احمد بدوي عباس طاحون
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="رئيس مجلس الإدارة">
+                    رئيس مجلس الإدارة
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="مهندس / محمد جلال محمد العدلي">
+                    مهندس / محمد جلال محمد العدلي
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="مراقب الحسابات الخارجي">
+                    مراقب الحسابات الخارجي
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="محاسب / محمود">
+                    محاسب / محمود
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+            </div>
+</div>
+
+<style>
+@media print {
+    .print-signatures-block {
+        page-break-inside: avoid !important;
+        margin-top: 15px !important;
+        padding-top: 8px !important;
+        width: 100% !important;
+    }
+    .print-signatures-block .d-flex {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        justify-content: space-between !important;
+        width: 100% !important;
+    }
+    .print-signatures-block .signature-col {
+        flex: 1 1 0 !important;
+        min-width: 0 !important;
+        padding: 0 4px !important;
+    }
+    .print-signatures-block .signature-role {
+        font-size: 8.5pt !important;
+        white-space: nowrap !important;
+    }
+    .print-signatures-block .signature-name {
+        font-size: 8pt !important;
+        white-space: nowrap !important;
+    }
+    .print-signatures-block .signature-line {
+        font-size: 7pt !important;
+    }
+}
+</style>
+                </div>
+            </div>
+                                <div class="year-print-page  mb-4">
+                
+                <!-- 1. ترويسة البسملة -->
+                <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+
+                <!-- 2. الترويسة المؤسسية الرسمية -->
+                <div class="official-header">
+                    <div class="row align-items-center">
+                        <div class="col-8">
+                            <div class="fw-bold" style="font-size: 11pt;">جمهورية مصر العربية — الهيئة العامة للرقابة المالية</div>
+                            <div class="fw-bold text-dark" style="font-size: 12pt;">صندوق التأمين الخاص للعاملين بالهيئة العامة للطرق والكباري</div>
+                            <div class="small text-muted" style="font-size: 8.5pt;">مسجل بالهيئة تحت رقم (548) لسنة 1994 | كشف حساب تفصيلي بالبنود (قرار 548)</div>
+                        </div>
+                        <div class="col-4 text-start">
+                            <div class="border p-1 text-center bg-light" style="border-color: #cbd5e1 !important; border-radius: 3px;">
+                                <div class="small fw-bold">كشف استقطاعات العضو التفصيلي بالبنود</div>
+                                <div class="small text-muted" style="font-size: 8.5pt;">سنة الكشف: <strong class="text-dark">2024</strong> (صفحة 3 من 3)</div>
+                                <div class="small text-muted" style="font-size: 8pt;">تاريخ الطباعة: 2026/11/05 12:45</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. بطاقة بيانات وهوية العضو البارزة المتناسقة الموفرة للحبر -->
+                <div class="member-identity-card avoid-break">
+                    <div class="row align-items-center pb-1 mb-1 border-bottom" style="border-color: #cbd5e1 !important;">
+                        <div class="col-5">
+                            <small class="text-muted d-block" style="font-size: 8pt;">اسم العضو بالكامل:</small>
+                            <div class="member-name-large">محمد جلال محمد العدلي</div>
+                        </div>
+                        <div class="col-4 text-center">
+                            <small class="text-muted d-block" style="font-size: 8pt;">الرقم القومي (14 رقم):</small>
+                            <div class="member-nid-large">28004080103531</div>
+                        </div>
+                        <div class="col-3 text-start">
+                            <small class="text-muted d-block" style="font-size: 8pt;">جهة العمل / الإدارة:</small>
+                            <div class="member-dept-large">المركبات</div>
+                        </div>
+                    </div>
+
+                    <div class="row g-1 pt-1 text-dark" style="font-size: 8.5pt;">
+                        <div class="col-3">
+                            <span class="text-muted">رقم العضوية:</span>
+                            <strong>1893</strong>
+                                                                                </div>
+                        <div class="col-3">
+                            <span class="text-muted">رقم الموظف:</span>
+                            <strong>1485</strong>
+                        </div>
+                        <div class="col-3">
+                            <span class="text-muted">المسمى الوظيفي:</span>
+                            <strong>مهندس ميكانيكا</strong>
+                        </div>
+                        <div class="col-3">
+                            <span class="text-muted">الأجر الأساسي الساري:</span>
+                            <strong class="font-monospace">0.00 ج.م</strong>
+                        </div>
+                        <div class="col-3">
+                            <span class="text-muted">تاريخ التعيين:</span>
+                            <strong>2014-03-12</strong>
+                        </div>
+                        <div class="col-3">
+                            <span class="text-muted">تاريخ الاشتراك:</span>
+                            <strong>2014-06-01</strong>
+                        </div>
+                        <div class="col-3">
+                            <span class="text-muted">مدة الاشتراك:</span>
+                            <strong class="text-primary">12 سنة و 5 شهر</strong>
+                        </div>
+                        <div class="col-3">
+                            <span class="text-muted">تاريخ بلوغ المعاش المقدر:</span>
+                            <strong>2040-04-08</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. شريط عنوان السنة -->
+                <div class="year-header-banner mb-2 d-flex justify-content-between align-items-center">
+                    <div>
+                        🌟 جدول الاستقطاعات الشهرية التحليلي والمصفوفي — لسنة ( <strong>2024</strong> )
+                    </div>
+                    <div class="small">
+                        عدد شهور السداد المسجلة بالسنة: <strong>12 شهراً</strong>
+                    </div>
+                </div>
+
+                <!-- 5. جدول استقطاعات السنة (أعمدة البنود، ترويسة رمادية فاتحة موفرة للحبر) -->
+                <table class="table table-bordered table-sm text-center align-middle mb-2 table-ink" style="font-size: 10px;">
+                    <thead class="ink-header">
+                        <tr>
+                            <th style="width: 25px;">#</th>
+                            <th style="width: 75px;">الشهر</th>
+                            <th style="width: 55px;">الحالة</th>
+                                                            <th class="text-end">ثابت الوظيفي</th>
+                                                            <th class="text-end">الدفعة</th>
+                                                            <th class="text-end">السهر</th>
+                                                            <th class="text-end">متغير 1</th>
+                                                            <th class="text-end">متغير 2</th>
+                                                            <th class="text-end">متغير 3</th>
+                                                            <th class="text-end">متغير 4</th>
+                                                        <th style="width: 75px;" class="text-end">اجمالي الثابت</th>
+                            <th style="width: 75px;" class="text-end">اجمالي المتغير</th>
+                            <th style="width: 85px;" class="text-end">اجمالي الاشتراكات</th>
+                            <th style="width: 70px;">رقم السند</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                                                    <tr>
+                                <td>1</td>
+                                <td class="fw-bold">يناير (01)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        125.36
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        928.20
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">125.36</td>
+                                <td class="text-end font-monospace fw-bold">928.20</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">1,053.56</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>2</td>
+                                <td class="fw-bold">فبراير (02)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        125.30
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        928.20
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">125.30</td>
+                                <td class="text-end font-monospace fw-bold">928.20</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">1,053.50</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>3</td>
+                                <td class="fw-bold">مارس (03)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        125.36
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">125.36</td>
+                                <td class="text-end font-monospace fw-bold">-</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">125.36</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>4</td>
+                                <td class="fw-bold">أبريل (04)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        125.36
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        50.00
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">125.36</td>
+                                <td class="text-end font-monospace fw-bold">50.00</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">175.36</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>5</td>
+                                <td class="fw-bold">مايو (05)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        125.30
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">125.30</td>
+                                <td class="text-end font-monospace fw-bold">-</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">125.30</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>6</td>
+                                <td class="fw-bold">يونيو (06)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        125.36
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        1,208.20
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">125.36</td>
+                                <td class="text-end font-monospace fw-bold">1,208.20</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">1,333.56</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>7</td>
+                                <td class="fw-bold">يوليو (07)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        125.36
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        203.20
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">125.36</td>
+                                <td class="text-end font-monospace fw-bold">203.20</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">328.56</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>8</td>
+                                <td class="fw-bold">أغسطس (08)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        125.36
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        203.20
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">125.36</td>
+                                <td class="text-end font-monospace fw-bold">203.20</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">328.56</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>9</td>
+                                <td class="fw-bold">سبتمبر (09)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        125.36
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        1,128.20
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">125.36</td>
+                                <td class="text-end font-monospace fw-bold">1,128.20</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">1,253.56</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>10</td>
+                                <td class="fw-bold">أكتوبر (10)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        151.94
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">151.94</td>
+                                <td class="text-end font-monospace fw-bold">-</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">151.94</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>11</td>
+                                <td class="fw-bold">نوفمبر (11)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        151.94
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        228.20
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">151.94</td>
+                                <td class="text-end font-monospace fw-bold">228.20</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">380.14</td>
+                                <td class="small">---</td>
+                            </tr>
+                                                    <tr>
+                                <td>12</td>
+                                <td class="fw-bold">ديسمبر (12)</td>
+                                <td>
+                                    <span class="badge-ink">مسدد</span>
+                                </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        151.94
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace fw-bold">
+                                        40.00
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                                                        <td class="text-end font-monospace text-muted">
+                                        -
+                                    </td>
+                                                                <td class="text-end font-monospace fw-bold">151.94</td>
+                                <td class="text-end font-monospace fw-bold">40.00</td>
+                                <td class="text-end font-monospace fw-bold fs-6 bg-light">191.94</td>
+                                <td class="small">---</td>
+                            </tr>
+                                            </tbody>
+                    <tfoot class="ink-subtotal">
+                        <tr class="fw-bold">
+                            <td colspan="3" class="text-center">إجمالي استقطاعات سنة ( 2024 ):</td>
+                                                                                            <td class="text-end font-monospace">1,583.94</td>
+                                                                                            <td class="text-end font-monospace">4,827.40</td>
+                                                                                            <td class="text-end font-monospace">-</td>
+                                                                                            <td class="text-end font-monospace">90.00</td>
+                                                                                            <td class="text-end font-monospace">-</td>
+                                                                                            <td class="text-end font-monospace">-</td>
+                                                                                            <td class="text-end font-monospace">-</td>
+                                                        <td class="text-end font-monospace">1,583.94</td>
+                            <td class="text-end font-monospace">4,917.40</td>
+                            <td class="text-end font-monospace text-primary fs-6">6,501.34</td>
+                            <td class="small">مكتمل</td>
+                        </tr>
+                    </tfoot>
+                </table>
+
+                                <!-- بطاقة الإجمالي التراكمي العام لكافة سنوات الخدمة على آخر صفحة -->
+                <div class="p-2 mb-2 bg-light border rounded d-flex justify-content-between align-items-center" style="border-color: #94a3b8 !important; font-size: 9.5pt;">
+                    <div>
+                        <strong>الإجمالي العام التراكمي لكافة سنوات الاشتراك (3 سنة):</strong>
+                    </div>
+                    <div class="font-monospace fw-bold fs-6 text-dark">
+                        41,572.36 ج.م
+                    </div>
+                    <div>
+                        المسدد: <strong class="text-success">41,572.36 ج.م</strong> | 
+                        المتبقي: <strong class="text-dark">0.00 ج.م</strong> | 
+                        نسبة الانتظام: <strong>100%</strong>
+                    </div>
+                </div>
+                
+                <!-- 6. تذييل الصفحة وتوقيعات الاعتماد الرسمية المتكررة في كل صفحة -->
+                <div class="mt-2 pt-1 avoid-break">
+                    <div class="print-signatures-block mt-3 pt-2 border-top" style="page-break-inside: avoid;">
+    <div class="d-flex flex-nowrap justify-content-between align-items-start text-center w-100" style="gap: 8px; flex-wrap: nowrap !important;">
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="المحاسب المالي">
+                    المحاسب المالي
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="محاسب / احمد عبدالجواد">
+                    محاسب / احمد عبدالجواد
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="المدير التنفيذي للصندوق">
+                    المدير التنفيذي للصندوق
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="محاسب / احمد بدوي عباس">
+                    محاسب / احمد بدوي عباس
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="أمين الصندوق">
+                    أمين الصندوق
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="أستاذة / احمد بدوي عباس طاحون">
+                    أستاذة / احمد بدوي عباس طاحون
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="رئيس مجلس الإدارة">
+                    رئيس مجلس الإدارة
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="مهندس / محمد جلال محمد العدلي">
+                    مهندس / محمد جلال محمد العدلي
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+                                <div class="signature-col text-center" style="flex: 1 1 0; min-width: 0; padding: 2px 4px;">
+                <div class="fw-bold signature-role mb-1 text-truncate" style="color: var(--bs-primary, #114952); font-size: 0.82rem; line-height: 1.3;" title="مراقب الحسابات الخارجي">
+                    مراقب الحسابات الخارجي
+                </div>
+                <div class="fw-bold signature-name text-dark my-1 text-truncate" style="font-size: 0.80rem; line-height: 1.3;" title="محاسب / محمود">
+                    محاسب / محمود
+                </div>
+                <div class="signature-line text-muted small mt-1" style="letter-spacing: 1px; font-size: 0.72rem; white-space: nowrap; overflow: hidden; opacity: 0.75;">
+                    ............................
+                </div>
+            </div>
+            </div>
+</div>
+
+<style>
+@media print {
+    .print-signatures-block {
+        page-break-inside: avoid !important;
+        margin-top: 15px !important;
+        padding-top: 8px !important;
+        width: 100% !important;
+    }
+    .print-signatures-block .d-flex {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        justify-content: space-between !important;
+        width: 100% !important;
+    }
+    .print-signatures-block .signature-col {
+        flex: 1 1 0 !important;
+        min-width: 0 !important;
+        padding: 0 4px !important;
+    }
+    .print-signatures-block .signature-role {
+        font-size: 8.5pt !important;
+        white-space: nowrap !important;
+    }
+    .print-signatures-block .signature-name {
+        font-size: 8pt !important;
+        white-space: nowrap !important;
+    }
+    .print-signatures-block .signature-line {
+        font-size: 7pt !important;
+    }
+}
+</style>
+                </div>
+            </div>
+        
+    
+    
+
+            </main>
+
+    </body>
+</html>

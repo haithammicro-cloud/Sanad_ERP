@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'dashboard' => 'Dashboard',
+    'members' => 'Members',
+    'subscriptions' => 'Monthly Subscriptions',
+    'subscription_types' => 'Subscription Types & Details',
+    'salaries_update' => 'Salaries Update',
+    'settings' => 'General Settings',
+    'total_members' => 'Total Members',
+    'paid_subscriptions' => 'Paid Subscriptions',
+    'unpaid_subscriptions' => 'Unpaid Subscriptions',
+    'dashboard_title' => 'Fund Dashboard & Key Indicators',
+    'dashboard_subtitle' => 'Comprehensive and up-to-date view of member activity, subscriptions, and financial collections',
+    'active_types' => 'Active Subscription Types',
+    'open_members' => 'Open Members Management',
+    'open_subscriptions' => 'Open Monthly Subscriptions',
+    'open_types' => 'Manage Types & Details',
+    'open_salaries' => 'Manage Salary Updates',
+    'open_settings' => 'Open General Settings',
+    'members_title' => 'Fund Members Directory',
+    'members_subtitle' => 'Manage and track member data, salaries, and monthly subscriptions',
+    'add_new_member' => 'Add New Member',
+    'import_excel_members' => 'Import Members from Excel',
+    'download_template_members' => 'Download Excel Template',
+    'batch_salary_management' => 'Batch Salary Management',
+];
